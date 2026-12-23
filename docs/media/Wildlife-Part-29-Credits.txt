@@ -1,0 +1,57 @@
+ANIMALS YOU NEVER KNEW EXISTED — PART 29
+Orbit Shorts Wildlife • 90 seconds • vertical 1080 × 1920 • 60 fps
+
+YOUTUBE SHORTS
+Preferred title: This Frog Freezes and Survives! | Animals You Never Knew Existed — Part 29
+Alternative: When Freezing Isn’t the End
+Suggested selectable frame in the YouTube Shorts mobile app: 00:00.55 (the genuine wood frog with “FREEZES. SURVIVES.” before the first voice caption). The separate JPG is a website poster or for other surfaces that accept uploaded thumbnails.
+
+A frog survives partial freezing. A little worm makes its home in a glacier. An Antarctic fish has no red blood cells. And an entire penguin huddle moves in waves. Real wildlife recordings, photographs and field research.
+#Shorts #Wildlife #WoodFrog #AnimalFacts #Antarctica #EmperorPenguins
+
+MEDIA NOTES
+The wood frog is not shown frozen. All wood frog and ice worm images are real still photographs, and the transition from winter science to an audible spring chorus is editorial, not continuous footage of one animal. The glacier aerial is an example of the wider park landscape, not a recording of the worm on that glacier. The icefish is footage from an aquarium study, not claimed as a wild seabed encounter. Penguin huddle motion is original research time-lapse. The image of a parent wolf spider and its babies is genuine and their behavior is not generated. Original instrumental music and synthetic narration were made for this edit.
+
+VISUAL AND AUDIO CREDITS
+00:00.00–00:03.90 — a young wood frog photographed by MichaelZahniser, released into the public domain by the photographer. The same authentic photo closes Part 28. Reframed and given an editorial camera move; no ice effect was added.
+https://commons.wikimedia.org/wiki/File:Lithobates_sylvaticus_(wood_frog).jpg
+
+00:03.90–00:07.55, 00:13.63–00:19.04 and thumbnail — wood frog pictures by Bernadette Kavanaugh (361380907 and 361380939), CC BY 4.0. Cropped and reframed. These are not pictures of freezing or thawing.
+https://www.inaturalist.org/photos/361380907 • https://www.inaturalist.org/photos/361380939 • https://www.inaturalist.org/observations/204450491 • https://creativecommons.org/licenses/by/4.0/
+
+00:07.55–00:13.63 — an actual wood frog photographed on the ground, iNaturalist contributor “kchicoine”, CC0 1.0. Cropped/resized, with editorial camera motion. Not a photograph of the animal frozen.
+https://www.inaturalist.org/photos/313762086 • https://www.inaturalist.org/observations/180153982 • https://creativecommons.org/publicdomain/zero/1.0/
+
+00:17.19–00:18.84 — authentic spring wood frog calls, Sam Ehlers, CC BY 4.0. Recording #1474411, source 00:30.20–00:31.85. Trimmed, leveled and filtered gently; the animated trace is computed from the true recording.
+https://www.inaturalist.org/observations/282666462 • https://creativecommons.org/licenses/by/4.0/
+
+00:19.04–00:23.25 — Margerie Glacier aerial photograph, National Park Service via USGS, U.S. public domain. Reframed; this is an establishing image of the greater Glacier Bay area.
+https://www.usgs.gov/media/images/margerie-glacier-glacier-national-park-and-preserve
+
+00:23.25–00:27.20 — glacier ice worms compared with a U.S. penny, U.S. Forest Service photo carried by National Park Service's Alaska Public Lands. U.S. federal public domain. Original scale reference preserved; cropped/resized with an editorial move.
+https://www.nps.gov/anch/learn/historyculture/ice-worms.htm
+
+00:27.20–00:38.43 — true ice worm, Mesenchytraeus solifugus, from La Perouse Glacier, Glacier Bay National Park, photographed by Carson A. Baughman/USGS. Explicitly U.S. public domain. Reframed/resized, with editorial camera movement; worm shape was not altered.
+https://www.usgs.gov/media/images/a-true-ice-worm-la-perouse-glacier-glacier-bay-national-park
+
+00:38.43–00:56.03 — Antarctic crocodile icefish, Chionodraco hamatus, a true living animal in Aquarium of Genoa research. Silvia Ferrando and co-authors (2014), PLOS ONE Supporting Movie S1, CC BY 4.0. Source clips begin at 00:17.18, 00:22.94, and 00:08.82, respectively. Contrast and brightness were raised, the camera view reframed, and sound omitted; no visual behavior was added.
+https://doi.org/10.1371/journal.pone.0090512.s002 • https://doi.org/10.1371/journal.pone.0090512 • https://creativecommons.org/licenses/by/4.0/
+
+00:56.03–01:01.11 and 01:08.36–01:14.80 — emperor penguin huddle in original field time-lapse, Daniel P. Zitterbart, Barbara Wienecke, James P. Butler and Ben Fabry (2011), PLOS ONE Supporting Movie S1, Creative Commons Attribution licence as published. Source cuts begin 00:01.70 and 00:21.65 and retain the original study clock. Trimmed, resized, sound omitted.
+https://doi.org/10.1371/journal.pone.0020260.s001 • https://doi.org/10.1371/journal.pone.0020260 • https://creativecommons.org/licenses/by/2.5/
+
+01:01.11–01:08.36 and 01:14.80–01:19.04 — closer study time-lapse from Supporting Movie S2 by the same authors. Source cuts begin 00:05.12 and 00:19.02; trimmed, reframed, and sound omitted. No synthetic penguin movement.
+https://doi.org/10.1371/journal.pone.0020260.s002 • https://creativecommons.org/licenses/by/2.5/
+
+01:19.04–01:30.00 — wolf spider mother (Tigrosa annexa) with spiderlings, Shannon Stoner, photographs 38450671 and 38450685, CC BY 4.0. Cropped/reframed and given an editorial camera move; general teaser before Part 30.
+https://www.inaturalist.org/observations/24859925 • https://www.inaturalist.org/photos/38450671 • https://www.inaturalist.org/photos/38450685 • https://creativecommons.org/licenses/by/4.0/
+
+NARRATION AND MUSIC
+Synthetic British-English male narration: Kokoro v1.0 / bm_george, hexgrad/Kokoro-82M weights, Apache License 2.0. Commercial use is permitted by the upstream model card. Rendered offline using thewh1teagle/kokoro-onnx v1.0 INT8 export. The instrumental score and transitions are original, not field recordings. The only original wildlife sound is the separately credited frog chorus.
+https://huggingface.co/hexgrad/Kokoro-82M • https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0 • https://www.apache.org/licenses/LICENSE-2.0
+
+FACT-CHECK REFERENCES
+Wood frog freezing and recovery: U.S. National Park Service, https://www.nps.gov/kova/learn/nature/wood-frog.htm ; Storey & Storey, https://doi.org/10.1152/physrev.00016.2016 ; Costanzo et al. (2015), https://doi.org/10.1371/journal.pone.0117234.
+Ice worms: U.S. Geological Survey, https://www.usgs.gov/faqs/do-iceworms-exist ; U.S. National Park Service and Chugach National Forest, https://www.nps.gov/anch/learn/historyculture/ice-worms.htm .
+Icefish haemoglobin and blood: Kim et al. (2019), https://doi.org/10.1038/s41559-019-0812-7 ; exact aquarium appearance from Ferrando et al. (2014), link above.
+Huddle movement: Zitterbart et al. (2011), https://doi.org/10.1371/journal.pone.0020260 .

@@ -1,0 +1,41 @@
+ORBIT SHORTS / WILDLIFE
+Animals You Never Knew Existed — Part 53
+Shorts upload title: Arctic to Antarctica! | Animals You Never Knew Existed — Part 53
+Episode headline: The Map Is Bigger Than the Animal
+Suggested clean selectable Shorts frame: 00:00.25. A separate native vertical thumbnail is supplied for sites.
+
+Description:
+An Arctic tern can travel more than 80,000 kilometres on its annual round trip. See a globe skimmer return to freshwater, red sockeye salmon swimming in Alaska, and caribou on land and in a river. Next: the fish whose only natural home is one desert pool.
+
+#Shorts #Wildlife #Migration #ArcticTern #Caribou #AnimalFacts
+
+VISUALS
+• Arctic tern (Sterna paradisaea) lifting off a sandbar, exact Part 52 preview and thumbnail: Peter Pearsall/USFWS, public domain. https://www.fws.gov/media/arctic-tern-5; original https://www.fws.gov/sites/default/files/banner_images/2022-07/arctic-tern.jpg. Authentic still photo, reframed, no simulated wing motion.
+• Arctic tern changing direction in flight: Bernd Thaller, CC BY 2.0. https://commons.wikimedia.org/wiki/File:Arctic_Tern_During_an_Abrupt_Change_in_Flight_Direction.jpg; original https://www.flickr.com/photos/bernd_thaller/51492766813/. Observed in Iceland, a different bird than the cover.
+• Wild Arctic tern in flight with mountain background: steve b, CC0, https://www.inaturalist.org/photos/300512814; observation https://www.inaturalist.org/observations/173067351.
+• Wild Arctic tern over water: brendanboyd, CC BY, https://www.inaturalist.org/photos/426940121; observation https://www.inaturalist.org/observations/239695914.
+• Original Atlantic route schematic based on broad migration areas and example pathways reported by Egevang et al., not an individual tracked GPS line; Natural Earth public-domain land geometry https://www.naturalearthdata.com/about/terms-of-use/. Measured tracking study https://doi.org/10.1073/pnas.0909493107. The shortest and longest in the cited sample were 59,500 and 81,600 km; the video describes the tracked annual round trip, not a nonstop flight or the distance of all birds.
+• Globe skimmer / wandering glider (Pantala flavescens) in Tokyo: The Nature Box, CC BY 4.0. https://commons.wikimedia.org/wiki/File:Globe_skimmer_(Pantala_flavescens)_in_Tokyo.webm. Perched animal filmed in Tokyo, not a filmed ocean crossing.
+• Wandering gliders laying eggs at Hoskote Lake, Bengaluru, India: Forestowlet, CC0. https://commons.wikimedia.org/wiki/File:Pantala_flavescens-Wandering_gliders_laying_eggs.webm. Real video, cropped and excerpted, no recreated eggs.
+• Sockeye salmon (Oncorhynchus nerka) underwater in Becharof National Wildlife Refuge, Alaska: U.S. Fish and Wildlife Service National Conservation Training Center, U.S. public domain. https://commons.wikimedia.org/wiki/File:Sockeye_salmon_(Oncorhynchus_nerka)_in_Alaska.ogv. This is real stream video; it is not labelled as a particular fish’s tracked route.
+• Porcupine caribou (Rangifer tarandus granti) in Becharof National Wildlife Refuge, Alaska: U.S. Fish and Wildlife Service National Conservation Training Center, U.S. public domain. https://commons.wikimedia.org/wiki/File:Porcupine_caribou_(Rangifer_tarandus_granti)_in_Alaska.ogv. Used the official 720p derivative.
+• Caribou swimming at Selawik NWR: Selawik Refuge / USFWS, public domain, https://www.fws.gov/media/caribou-swimming-selawik-nwr. This real crossing still is separate from the land footage.
+• Caribou herd in the snow: Kyle Joly / National Park Service, public domain, https://www.fws.gov/media/heard-caribou-kyle-jolynps. The film does not imply this photo shows a complete migration.
+• Part 54 preview, real Devils Hole pupfish (Cyprinodon diabolis): Olin Feuerbacher / USFWS, public domain, https://www.fws.gov/media/devils-hole-pupfish-4; original https://www.fws.gov/sites/default/files/images/2010-06/17652.jpg. Only natural wild range is Devils Hole; the series distinguishes it from conservation facilities.
+
+AUDIO
+• Separate real Arctic tern field recording by Richard Littauer, CC BY, https://www.inaturalist.org/observations/86740506; original https://static.inaturalist.org/sounds/273441.wav?1626110314, used native 11.56–14.38 seconds, with filters for clarity. This audio is not a recording of the specific bird pictured.
+• Original synth music “Atlas” and original graphics by Orbit Shorts. No recreation of animal calls or third-party music. Narrated in Kokoro v1.0 bm_george https://huggingface.co/hexgrad/Kokoro-82M.
+
+SCIENCE
+• Arctic tern measured annual migrations and stopovers: Egevang et al., PNAS, 2010, https://doi.org/10.1073/pnas.0909493107.
+• Globe skimmer long-range transoceanic movement evidence: Troast et al., PLOS ONE, 2016, https://doi.org/10.1371/journal.pone.0148949. The published evidence concerns populations; this video does not claim the Tokyo or Hoskote individual was tracked over an ocean.
+• Sockeye return to freshwater spawning habitat: https://www.nps.gov/lacl/learn/nature/sockeye_salmon.htm.
+• Seasonal caribou movement and migration strategy: https://www.nps.gov/articles/000/caribou-migration-factors.htm.
+• Devils Hole pupfish natural range: https://www.fws.gov/species/devils-hole-pupfish-cyprinodon-diabolis.
+
+LICENSES AND DELIVERY
+CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CC0 https://creativecommons.org/publicdomain/zero/1.0/
+iNaturalist exact individual licenses appear on the original photo and sound records. Reframing and colour treatment were editorial; no simulated animal behaviour. Real photographs and footage are distinguished from the original route schematic. Credit does not imply endorsement. Native 1080 × 1920, 60 fps, 90 seconds, H.264 Rec.709 limited, stereo AAC, phone-safe subtitling plus SRT.

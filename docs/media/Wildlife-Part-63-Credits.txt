@@ -1,0 +1,33 @@
+ORBIT SHORTS / WILDLIFE
+Animals You Never Knew Existed — Part 63
+Shorts upload title: That’s Not Gold! | Animals You Never Knew Existed — Part 63
+Episode headline: How Animals Make Color
+Suggested clean Shorts cover frame: 00:00.28. Separate native vertical JPG supplied for sites.
+
+Description:
+That beetle isn't coated in gold. Real wildlife footage, photos and microscope views show how a golden jewel scarab, a blue morpho, a Nicobar pigeon and a silvery Atlantic herring use tiny structures to reflect light. Next: a reef fish with a false eye.
+
+#Shorts #Wildlife #StructuralColor #JewelScarab #Butterfly #AnimalFacts
+
+VISUALS
+• True gold jewel scarab (Chrysina resplendens), exact Part 62 photograph and cover: Pat Hall, CC BY 4.0, https://www.inaturalist.org/photos/636322224. Other real views by Pat Hall, https://www.inaturalist.org/photos/662809628 and https://www.inaturalist.org/photos/662809662. No metallic coating or fake shine was applied.
+• Another live jewel scarab at ground level: Tom Field, CC BY, https://www.inaturalist.org/photos/728418535.
+• Actual Menelaus blue morpho (Morpho menelaus) showing open wings: Dick Culbert, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Morpho_menelaus_-_Flickr_-_Dick_Culbert.jpg. Photographed in the Condor Range, Ecuador–Peru border.
+• Genuine optical and electron microscope views, plus a digital-camera view of a real mounted wing: Lawrence Hall of Science / NISE Network, “Zoom Into the Blue Morpho Butterfly Wing: From Macro to Nano,” original verified CC BY 3.0, https://commons.wikimedia.org/wiki/File:Zoom_into_a_Blue_Morpho_Butterfly_Wing.webm; https://www.youtube.com/watch?v=AQ3lRXH1OvI. Excerpted from the actual imaging parts, with original soundtrack removed. Used official 720p derivative, reframed vertically.
+• Nicobar pigeon (Caloenas nicobarica) live photographs from different individuals and lighting: C. P. Ewing (profile with bronze and green), CC BY 2.0, https://commons.wikimedia.org/wiki/File:Nicobar_Pigeon_profile.jpg; Steve Wilson (green portrait), CC BY 2.0, https://commons.wikimedia.org/wiki/File:Nicobar_Pigeon_Portrait_(30785641352).jpg. These are separate stills, not a recorded change in color of one bird.
+• Actual Nicobar pigeon feather cross-section: Klara K. Nordén, Chad M. Eliason, and Mary Caswell Stoddard, “Evolution of brilliant iridescent feather nanostructures,” eLife, 2021, CC BY 4.0, https://doi.org/10.7554/eLife.71179. Figure 2(B) middle-row electron micrograph only: https://iiif.elifesciences.org/lax:71179%2Felife-71179-fig2-v1.tif/full/full/0/default.jpg. Adjacent species and diagram panels excluded. Real thin solid melanosomes stacked in multiple layers, not a model.
+• Real live Atlantic herring (Clupea harengus) photo: asiafuoco, CC BY 4.0, https://www.inaturalist.org/photos/411528976; reviewed https://commons.wikimedia.org/wiki/File:Clupea_harengus_alive.jpg. Still, photographed during a close-up observation.
+• Genuine underwater Atlantic herring school in a Norwegian fjord: Paolo Domenici et al., Current Biology 2025, publisher video abstract, CC BY 4.0, https://doi.org/10.1016/j.cub.2025.06.016. Official supporting video: https://ars.els-cdn.com/content/image/1-s2.0-S0960982225007456-mmc4.mp4. Original 11.78–16.88 seconds; isolated, muted, mildly brightened and reframed. This is footage of the real fish, not an optical experiment.
+• Original Orbit Shorts layer-and-ray diagrams labelled “not to scale,” for the jewel scarab and herring. These explain how light reflects, not actual microscopy or ray-tracing of those individual animals. Published optics sources below.
+• Part 64 exact preview, real foureye butterflyfish (Chaetodon capistratus): Laszlo Ilyes, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Four-Eye_Butterflyfish_(8422762054).jpg. Official 1280-pixel derivative, same byte-identical source as Part 64. First vertically reframed to the false eyespot, then shows the whole fish.
+
+SCIENCE
+• Gold jewel scarab reflective cuticle layers: Finlayson et al., “Optically ambidextrous circularly polarized reflection from the chiral cuticle of the scarab beetle Chrysina resplendens,” https://pmc.ncbi.nlm.nih.gov/articles/PMC5493795/.
+• Blue morpho wing scale structures: Lawrence Hall of Science primary microscopy footage credited above; Smithsonian structural colour overview https://naturalhistory.si.edu/education/teaching-resources/featured-collections/what-makes-things-blue.
+• Nicobar pigeon feather structure measured in Nordén et al. Fig. 2(B) as credited above.
+• Atlantic herring crystalline reflectors: Jordan et al., https://pmc.ncbi.nlm.nih.gov/articles/PMC3496938/; broader underwater structural colours https://doi.org/10.1098/rstb.2016.0336. The herring is not depicted becoming invisible.
+• Foureye butterflyfish visual markings: Florida Museum https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/foureye-butterflyfish/.
+
+SCORE, NARRATION AND LICENCES
+Original Orbit Shorts synth score “Spectrum”; original graphics and titles. No fake animal sounds. Kokoro v1.0 licensed narration (bm_george), https://huggingface.co/hexgrad/Kokoro-82M.
+CC BY 2.0 https://creativecommons.org/licenses/by/2.0/ · CC BY 3.0 https://creativecommons.org/licenses/by/3.0/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/. Individual iNaturalist records show their exact licensing status. Reframing and motion on authentic photos do not invent behaviour. Reuse implies no endorsement. Native full-height 1080×1920 at 60 fps, exact 90s, H.264 Rec.709 limited and AAC stereo. Phone-safe burned-in captions and SRT sidecar.

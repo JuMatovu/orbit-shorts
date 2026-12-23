@@ -1,0 +1,33 @@
+ORBIT SHORTS / WILDLIFE
+Animals You Never Knew Existed — Part 73
+Shorts upload title: A Dust Bath That Digs | Animals You Never Knew Existed — Part 73
+Episode headline: Animals That Reshape the Ground
+Suggested in-video Shorts cover: 00:04.55. Separate native vertical JPG supplied for websites.
+
+Description:
+A bison’s dust bath can leave a hollow. Prairie dogs dig up new ground, bumphead parrotfish grind up coral, and hippo paths can become channels. Next: a Greenland shark whose species can live for centuries.
+
+#Shorts #Wildlife #Bison #PrairieDog #Hippo #AnimalFacts #Parrotfish
+
+VISUAL AND FIELD-SOUND CREDITS
+• Exact Part 72 continuity clip: living American bison (Bison bison) wallowing, U.S. Fish and Wildlife Service Midwest Region; U.S. federal public domain. Original https://www.flickr.com/photos/usfwsmidwest/16435120353 and verified Wikimedia https://commons.wikimedia.org/wiki/File:Bison_Wallowing_(16435120353).webm. P73 starts at native 10.55s and follows the actual dirt cloud.
+• Cover and separate wild wallowing photo: Ryan Hagerty / USFWS, U.S. federal public domain, https://www.fws.gov/media/bull-rolls-dust. Reframed and resized.
+• Wild black-tailed prairie dogs (Cynomys ludovicianus): Chris Moehring / USFWS, prairie dog with grass near burrow, https://www.fws.gov/media/black-tailed-prairie-dog-1; Gary Stolz / USFWS, animal photographed actually digging a burrow, https://www.fws.gov/media/black-tailed-prairie-dog-5. Both U.S. federal public domain.
+• Actual prairie dog town: Cortez Rohr / USFWS, U.S. federal public domain, https://www.fws.gov/media/shrubby-dogtown.
+• Real photographed and recorded black-tailed prairie dog call: W0lfie, creator’s public-domain dedication, near Midland, Texas, https://commons.wikimedia.org/wiki/File:Cynomys_ludovicianus_barking.ogv. Official 240p derivative, portion 1.54–3.46s, same clip’s audio and video, audio filtered and leveled.
+• Real wild bumphead parrotfish (Bolbometopon muricatum): Tony Tong, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Bolbometopon_muricatum_307605257.jpg; Kristof Zyskowski, CC BY 4.0, https://www.inaturalist.org/photos/212927480 and https://www.inaturalist.org/photos/213019031. Individual stills and group photos do not show a sand plume.
+• Wild bumphead parrotfish underway at Wake Atoll: Roldan C. Muñoz, Brian J. Zgliczynski, Joseph L. Laughlin and Bradford Z. Teer, 2012 PLOS ONE Video S1, CC BY 2.5, https://doi.org/10.1371/journal.pone.0038120.s001. Source excerpt ∼0.40–4.73s only, before the first documented contact; letterbox cropped, mildly brightened, original soundtrack removed. This excerpt shows a swimming fish and coral habitat, not a feeding strike or conflict.
+• Live common hippopotamus (Hippopotamus amphibius), kartfamily, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Mouth_of_a_hippopotamus_(Hippopotamus_amphibius).webm, reviewed from https://www.flickr.com/photos/kartfamily/8522657645/. Official 480p derivative excerpt. This clip does not show an Okavango channel, and its location is not asserted.
+• Live hippo face in Botswana: Malcolm MacGregor, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Hippo_Botswana_(6158818084).jpg and https://www.flickr.com/photos/57856031@N02/6158818084/. Separate field photograph; not identified as showing a hippo-carved channel.
+• Actual Okavango Delta false-color Landsat 5 image: USGS EROS Center, Earth as Art 3, U.S. federal public domain, https://www.usgs.gov/media/images/okavango-delta; cropped from the archived plate. This contextual view does not identify specific channels as hippo-made.
+• Original schematic graphics explain an example wallow and an example flooded path. They are labeled as simplified illustrations, not photographs, observations, geographic models, or maps of individual animal routes.
+• Exact Part 74 teaser: Greenland shark (Somniosus microcephalus), NOAA Ocean Exploration, Northeast U.S. Canyons 2013 expedition, Deep Discoverer ROV, U.S. federal public domain, https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex1304-greenlandshark/. First P73 preview starts at native 60.50s. Using official download, reframing and excerpts. The pictured shark’s individual age is unknown.
+
+FACTS AND SOURCE REFERENCES
+• National Park Service on bison wallows and water: https://www.nps.gov/articles/bison-bellow-1-28-16.htm.
+• Black-tailed prairie dogs and burrow towns: https://www.nps.gov/wica/learn/nature/blacktail-prairie-dog-cynomys-ludovicianus.htm.
+• David R. Bellwood and colleagues, coral consumption by B. muricatum: https://doi.org/10.1046/j.1461-0248.2003.00432.x. Pacific reef carbonate processes are not attributed to this species alone.
+• T. S. McCarthy and colleagues, primary Okavango geomorphology and observed hippo paths: https://doi.org/10.1046/j.1365-2028.1998.89-89089.x.
+
+SCORE, NARRATION AND LICENSES
+Original Orbit Shorts underscore and graphics; only the prairie dog cut uses original animal audio. Kokoro v1.0 licensed narration (bm_george), https://huggingface.co/hexgrad/Kokoro-82M. CC BY 2.0 https://creativecommons.org/licenses/by/2.0/ · CC BY 2.5 https://creativecommons.org/licenses/by/2.5/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/. Credit facts come from the original sources. No staged animal behavior; no endorsement implied. Actual 1080×1920, 60 fps, 90.000s, H.264 Rec.709 limited and AAC stereo, with phone-safe burned-in captions and separate SRT.

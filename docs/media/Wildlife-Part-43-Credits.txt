@@ -1,0 +1,38 @@
+ORBIT SHORTS / WILDLIFE
+Animals You Never Knew Existed — Part 43
+Shorts upload title: Whose Eggs Did She Pick Up? | Animals You Never Knew Existed — Part 43
+Episode headline: Who Raises the Impostor?
+YouTube Shorts selectable cover frame: 00:06.44. A separate native vertical thumbnail (NOT HER EGGS?) is included for sites.
+
+Description:
+A cichlid can pick up a cuckoo catfish’s eggs while gathering her own. See real research footage, a wild bird feeding a young cuckoo, ants adopting an Alcon blue caterpillar, and a cuckoo bee that leaves provisions to another bee. Next: leaf-cutting ants that farm their own dinner.
+
+#Shorts #Wildlife #CuckooCatfish #Cuckoo #Insects #AnimalFacts
+
+VISUAL SOURCES
+• Cuckoo catfish (Synodontis multipunctatus), exact Part 42 carryover and thumbnail: Mario Rubio García, CC BY 2.0. https://commons.wikimedia.org/wiki/File:Synodontis-multipunctatus.jpg. CC BY 2.0 source verified via Flickr and Commons. Aquarium still, reframed.
+• Actual cuckoo catfish intrusion and mouthbrooding cichlid spawning in research aquarium: Holger Zimmermann, Radim Blažek, Matej Polačik & Martin Reichard, Nature Communications 2022, Supplementary Movie 1, CC BY 4.0. https://doi.org/10.1038/s41467-022-29417-y. Original file: https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-022-29417-y/MediaObjects/41467_2022_29417_MOESM4_ESM.mov. Recorded host cichlid Astatotilapia burtoni. Excerpts have central crops to remove study text overlays, new own labels and captions. Used actual host egg collection and intrusion excerpts, not the subsequent egg-predation sequence. Individual eggs cannot be reliably distinguished in the extracted footage.
+• Adult common cuckoo (Cuculus canorus): Юрий Носков (Yuri Noskov), CC0 1.0. https://www.inaturalist.org/photos/241715354; observation https://www.inaturalist.org/observations/141136764.
+• Begging juvenile common cuckoo: Adrien Nouailhane, CC BY. https://www.inaturalist.org/photos/127653346; observation https://www.inaturalist.org/observations/78030593.
+• Real Grey Bushchat feeding juvenile common cuckoo and follow-up portrait: Ramnarayan K, CC BY, https://www.inaturalist.org/photos/140638728 and https://www.inaturalist.org/photos/140638774; observer describes repeated feeding in the exact observation https://www.inaturalist.org/observations/85476479. These are separate still photographs, not the adult heard in the sound recording or the other begging subject.
+• Myrmica scabrinodis worker adopting a fourth-instar Alcon blue caterpillar (Phengaris alcon); pre-adoption caterpillars; healthy late stages found in nest: Izabela Sielezniew & Marcin Sielezniew, Journal of Insect Conservation, Figures 3b–c and 5a, CC BY 4.0. https://doi.org/10.1007/s10841-023-00538-z. Figure panels individually cropped and labelled. The adoption was observed during the authors’ in-field conservation experiment.
+• Adult Alcon blue butterfly in the wild: Julia Moning, CC BY, https://www.inaturalist.org/photos/244077153; observation https://www.inaturalist.org/observations/142377009.
+• Cuckoo bees (Nomada vegana) wild photographs: Even Dankowicz, CC BY, https://www.inaturalist.org/photos/224642487, observation https://www.inaturalist.org/observations/131957277; David H. Cox, CC0, https://www.inaturalist.org/photos/397906556, observation https://www.inaturalist.org/observations/224502482. Adult bee photographs do not show eggs being laid.
+• Part 44 teaser: actual leafcutter ants carrying fragments at the Panama Canal Zone, Gail Hampshire, CC BY 2.0. https://commons.wikimedia.org/wiki/File:Leafcutter_Ants_video.webm. Used official 1080p VP9 derivative of the original and the natural action around 7.45–14.56s; cropped vertically, then holds a frame for the closing card. Exact footage is shared with Part 44.
+
+FIELD AUDIO
+• Common cuckoo adult two-note call by rowan_m, CC BY, exact field sample at https://www.inaturalist.org/observations/81058966 and https://static.inaturalist.org/sounds/240662.wav?1622482559, excerpt 00:00.02–00:02.99, filtered for clarity. Heard over a different adult photo, matching species only.
+• Original instrumental synth score “Foster” by Orbit Shorts; no licensed soundtrack or synthetic wildlife audio. Narration: licensed Kokoro v1.0 (bm_george), https://huggingface.co/hexgrad/Kokoro-82M.
+
+PRIMARY SCIENCE
+• Catfish spawning and host mouthbrooding: Zimmermann et al. https://doi.org/10.1038/s41467-022-29417-y; first documented in Lake Tanganyika by Sato https://doi.org/10.1038/323058a0.
+• Common cuckoo eggs and foster parents: Davies et al., parent/offspring signalling and exploitation by the common cuckoo https://doi.org/10.1038/17746; nest study Anderson et al. https://doi.org/10.1371/journal.pone.0007725 (scientific reference, not included visually).
+• Alcon blue adoption observations: Sielezniew & Sielezniew https://doi.org/10.1007/s10841-023-00538-z; cuticular chemical mimicry: Nash et al. https://doi.org/10.1126/science.1149180.
+• Nomada vegana confirmed kleptoparasitic by USGS https://www.usgs.gov/media/images/a-cuckoo-bee-indiana-dunes-national-lakeshore; cuckoo bee larval provisions in the primary Hymenoptera study https://pmc.ncbi.nlm.nih.gov/articles/PMC9243014/.
+• Leafcutters and their fungal partners: https://doi.org/10.1371/journal.pgen.1002007.
+
+LICENSE REFERENCES
+CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+Media credited as CC BY on source observations retain their displayed licenses. Format, image excerpts, narration, colors and credits added in edit. Neither reuse nor the study names imply endorsement. All animal images/footage are real; no feeding, egg laying or adoption was simulated. Native 1080 × 1920 vertical, 60 frames/s, H.264 Rec.709 limited, AAC stereo; burned-in phone-safe captions plus sidecar SRT.

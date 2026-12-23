@@ -1,0 +1,44 @@
+ORBIT SHORTS / WILDLIFE • PART 54
+Animals You Never Knew Existed
+LIFE WHERE WATER TURNS HOSTILE
+
+Suggested YouTube title
+One Pool. One Species. | Animals You Never Knew Existed, Part 54
+
+Suggested YouTube description
+One tiny fish has one known wild home. Lesser flamingos nest at a soda lake, alkali flies carry an air layer beneath the surface, and sulphur mollies gather where spring water meets the air. In Part 55, a wild bearded capuchin uses a stone to open a nut.
+
+#Shorts #Wildlife #AnimalFacts #DevilsHolePupfish #LakeNatron #MonoLake #SulfurMolly #OrbitShorts
+
+Cover
+Select the clean “ONE POOL. ONE SPECIES.” in-video frame at approximately 00:19.25. The separate portrait JPG is based on a genuine U.S. Fish and Wildlife Service photograph of Devils Hole pupfish by Olin Feuerbacher, U.S. public domain, reframed. Neither the cover nor the series provides access directions to the protected habitat.
+
+MEDIA ATTRIBUTIONS
+
+0:00–0:21 • DEVILS HOLE PUPFISH (Cyprinodon diabolis)
+- Olin Feuerbacher/USFWS, genuine pupfish photograph with two visible blue individuals, U.S. public domain. The exact raster opened Part 54 after its use in the Part 53 teaser; cropped twice. https://www.fws.gov/media/devils-hole-pupfish-4
+- Olin Feuerbacher/USFWS, additional authentic pupfish close-up, U.S. public domain. https://www.fws.gov/media/devils-hole-pupfish-8
+- Joanna Gilkeson/USFWS, additional authentic pupfish photograph, U.S. public domain. https://www.fws.gov/media/devils-hole-pupfish-22
+- USFWS, photograph of the Devils Hole limestone opening, U.S. public domain. https://www.fws.gov/media/devils-hole
+- Habitat and shallow breeding shelf: National Park Service, Devils Hole. Pupfish footage was not fabricated; the section uses verified stills. The reference to one home is to the species’ wild range, not captive conservation populations. https://home.nps.gov/places/devils-hole.htm
+
+0:21–0:40 • LAKE NATRON AND LESSER FLAMINGOS (Phoeniconaias minor)
+- NASA Earth Observatory image by Joshua Stevens, using U.S. Geological Survey Landsat 8 data, March 6, 2017; official natural-color wide and detail images. Public-domain U.S. government imagery, reframed with no artificial change to the water’s red color. https://science.nasa.gov/earth/earth-observatory/lake-natron-tanzania-90191/
+- Richard Mortel, “Flamingos at Lake Natron (5),” Tanzania, CC BY 2.0. The wide picture is labeled generally as flamingos, not a guarantee of the species of every individual. https://commons.wikimedia.org/wiki/File:Flamingos_at_Lake_Natron_(5)_(28584666895).jpg
+- Andy Wallace, verified lesser flamingos feeding at Ngorongoro, Tanzania, CC0 1.0. The separate feeding photo is not labeled as Lake Natron. https://www.inaturalist.org/photos/453941955
+
+0:40–0:59 • MONO LAKE ALKALI FLIES (Ephydra hians)
+- U.S. Geological Survey, California Volcano Observatory, “Mono Lake’s tufa towers seen from the south shore,” U.S. public domain. https://www.usgs.gov/media/images/mono-lakes-tufa-towers-seen-south-shore
+- Judy Gallagher, real fly macro and actual aggregation at Mono Lake, CC BY 2.0. The macro is reframed as an illustration of the real animals and does not show the air layer or a dive. https://commons.wikimedia.org/wiki/File:Alkali_Fly_-_Ephydra_hians,_Mono_Lake,_California.jpg ; https://commons.wikimedia.org/wiki/File:Alkali_Fly_-_Ephydra_hians,_Mono_Lake,_California_-_12355400405.jpg
+- Air-layer and underwater-walking reference: Floris van Breugel and Michael H. Dickinson, PNAS (2017). Study facts only; no restricted supplement was used. https://doi.org/10.1073/pnas.1714874114
+
+0:59–1:19 • SULFUR MOLLIES (Poecilia sulphuraria)
+- Juliane Lukas et al., Behavioral Ecology (2021), Supplementary Video 2, real upward-facing field footage of a wild shoal at the water surface, CC BY 4.0. Original sequence reframed; narration and score replace the original audio. https://doi.org/10.1093/beheco/arab043
+- Luis Gómez-Nava et al., “Fish shoals resemble a stochastic excitable system driven by environmental perturbations,” Nature Physics (2023), CC BY 4.0, Supplementary Videos 1 and 2 (publisher files MOESM2 and MOESM3). Film of real surface-layer fish and a second above-water view of activity ripples from the shoal. Reframed excerpts only. https://doi.org/10.1038/s41567-022-01916-1
+
+1:19–1:30 • PART 55 TEASER
+- Dorothy Fragaszy et al., PLOS ONE (2013), “Wild Bearded Capuchin Monkeys … Strategically Place Nuts in a Stable Position during Nut-Cracking,” native Supplementary Video S1, CC BY 2.5. Visible positioning and impact in a real field trial; paint on the nuts is original study labeling; photographed full monkey with stone in Figure 1 is credited to B. Wright. The video and still are excerpted and reframed. https://doi.org/10.1371/journal.pone.0056182.s001 ; https://doi.org/10.1371/journal.pone.0056182.g001
+
+License links: https://creativecommons.org/licenses/by/2.0/ ; https://creativecommons.org/licenses/by/2.5/ ; https://creativecommons.org/licenses/by/4.0/ ; https://creativecommons.org/publicdomain/zero/1.0/
+Narration: British English synthetic voice, Kokoro-82M bm_george (Apache 2.0). https://huggingface.co/hexgrad/Kokoro-82M
+Music: original synthesized instrumental score.

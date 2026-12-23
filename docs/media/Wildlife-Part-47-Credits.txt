@@ -1,0 +1,34 @@
+ORBIT SHORTS WILDLIFE | ANIMALS YOU NEVER KNEW EXISTED | PART 47
+AIR UNDERWATER. / HOW DO THEY BREATHE HERE?
+
+Suggested YouTube title: This Lizard Breathes Into a Bubble | Animals You Never Knew Existed, Part 47
+Alternative: Four Animals That Breathe Differently Underwater
+Suggested selectable YouTube Shorts app frame: 00:06.00, on the real bubble and the clean “AIR UNDERWATER.” heading. The separate JPG is an actual research-frame poster.
+One lizard reuses air in a bubble. A beetle carries an air supply, a giant salamander breathes through its skin, and an arapaima needs to reach the surface. Part 48 begins with a real wallcreeper on a cliff.
+#Shorts #Wildlife #WaterAnole #AnimalFacts #Nature
+
+PRODUCTION NOTES
+Genuine wildlife images, actual lab videos and real field footage. The water-anole footage is real; the separate experiment on longer dives is described in the narration without presenting an unmarked control comparison. The beetle and hellbender images are photographs, not footage of breathing. The adult aquarium fish and juvenile research fish are distinct; the aquarium video does not show a gulp. No animal motion is generated. Editorial cuts, crop, captions, basic color and original mix only.
+
+00:00–00:21.45 · Water anole (Anolis aquaticus)
+- Lindsey Swierk, underwater rebreathing research footage, Costa Rica, CC BY 4.0. Cropped and excerpted; one short labelled slowed replay and an actual video-frame crop for the poster. https://doi.org/10.1098/rsbl.2024.0371 ; Figshare source record https://api.figshare.com/v2/articles/27013457 ; native author file https://ndownloader.figshare.com/files/49170056 .
+
+00:21.45–00:39.70 · Great diving beetle (Dytiscus marginalis)
+- David Pérez, “Dytiscus marginalis 01,” CC BY 3.0. Exact adult specimen photo, shown in whole and cropped detail; no claim the images show a visible air pocket. https://commons.wikimedia.org/wiki/File:Dytiscus_marginalis_01_by-dpckk.jpg .
+- IUCN UK Peatland Programme species information: https://www.iucn-uk-peatlandprogramme.org/wildlife-explorer/invertebrates/beetles/great-diving-beetle .
+
+00:39.70–00:59.58 · Eastern hellbender (Cryptobranchus alleganiensis)
+- Ryan Hagerty / U.S. Fish and Wildlife Service, “Hellbender”, public-domain field photograph; cropped and reframed. https://www.fws.gov/media/hellbender-6 .
+- U.S. Fish and Wildlife Service Midwest Region, “Eastern hellbender”, public-domain underwater photograph, separate animal, cropped and reframed. https://commons.wikimedia.org/wiki/File:Eastern_hellbender_%2847515922541%29.jpg .
+- USFWS fact source: https://www.fws.gov/story/hellbenders-fantastic-beasts .
+
+00:59.58–01:19.00 · Arapaima (Arapaima gigas)
+- Adult aquarium swimming, “Arapaima gigas 2014 11 08,” Nesnad, CC BY 4.0; trimmed and reframed, with source sound removed. https://commons.wikimedia.org/wiki/File:Arapaima_gigas_2014_11_08.ogv .
+- Juvenile arapaima at the surface in genuine slow-motion lab video, Bartashevich et al. (2026), Communications Biology, Supplementary Video 2, CC BY 4.0; a brief crop from camera footage captured at 240 fps. https://doi.org/10.1038/s42003-026-10472-w .
+- Smithsonian National Zoological Park species information: https://nationalzoo.si.edu/animals/arapaima .
+
+01:19.00–01:30.00 · Part 48 teaser, wallcreeper (Tichodroma muraria)
+- Nature Cantábrica, authentic field footage of a wallcreeper on rock, CC BY 3.0. Trimmed and reframed, final lock on an actual frame. https://commons.wikimedia.org/wiki/File:Wallcreeper_(Tichodroma_muraria).webm .
+
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ ; CC BY 3.0 https://creativecommons.org/licenses/by/3.0/ .
+British English Kokoro-82M bm_george narration, Apache 2.0: https://huggingface.co/hexgrad/Kokoro-82M . Original instrumental score and editorial sound. 90 seconds, vertical 1080 × 1920, 60 fps.

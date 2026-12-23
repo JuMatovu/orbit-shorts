@@ -1,0 +1,52 @@
+ORBIT SHORTS / WILDLIFE • PART 27
+Animals You Never Knew Existed
+THAT FISH WON’T LET GO
+
+Suggested YouTube title
+There’s a Fish on That Forehead | Animals You Never Knew Existed, Part 27
+
+Suggested YouTube description
+Four animals, four different ways to hold on. A northern clingfish uses a belly disc on rough rocks, a tokay gecko grips without a suction cup, a remora catches a ride, and a sea star walks with rows of tube feet. Includes a real tokay gecko call and deep-sea footage. In Part 28, meet a bird that can find its way in a dark cave by listening for echoes.
+
+#Shorts #Wildlife #AnimalFacts #Clingfish #TokayGecko #Remora #SeaStar #OrbitShorts
+
+Cover
+In YouTube's mobile app, choose the clear title frame of the real northern clingfish at approximately 00:17.8. The separate portrait JPG is supplied for the catalog and promotional use. Photo: Adam Summers (CC0 1.0); cropped to emphasize the fish.
+
+MEDIA ATTRIBUTIONS
+Real wildlife photographs, field audio and field video. Photographs are edited, but do not simulate physical motion. The forehead image is a documented demonstration, not the fish’s natural habitat.
+
+0:00–0:19 • NORTHERN CLINGFISH (Gobiesox maeandricus)
+- Adam Summers, northern clingfish forehead demonstration, CC0 1.0. https://www.inaturalist.org/photos/21836752
+- Alex Heyman, field photograph from Part 26 continuity plus reprise, CC0 1.0. https://www.inaturalist.org/photos/117305866
+- Steve Taylor, real underside close-ups through a transparent wall, CC BY 4.0. https://www.inaturalist.org/photos/681175468 ; https://www.inaturalist.org/photos/681175475
+- Dean Hester, northern clingfish on a rock, CC BY 4.0. https://www.inaturalist.org/photos/683157397
+- Rough-surface attachment reference: Petra Ditsche & Adam P. Summers, Philosophical Transactions of the Royal Society B (2019). https://doi.org/10.1098/rstb.2019.0204
+
+0:19–0:38 • TOKAY GECKO (Gekko gecko)
+- Warsaw Udf, “Tokay gecko on the wall,” CC0 1.0. https://commons.wikimedia.org/wiki/File:Tokay_gecko_on_the_wall.jpg
+- Alyssa Y. Stark, Nicholas A. Wucinich, Eva L. Paoloni, Peter H. Niewiarowski & Ali Dhinojwala, “Self-Drying: A Gecko’s Innate Ability to Remove Water from Wet Toe Pads,” PLOS ONE (2014), Figure 1 and crop from panel A, CC BY 4.0. https://doi.org/10.1371/journal.pone.0101885.g001
+- Richard Ling, wild male tokay gecko mating call recorded in northern Laos; public-domain dedication by recordist. Brief filtered excerpt, not sound synchronised to the photographed individual. https://commons.wikimedia.org/wiki/File:Mating_call_of_a_male_Tokay_gecko_(Gekko_gecko).ogg
+- Hair-setae and peeling release reference: Autumn et al., Nature (2000). https://www.nature.com/articles/35015073
+
+0:38–0:55 • REMORAS (family Echeneidae)
+- Giorgio Galeotti, “Sea Turtle with Remoras – Marsa Alam, Egypt,” CC BY 4.0. https://commons.wikimedia.org/wiki/File:Sea_Turtle_with_Remoras_-_Marsa_Alam,_Egypt_-_August_9,_2011.jpg
+- Lyu Yi-chi (呂一起), wild remora attached to a sea turtle, CC BY 4.0. https://www.inaturalist.org/photos/681851730
+- NOAA CCMA Biogeography Team, common remora photograph, U.S. public domain. https://commons.wikimedia.org/wiki/File:Remora_remora.jpg
+- Marcello Mastroianni Albuquerque Araújo, specimen close-up showing a remora disc, CC BY 4.0. https://www.inaturalist.org/photos/732181982
+- The photographed riders are identified here only as remoras; this sequence does not claim they are all one species. Disc origin reference: Smithsonian National Museum of Natural History. https://www.si.edu/newsdesk/releases/smithsonian-scientist-helps-confirm-centuries-old-theory-regarding-origins-sucking-disc-rem
+
+0:55–1:19 • SEA STARS (class Asteroidea)
+- NOAA Ocean Exploration, 2016 Deepwater Exploration of the Marianas, "Sea Star Walking," public-domain U.S. government footage. https://oceanexplorer.noaa.gov/wp-content/uploads/2021/03/ex1605l1-seastar-walking.mp4
+- NOAA Ocean Exploration, 2016 Hohonu Moana, tube feet on a different sea star, public-domain U.S. government photograph. https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20201116/
+- NOAA Ocean Exploration, Gulf of Mexico 2018, “Speed Star,” deep-sea mud star Dytaster insignis, public-domain U.S. government footage. https://oceanexplorer.noaa.gov/multimedia/video-playlist-ex1803-speed-star/
+- The walking sequence uses more than one sea star. Expedition footage is excerpted and original audio is not used.
+
+1:19–1:30 • PART 28 TEASER
+- Anagoria, oilbird (Steatornis caripensis) in Venezuela, CC BY 3.0. https://commons.wikimedia.org/wiki/File:Steatornis_caripensis_by_anagoria.JPG
+- Oilbird echolocation research, Konishi & Knudsen (1979). https://pubmed.ncbi.nlm.nih.gov/441731/
+- Teaser has no simulated oilbird call.
+
+License links: https://creativecommons.org/publicdomain/zero/1.0/ ; https://creativecommons.org/licenses/by/4.0/ ; https://creativecommons.org/licenses/by/3.0/
+Narration: British English synthetic voice, Kokoro-82M bm_george (Apache 2.0). https://huggingface.co/hexgrad/Kokoro-82M
+Music: original synthesized instrumental score.

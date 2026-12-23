@@ -1,0 +1,24 @@
+# Animals You Never Knew Existed — Part 71
+**The Animal Inside a Glass Barrel** · 90 seconds · vertical 9:16
+
+It looks like a glass barrel, but a crustacean is swimming inside a casing from another animal. A larvacean builds a house that filters food, salps swim as a chain using little water jets, and a helmet jelly pulses through the deep. Up next: a beetle that rolls a ball backward.
+
+**Cover:** “WHAT’S IN THERE?” True NOAA still from the lead clip; reference in-video cover at ~3.1 s if your upload flow offers frame selection. #AnimalsYouNeverKnewExisted #DeepSea #OceanLife #Amphipod #Salps #Shorts
+
+## Footage, photography, and permissions
+- 0.00–20.58 and cover: [“Salp House,” NOAA Ocean Exploration, Voyage to the Ridge 2022, Dive 01](https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-22voyage-to-the-ridge-gallery-media-dive01-salp-house/), [expedition footage expressly in public domain](https://oceanexplorer.noaa.gov/expedition-22voyage-to-the-ridge-media-resources/). Real hyperiid amphipod using a salp-derived casing, at 808 m. Same live native opening cue as Part 70. Excerpted, muted, cropped and exposure lifted; used with original NOAA explanatory graphic where marked. The footage does not promise a narrower name than hyperiid nor show the casing being made.
+- 20.58–30.15: [“Larvacean,” NOAA Ocean Exploration, Seascape Alaska 3](https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-seascape-alaska-ex2304-gallery-media-dive01-larvacean/), NOAA public-domain photo. Original ROV still and closer crop; not presented as moving footage.
+- 30.15–34.62: [Larvacean house, NOAA Ocean Exploration, 2021 North Atlantic Stepping Stones: New England and Corner Rise Seamounts, Dive 20](https://oceanexplorer.noaa.gov/ex2104-dive20/), public-domain NOAA photo. Separate native underwater photograph at 1,200 m. Cropped for legibility.
+- 34.62–39.63: [Two photographs of *Oikopleura dioica*, Okinawa Institute of Science and Technology Graduate University (OIST)](https://www.oist.jp/image/two-photographs-oikopleura-dioica), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Two photographed specimens of the same smaller larvacean species, one with and one without a house; cropped apart, not one animal leaving a house.
+- 39.63–58.81: [“Spinning and corkscrewing of oceanic macroplankton revealed through in situ imaging,” Kelly R. Sutherland, Alejandro Damian-Serrano, Kevin T. Du Clos, Brad J. Gemmell, Sean P. Colin & John H. Costello](https://doi.org/10.1126/sciadv.adm9511), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Figures 1A and 5A, Supplementary Movies S2, S4 and S5. Original field and research imagery depicting *Iasis cylindrica* chain movement and expulsion of water; separate experiments, not one sequence. S5’s green color is experimental tracer dye. Cropped, edited, and muted; visible figure markings retained in applicable shots.
+- 58.81–73.82: [Helmet jellyfish video from Dive 20, NOAA Ocean Exploration, 2021 North Atlantic Stepping Stones: New England and Corner Rise Seamounts](https://oceanexplorer.noaa.gov/ex2104-dive20/), NOAA public-domain original. Living *Periphylla periphylla* in original deep-sea footage at 700 m, cropped and muted. No claim of visible bioluminescence in this ordinary camera lighting.
+- 73.82–78.80: [“Twirling Jelly,” NOAA Ocean Exploration, Windows to the Deep 2019, Dive 05](https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex1903-dailyupdates-june25-media-jelly/), NOAA public-domain source, verified exact *Periphylla periphylla* rotating near the seabed, another individual and dive. Cropped and muted.
+- 78.80–90.00: [“Video of Dung Beetle Rolling a Brood Ball,” Christine Vermeulen, Pexels #15256102](https://www.pexels.com/video/video-of-dung-beetle-rolling-a-brood-ball-15256102/), [Pexels License](https://www.pexels.com/license/), commercial reuse and editing permitted. Original action, cropped and paused for outro. We do not identify its species, origin or what the ball is ultimately used for; opens Part 72.
+
+Original score, synthesized narration, and synchronized captions. No stock animal foley. Photographs, research imagery and live footage are clearly distinguished.
+
+## Fact checks
+- [Smithsonian Ocean: amphipods using salp barrels](https://ocean.si.edu/ocean-life/invertebrates/amphipod-salp-invader)
+- [NOAA Ocean Exploration: North Atlantic larvacean house in situ](https://oceanexplorer.noaa.gov/ex2104-dive20/)
+- [Sutherland et al.: swimming by linked salps](https://pmc.ncbi.nlm.nih.gov/articles/PMC11095445/)
+- [NOAA Ocean Exploration: helmet jellyfish motion and color](https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-ex1903-dailyupdates-june25-media-jelly/)

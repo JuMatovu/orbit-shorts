@@ -1,0 +1,47 @@
+ORBIT SHORTS / WILDLIFE • PART 23
+Animals You Never Knew Existed
+IT SPITS FOR DINNER.
+
+Suggested YouTube title
+This Fish Spits for Dinner | Animals You Never Knew Existed, Part 23
+
+Suggested YouTube description
+An archerfish shoots water at prey above the surface. An ogre-faced spider holds its own portable net. A black heron turns its wings into a hunting umbrella, and a deep-sea anemone closes like a Venus flytrap. Stay for a real look at the lizard that disappears into the sand in Part 24.
+Real wildlife photography, lab and expedition footage. Captions are included.
+
+#Shorts #Wildlife #AnimalFacts #Archerfish #OgreFacedSpider #BlackHeron #DeepSea #OrbitShorts
+
+Shorts cover
+In the YouTube mobile app, select a clean archerfish title frame near 00:08.4. Separate vertical JPG supplied for the catalog and promotion. The standalone thumbnail's large photo is an exact banded archerfish (coenobita, CC BY 4.0), and its separately labelled inset is a freeze-frame of the documented water jet (Vailati, Zinnato & Cerbino, CC BY 2.5).
+
+MEDIA ATTRIBUTIONS
+Photographs and footage were excerpted, cropped, graded, captioned and/or reframed as needed; photographic cutaways are not animated to fake behavior.
+
+0:00–0:20 • BANDED ARCHERFISH (Toxotes jaculatrix)
+- Alberto Vailati, Luca Zinnato & Roberto Cerbino, “How Archer Fish Achieve a Powerful Impact: Hydrodynamic Instability of a Pulsed Jet in Toxotes jaculatrix,” PLOS ONE 7(10):e47867 (2012). Archerfish shooting at a target on clear film; recorded at 400 fps and originally played at 25 fps. Footage and thumbnail inset from the Commons release, CC BY 2.5. https://commons.wikimedia.org/wiki/File:Archer_fish_shooting_at_prey.ogv ; https://doi.org/10.1371/journal.pone.0047867
+- coenobita, exact species photographs, CC BY 4.0. https://www.inaturalist.org/photos/637294575 ; https://www.inaturalist.org/photos/637294559
+- iNaturalist contributor of the near-surface field photograph, CC0 1.0. https://www.inaturalist.org/photos/747257207
+
+0:20–0:40 • OGRE-FACED SPIDER (Deinopis spinosa)
+- Meghan Waldon, real spider holding its capture net and face photograph; CC BY 4.0. https://www.inaturalist.org/photos/747071068 ; https://www.inaturalist.org/photos/747070869 ; https://www.inaturalist.org/photos/574431371
+- harrier, alternate field photograph with net; CC BY 4.0. https://www.inaturalist.org/photos/561689731
+- Alex Abair, prey-wrapping photograph; CC BY 4.0. https://commons.wikimedia.org/wiki/File:Deinopis_spinosa_416462459.jpg
+- Jay A. Stafstrom, Peter Michalik & Eileen A. Hebets, “Sensory system plasticity in a visually specialized, nocturnal spider,” Scientific Reports 7:46627 (2017), Figure 2A, cropped to the photograph; CC BY 4.0. https://doi.org/10.1038/srep46627
+- References for airborne sensory ability: Stafstrom et al., “Ogre-Faced, Net-Casting Spiders Use Auditory Cues to Detect Airborne Prey,” Current Biology 30(24), 5033–5039 (2020). https://pubmed.ncbi.nlm.nih.gov/33125863/
+
+0:40–0:57 • BLACK HERON (Egretta ardesiaca)
+- amantedarmanin, black heron field photographs in various hunting postures, CC BY 4.0. https://www.inaturalist.org/photos/628956068 ; https://www.inaturalist.org/photos/628955324 ; https://www.inaturalist.org/photos/628955599 ; https://www.inaturalist.org/photos/628956113
+- Tom Heijnen, black heron wings spread field photograph, CC BY 4.0. https://www.inaturalist.org/photos/584870380
+- Neil Strickland, black herons canopy feeding east of Antananarivo, Madagascar, CC BY 2.0. https://commons.wikimedia.org/wiki/File:Egretta_ardesiaca_i.jpg
+- Species reference, HeronConservation. https://heronconservation.org/herons-of-the-world/list/black-heron/
+
+0:57–1:18 • VENUS FLYTRAP ANEMONE
+- NOAA Ocean Exploration, 2017 American Samoa Expedition, “Venus Flytrap Anemone,” Dive 07 footage, public domain (U.S. government). Audio muted, expedition introduction removed, and a brief closure replay is labelled. No prey capture asserted for the shown shot. https://archive.oceanexplorer.noaa.gov/okeanos/explorations/ex1702/dailyupdates/media/video/dive07_anemone/anemone_1280x720.mp4
+- NOAA Ocean Exploration reference: https://oceanexplorer.noaa.gov/multimedia/venus-flytrap-anemone/
+
+1:18–1:30 • PART 24 TEASER
+- Werner Baumgartner, Florian Fidler, Agnes Weth, Martin Habbecke, Peter Jakob, Christoph Butenweg & Wolfgang Böhme, “Investigating the Locomotion of the Sandfish in Desert Sand Using NMR-Imaging,” PLOS ONE 3(10):e3309 (2008), Video S1 (above-view real-time lab footage), CC BY 2.5. https://doi.org/10.1371/journal.pone.0003309.s003
+
+Licenses: https://creativecommons.org/licenses/by/4.0/ ; https://creativecommons.org/licenses/by/2.5/ ; https://creativecommons.org/licenses/by/2.0/ ; https://creativecommons.org/publicdomain/zero/1.0/
+Narration: British English synthetic voice, Kokoro-82M bm_george, Apache 2.0. https://huggingface.co/hexgrad/Kokoro-82M
+Music: original synthesized instrumental score.

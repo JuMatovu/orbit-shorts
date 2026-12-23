@@ -1,0 +1,33 @@
+ORBIT SHORTS WILDLIFE | ANIMALS YOU NEVER KNEW EXISTED | PART 42
+GET AWAY WITHOUT RUNNING
+
+Suggested YouTube title: This Fish Ties Itself in a Knot | Animals You Never Knew Existed, Part 42
+Alternative: How Four Animals Stay Safe Without Running
+Suggested selectable frame in the YouTube Shorts app: 00:00.56, actual knot footage under the “IT TIES A KNOT.” headline. The separate JPG features the armadillo in a real rolled posture as a Site poster.
+A hagfish ties itself in a knot, a hognose snake plays dead, a peacock butterfly opens four eyespots, and a southern three-banded armadillo rolls into armor. Actual animals only. Part 43 starts with a fish that lets another species raise its young.
+#Shorts #Wildlife #AnimalFacts #Hagfish #Nature
+
+MEDIA NOTES
+The opening is genuine NOAA deep-sea footage replayed in a track crop for visibility. The footage shows the knot, not a slime release or an attack. The hognose is represented by one genuine photographic encounter; no claim of live movement or any method of provoking behavior. The real butterflies are basking, not in an observed predator encounter; the bird-response description refers to separate published research. The armadillo postures are separate real photographs, editorially cut one to the next, not animated or represented as a single event.
+
+00:00–00:21.78 · Hagfish
+- NOAA Ocean Exploration, 2023 Shakedown and EXpRESS West Coast Exploration, Dive 02, “Hagfish”. U.S. public-domain media per NOAA's production and usage guidance. Original deep-sea video excerpt, reframed and replayed; the words “SLOWED REPLAY” identify the slowed shot. No source audio. https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-express-ex2301-gallery-media-ex2301-dive02-hagfish/ ; https://oceanexplorer.noaa.gov/faqs/ .
+
+00:21.78–00:41.75 · Hognose snake
+- U.S. Fish & Wildlife Service, Prime Hook National Wildlife Refuge, “Hognose snake playing dead,” public-domain field photograph, reframed at different sizes without implying live motion. https://www.flickr.com/photos/usfwsnortheast/11713828454/ ; https://commons.wikimedia.org/wiki/File:Hognose_snake_playing_dead_%2811713828454%29.jpg .
+- General behavior source: National Park Service, “Eastern Hog-nosed Snake,” https://home.nps.gov/caco/learn/nature/eastern-hog-nosed-snake.htm . The edit does not add species identification to the photo.
+
+00:41.75–01:00.00 · European peacock butterfly (Aglais io)
+- Gail Hampshire / gailhampshire, “European Peacock (Aglais io) butterflies sunbathing”, CC BY 2.0. Genuine basking video; cropped excerpts and freeze frames. No audio or synthesized animal movement added. https://www.flickr.com/photos/gails_pictures/17163225016/ ; https://commons.wikimedia.org/wiki/File:European_Peacock_(Aglais_io)_butterflies_sunbathing.webm .
+- Eyespot effects in a separate experiment: Vallin et al., published study https://pmc.ncbi.nlm.nih.gov/articles/PMC1564111/ .
+
+01:00.00–01:19.00 · Southern three-banded armadillo (Tolypeutes matacus)
+- Walk posture: Barry Stewart, CC BY 4.0, cropped for vertical framing. https://www.inaturalist.org/observations/392718787 ; https://www.inaturalist.org/photos/719738786 .
+- Half-curled and fully rolled postures: Nicolas Olejnik, CC BY 4.0. Separate encounters, cropped for portrait layout; the fully rolled photo is also the cover. https://www.inaturalist.org/observations/229727726 ; https://www.inaturalist.org/photos/407811543 ; https://www.inaturalist.org/observations/1634730 ; https://www.inaturalist.org/photos/2005150 .
+- Smithsonian National Zoo, La Plata three-banded armadillo: https://nationalzoo.si.edu/animals/la-plata-three-banded-armadillo .
+
+01:19.00–01:30.00 · Part 43 teaser (Synodontis multipunctatus)
+- Mario Rubio García, true cuckoo catfish photograph, CC BY 2.0; cropped and reframed with a simple editorial move, not footage of an encounter. https://commons.wikimedia.org/wiki/File:Synodontis-multipunctatus.jpg .
+
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ ; CC BY 2.0 https://creativecommons.org/licenses/by/2.0/ .
+British English Kokoro-82M bm_george narration, Apache 2.0: https://huggingface.co/hexgrad/Kokoro-82M . Original instrumental score and editorial sound design. Vertical 1080 × 1920, 90 seconds, 60 fps.

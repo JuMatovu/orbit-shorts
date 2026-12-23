@@ -1,0 +1,66 @@
+[
+  {
+    "episode": 2,
+    "phase": "SHORTEST",
+    "seconds": 105,
+    "title": "Three Years for One Evening",
+    "description": "A Tisza mayfly, a male California red scale and a fig-pollinating wasp show how much can happen in a few hours after emergence.",
+    "alt": "Three-part collage showing an actual Tisza mayfly among grass, a labeled 1911 specimen plate of male California red scale, and an orange fig-pollinating wasp at a green fig opening. Headline: Adult lives, only hours."
+  },
+  {
+    "episode": 3,
+    "phase": "SHORTEST",
+    "seconds": 105,
+    "title": "One Low Tide to Live",
+    "description": "Meet a male twisted-wing insect that doesn't eat as an adult, Danube mayflies with just one evening on the wing, and a marine midge that has about one low tide to reproduce.",
+    "alt": "Real three-panel montage of an adult twisted-wing insect, a marine midge electron micrograph and a Danube mayfly with translucent wings. Headline: Only hours to live. Red Part 3 badge."
+  },
+  {
+    "episode": 4,
+    "phase": "LONGEST",
+    "seconds": 105,
+    "title": "Three Creatures That Live for Centuries",
+    "description": "A bowhead whale may live beyond 200 years, a Greenland shark was estimated at 392 ± 120 years, and the great age of an ocean quahog called Ming is recorded in its real 507-year shell.",
+    "alt": "Photographic collage of a Greenland shark, a surfacing bowhead whale and ocean quahog shells, with the headline Living for Centuries and a red Part 4 badge."
+  },
+  {
+    "episode": 5,
+    "phase": "LONGEST",
+    "seconds": 105,
+    "title": "The Ocean’s 200-Year Secrets",
+    "description": "Meet the red sea urchin, orange roughy and rougheye rockfish, and discover the evidence behind their century-spanning lives.",
+    "alt": "A real orange roughy, red sea urchin and rougheye rockfish collage with bold white and yellow text: “Ocean Life / 200 Years?”"
+  },
+  {
+    "episode": 6,
+    "phase": "LONGEST",
+    "seconds": 105,
+    "title": "A Spider That Lived 43 Years",
+    "description": "A 43-year-old trapdoor spider, a tuatara that can pass a century, and Jonathan, the Seychelles giant tortoise whose estimated 190th birthday was in 2022.",
+    "alt": "Three real photos: Jonathan the giant tortoise, a labeled Australian Museum trapdoor spider specimen, and a tuatara; headline 43-YEAR-OLD SPIDER?!"
+  },
+  {
+    "episode": 7,
+    "phase": "LONGEST",
+    "seconds": 105,
+    "title": "Older Than Civilizations",
+    "description": "Hawaiian gold coral, deep-sea black coral and a glass sponge with a staggering 11,000 ± 3,000-year age estimate.",
+    "alt": "Three genuine photographs: golden branching coral, orange black coral and a labeled glass sponge specimen; Thousands of Years, Part 7."
+  },
+  {
+    "episode": 8,
+    "phase": "LONGEST",
+    "seconds": 105,
+    "title": "The River's Ancient Lives",
+    "description": "Three freshwater animals can outlive generations: lake sturgeon, a bigmouth buffalo whose age was estimated at 148 years, and a Finnish freshwater pearl mussel estimated at 178 years old.",
+    "alt": "Genuine lake sturgeon, bigmouth buffalo and freshwater pearl mussel photo montage with red Part 8 badge and River Animals / 100+ Years headline."
+  },
+  {
+    "episode": 9,
+    "phase": "LONGEST",
+    "seconds": 105,
+    "title": "Centuries Beneath the Waves",
+    "description": "A Pacific geoduck, a cold-seep tubeworm and Mediterranean red coral reveal remarkable long lives, from a 179-year sample to a colony lifespan modeled at 532 years.",
+    "alt": "Real photographs of a Pacific geoduck, cold-seep tubeworms and red coral with headline ANIMALS THAT OUTLIVE US."
+  }
+]

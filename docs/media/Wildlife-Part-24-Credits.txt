@@ -1,0 +1,35 @@
+ORBIT SHORTS WILDLIFE | ANIMALS YOU NEVER KNEW EXISTED | PART 24
+SWIMS THROUGH SAND.
+
+Suggested YouTube title: This Lizard Swims Through Sand | Animals You Never Knew Existed, Part 24
+Alternative: Where Did the Lizard Go? Four Animals Built for Sand
+Suggested Shorts app thumbnail frame: 00:05.95, where the title meets the close-up of a real sandfish skink. The separate JPG is for the Site and other surfaces that take a custom still.
+
+A sandfish skink disappears under the surface. A trap-jaw ant uses its jaws to jump out of a pit. A beetle collects water in the Namib fog, and an addax walks across sand on broad hooves. Watch to the end for a real research recording that leads into Part 25.
+#Shorts #Wildlife #Sandfish #AnimalFacts #Nature
+
+PRODUCTION NOTES
+Full-screen 9:16, 1080 × 1920, 60 fps, 90 seconds. All animals shown are genuine, including the published research figures and real laboratory footage. The ant and lizard archive consists of actual captured frames. The scan is an authentic single published NMR image, not a generated view. Titles, gentle camera moves on still photographs, color/contrast, crops and layout are editorial. The audio at the end is the authentic recorded call mixed into the teaser, not a replacement animal sound. Original instrumental score; British English synthetic Kokoro-82M bm_george narration, Apache 2.0: https://huggingface.co/hexgrad/Kokoro-82M .
+
+MEDIA AND SOURCE ATTRIBUTIONS
+0:00–0:20.55 · Sandfish skink, Scincus scincus
+- Sandfish partly submerged and on dune: dhfischer, CC BY 4.0, edited crops with titles and editorial motion. Original observation: https://www.inaturalist.org/observations/94974436 ; photos https://www.inaturalist.org/photos/157610414 and https://www.inaturalist.org/photos/157610434 . Cover derives from the first image.
+- Authentic release onto sand (Video S1) and published NMR image showing the real animal beneath dry sand (Figure 3): Werner Baumgartner, Florian Fidler, Agnes Weth, Martin Habbecke, Peter Jakob, Christoph Butenweg and Wolfgang Böhme (2008), “Investigating the Locomotion of the Sandfish in Desert Sand Using NMR-Imaging,” PLOS ONE 3(10):e3309, CC BY 2.5. Lab release cropped and replayed slower with captions. NMR still cropped, scale retained. https://doi.org/10.1371/journal.pone.0003309 ; https://doi.org/10.1371/journal.pone.0003309.s003 ; https://doi.org/10.1371/journal.pone.0003309.g003 .
+
+0:20.55–0:40.40 · Trap-jaw ant, Odontomachus brunneus
+- Figure 1A real study ant photo and Video S2 successful escape from a pit: Fredrick J. Larabee and Andrew V. Suarez (2015), “Mandible-Powered Escape Jumps in Trap-Jaw Ants Increase Survival Rates during Predator–Prey Encounters,” PLOS ONE 10(5):e0124871, CC BY 4.0. Single panel cropped; lab footage shortened, slowed and replayed. https://doi.org/10.1371/journal.pone.0124871 ; https://doi.org/10.1371/journal.pone.0124871.s002 ; https://doi.org/10.1371/journal.pone.0124871.g001 .
+
+0:40.40–0:58.60 · Namib fog-basking beetle, Onymacris unguicularis
+- Field context image (Figure 2 Namib fog): Thomas Nørgaard, Martin Ebner and Marie Dacke (2012), “Animal or Plant: Which Is the Better Fog Water Collector?”, PLOS ONE 7(4):e34603, CC BY 2.5. Cropped/reframed. https://doi.org/10.1371/journal.pone.0034603.g002 .
+- Photographed fog-basking posture with the original angle graphic: Thomas Nørgaard and Marie Dacke (2010), “Fog-basking behaviour and water collection efficiency in Namib Desert Darkling beetles,” Frontiers in Zoology 7:23, Figure 4 supplementary image, CC BY 2.0. Brightened and reframed. https://doi.org/10.1186/1742-9994-7-23 .
+- Genuine beetle photograph on sand (not a photograph of fog collection): observation 213632832 photo 377561445, CC0 1.0, cropped/reframed. https://www.inaturalist.org/photos/377561445 .
+
+0:58.60–1:17.60 · Addax, Addax nasomaculatus
+- Addax side profile and cropped legs: Adi Peter, CC BY 4.0. https://www.inaturalist.org/observations/340024621 ; https://www.inaturalist.org/photos/618680978 .
+- Close pair in a Moroccan reintroduction reserve: Vsevolod, CC BY 4.0, cropped/reframed. https://www.inaturalist.org/photos/249831272 .
+- Natural history: Smithsonian's National Zoo, Addax. https://nationalzoo.si.edu/animals/addax .
+
+1:17.60–1:30.00 · Part 25 teaser, mudskipper Periophthalmodon septemradiatus
+- Authentic territorial call emitted in a captive research recording: G. Polgar, S. Malavasi, G. Cipolato, V. Georgalas, J. A. Clack and P. Torricelli (2011), “Acoustic Communication at the Water’s Edge: Evolutionary Insights from a Mudskipper,” PLOS ONE 6(6):e21434, CC BY 2.5. Original source combines real video (left) with an oscillogram and spectrogram (right); the edit crops to the real video, takes a brief sound excerpt, gently high-pass filters/levels it, and freezes a genuine source frame during the outro. https://doi.org/10.1371/journal.pone.0021434.s007 .
+
+License links: https://creativecommons.org/licenses/by/4.0/ ; https://creativecommons.org/licenses/by/2.5/ ; https://creativecommons.org/licenses/by/2.0/ ; https://creativecommons.org/publicdomain/zero/1.0/ .

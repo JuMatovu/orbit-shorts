@@ -1,0 +1,207 @@
+[
+  {
+    "part": 67,
+    "hook": "That’s a Shark Egg?",
+    "species": "Port Jackson shark, green lacewing, red-eyed treefrog and Australian brush-turkey.",
+    "cover_alt": "A real corkscrew-shaped Port Jackson shark egg case."
+  },
+  {
+    "part": 68,
+    "hook": "This Parrot Drinks With a Brush",
+    "species": "Rainbow lorikeet, northern flicker, Chacoan horned frog and alligator snapping turtle.",
+    "cover_alt": "A real rainbow lorikeet at a flower."
+  },
+  {
+    "part": 69,
+    "hook": "The Seabird That Smells Like Citrus",
+    "species": "crested auklet, striped skunk, turkey vulture and muskox",
+    "cover_alt": "Real crested auklet with the title Smells Like What"
+  },
+  {
+    "part": 70,
+    "hook": "They See by Touch",
+    "species": "Star-nosed mole, harbour seal, northern raccoon and mallard.",
+    "cover_alt": "A real star-nosed mole showing its unusual nose."
+  },
+  {
+    "part": 71,
+    "hook": "The Animal Inside a Glass Barrel",
+    "species": "Barrel-living hyperiid amphipod, larvacean, chain salp and helmet jelly.",
+    "cover_alt": "A genuine transparent salp barrel with an animal inside.",
+    "captioned": true
+  },
+  {
+    "part": 72,
+    "hook": "Going Backwards on Purpose",
+    "species": "Rolling dung beetle, eastern pondhawk, southern dumpling squid and Anna’s hummingbird.",
+    "cover_alt": "A real dung beetle pushing a ball across bare ground."
+  },
+  {
+    "part": 73,
+    "hook": "A Dust Bath That Digs",
+    "species": "American bison, black-tailed prairie dog, bumphead parrotfish and hippopotamus.",
+    "cover_alt": "A real American bison rolling in dust."
+  },
+  {
+    "part": 74,
+    "hook": "How Can an Animal Live for Centuries?",
+    "species": "Greenland shark, ocean quahog, red sea urchin and Aldabra giant tortoise",
+    "cover_alt": "Real Greenland shark with the title Centuries Old"
+  },
+  {
+    "part": 75,
+    "hook": "Life on a Short Clock",
+    "species": "Luna moth, turquoise killifish, sign eviota and Danube mayfly.",
+    "cover_alt": "A real luna moth showing green wings."
+  },
+  {
+    "part": 76,
+    "hook": "How Animals Hear What We Can’t",
+    "species": "Barn owl, bat-eared fox, greater wax moth and bold jumping spider.",
+    "cover_alt": "A real barn owl showing its heart-shaped facial disk."
+  },
+  {
+    "part": 77,
+    "hook": "That’s a Fish, Not a Leaf",
+    "species": "Leafy seadragon, chameleon prawn, sargassumfish and Bargibant’s pygmy seahorse.",
+    "cover_alt": "A genuine wild leafy seadragon on a black background."
+  },
+  {
+    "part": 78,
+    "hook": "Is That Animal Really Smiling?",
+    "species": "Quokka, spotted hyena, rhesus macaque and kea.",
+    "cover_alt": "A real wild quokka looking straight at the camera."
+  },
+  {
+    "part": 79,
+    "hook": "Life on Black Lava",
+    "species": "Galápagos penguin, Isabela lava lizard, Hawaiian nēnē and dark lava cricket",
+    "cover_alt": "Real Galápagos penguins on coastal basalt with the title Penguin on Lava"
+  },
+  {
+    "part": 80,
+    "hook": "Hunters With a Trick",
+    "species": "Antlion, bolas spider, green heron and thresher shark.",
+    "cover_alt": "A real spiral antlion pit from the original research footage."
+  },
+  {
+    "part": 81,
+    "hook": "They Carry Their Babies Where?",
+    "species": "Wolf spider, midwife toad, Darwin’s frog and sea spider.",
+    "cover_alt": "A real wolf spider carrying hatchlings on her back."
+  },
+  {
+    "part": 82,
+    "hook": "How They Glide Without Wings",
+    "species": "Paradise tree snake, Wallace’s flying frog, Krefft’s glider and Atlantic flyingfish.",
+    "cover_alt": "A real paradise tree snake coiled around a branch."
+  },
+  {
+    "part": 83,
+    "hook": "How a Forest Gets Planted",
+    "species": "Central American agouti, keel-billed toucan, Egyptian fruit bat and green-head ant.",
+    "cover_alt": "A real forest agouti on the ground."
+  },
+  {
+    "part": 84,
+    "hook": "The Nest With More Than One Front Door",
+    "species": "Monk parakeet, greater ani, banded mongoose and European paper wasp",
+    "cover_alt": "Real monk parakeet and twig nest with the title Nest Apartments"
+  },
+  {
+    "part": 85,
+    "hook": "The Reef’s Cleaning Stations",
+    "species": "Bluestreak cleaner wrasse, Pederson’s cleaner shrimp, reef manta and green sea turtle.",
+    "cover_alt": "A genuine photograph of marine cleaning behavior."
+  },
+  {
+    "part": 86,
+    "hook": "How Animals Try to Protect Themselves",
+    "species": "Sumatran orangutan, red-fronted brown lemur, wood ant and house finch.",
+    "cover_alt": "A real wild orangutan, not the study subject."
+  },
+  {
+    "part": 87,
+    "hook": "Which One Is a True Eel?",
+    "species": "Two-toed amphiuma, aquatic caecilian, Volta’s electric eel and snipe eel.",
+    "cover_alt": "Real two-toed amphiuma on a white background with the question Which Is the Eel?"
+  },
+  {
+    "part": 88,
+    "hook": "Why Birds Dance",
+    "species": "Sandhill crane, Clark’s grebe, long-tailed manakin and lesser prairie-chicken.",
+    "cover_alt": "Two genuine sandhill cranes displaying with raised wings."
+  },
+  {
+    "part": 89,
+    "hook": "Feet That Break the Rules",
+    "species": "Water strider, American coot, Colorado Desert fringe-toed lizard and western pygmy marmoset",
+    "cover_alt": "Real water strider standing on water with the title Look Below Its Feet"
+  },
+  {
+    "part": 90,
+    "hook": "Life Where the Light Runs Out",
+    "species": "Mexican free-tailed bat, edible-nest swiftlet, cave salamander and Benton County cave crayfish.",
+    "cover_alt": "Real bats flowing from a roost at dusk."
+  },
+  {
+    "part": 91,
+    "hook": "Why Animals Leave Their Old Skin Behind",
+    "species": "Emperor dragonfly, blue crab, corn snake and king penguin.",
+    "cover_alt": "An authentic emperor dragonfly beside its old casing."
+  },
+  {
+    "part": 92,
+    "hook": "What Can Stripes Do?",
+    "species": "Plains zebra, Bengal tiger, ocellaris clownfish and zebra shark.",
+    "cover_alt": "A real pair of zebras and a crop of their stripes."
+  },
+  {
+    "part": 93,
+    "hook": "What Animals Wear",
+    "species": "Brown-throated sloth, collector urchin, masked hunter nymph and Atlantic carrier snail.",
+    "cover_alt": "A real brown-throated sloth with a green-tinted coat."
+  },
+  {
+    "part": 94,
+    "hook": "How Animals Carry Lunch for Later",
+    "species": "Honeypot ants, golden hamster, Bactrian camel and western fat-tailed dwarf lemur",
+    "cover_alt": "Actual honeypot ant workers with amber stores and the title These Ants Are Full"
+  },
+  {
+    "part": 95,
+    "hook": "Hands That Aren’t Hands",
+    "species": "Giant panda, aye-aye, kinkajou and African grey parrot.",
+    "cover_alt": "A real giant panda gripping bamboo."
+  },
+  {
+    "part": 96,
+    "hook": "Four Ways Animals Keep Cool",
+    "species": "Black-tailed jackrabbit, Saharan silver ant, wood stork and Cape ground squirrel.",
+    "cover_alt": "A real black-tailed jackrabbit with its tall ears visible."
+  },
+  {
+    "part": 97,
+    "hook": "Wildlife That Came Back",
+    "species": "Black-footed ferret, Mauritius kestrel, California condor and Przewalski’s horse.",
+    "cover_alt": "A recently released black-footed ferret looking out from its burrow."
+  },
+  {
+    "part": 98,
+    "hook": "Bigger Than You’d Expect",
+    "species": "Giant Pacific octopus, Goliath frog, Eastern Hercules beetle and giant otter.",
+    "cover_alt": "Genuine giant Pacific octopus footage from NOAA Fisheries."
+  },
+  {
+    "part": 99,
+    "hook": "The Night Shift",
+    "species": "Philippine tarsier, fennec fox, common genet and North American porcupine",
+    "cover_alt": "Real Philippine tarsier with large natural eyes and the title After Dark"
+  },
+  {
+    "part": 100,
+    "hook": "Ancient Branches, Living Animals",
+    "species": "Tuatara, African coelacanth, chambered nautilus and lake sturgeon.",
+    "cover_alt": "A genuine tuatara portrait posing the question Not a Lizard?"
+  }
+]

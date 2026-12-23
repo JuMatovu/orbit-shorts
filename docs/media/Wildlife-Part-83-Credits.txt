@@ -1,0 +1,33 @@
+ORBIT SHORTS / WILDLIFE
+Animals You Never Knew Existed — Part 83
+Shorts upload title: Who Planted This? | Animals You Never Knew Existed — Part 83
+Episode headline: How a Forest Gets Planted
+Suggested clean in-video Shorts cover: 00:04.32. Separate native vertical JPG supplied for sites.
+
+Description:
+An agouti hides seeds, a toucan can carry them in its gut, a fruit bat leaves them behind, and a green-head ant grips an edible handle on a seed. Four real animals help move plants through a forest. Next: the parrot nest with more than one front door.
+
+#Shorts #Wildlife #Agouti #Toucan #FruitBat #Ants #AnimalFacts
+
+VISUAL CREDITS
+• Exact Part 82 continuity footage: wild Central American agouti (Dasyprocta punctata), Leo Jiménez, Creative Commons Attribution 3.0, https://commons.wikimedia.org/wiki/File:Central_American_agouti.webm. Same official rendition as Part 82. Excerpt starts at native 22.70s. The recorded agouti searches beside a fallen log; the file is not presented as proof of seed burial.
+• Portrait and cover: Central American agouti, Irene (aparrot1), CC0 1.0, https://www.inaturalist.org/photos/416891615 and https://www.inaturalist.org/observations/234498877. No added seed or facial manipulation.
+• Actual agouti eating fruit: Pierre Benard, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Dasyprocta_punctata_(Mexico).jpg. A separate wild observation.
+• Keel-billed toucan (Ramphastos sulfuratus), Anthony Batista, CC BY 4.0, native field photo in Panama, https://www.inaturalist.org/photos/395958583 and https://commons.wikimedia.org/wiki/File:Ramphastos_sulfuratus,_Cerro_Ancon_Reserve,_Panama_City_395958583.jpg. Actual bird at ripe palm fruit: Glynn Morris, CC BY 4.0, https://www.inaturalist.org/photos/246279190 and documented feeding observation https://www.inaturalist.org/observations/143589161. Close bill photo from Costa Rica: Andy Morffew, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Keel_Bill_(16284951633).jpg. No specific photograph is claimed to show seed regurgitation.
+• Exact Egyptian fruit bat (Rousettus aegyptiacus) roost motion in Israel: Zachi Evenor, reviewed Creative Commons Attribution 3.0, https://commons.wikimedia.org/wiki/File:Israeli_Bats_-_26_September_2015.webm and https://commons.wikimedia.org/wiki/File:Bats_-_19.9.2015.webm. Separate authentic field video sections; excerpted, cropped and muted. No seed release is visible.
+• Egyptian fruit bat at pieces of orange, Arpingstone, public-domain dedication, https://commons.wikimedia.org/wiki/File:Egyptian.fruitbat.arp.jpg. Photo taken at Cotswold Wildlife Park, England, not in the wild or part of the seed study.
+• Exact green-head ant (Rhytidoponera metallica), Philipp Hoenle, CC0 1.0, https://www.inaturalist.org/photos/333845195 and verified Commons https://commons.wikimedia.org/wiki/File:Rhytidoponera_metallica_333845195.jpg.
+• Genuine photo of R. metallica carrying an Acacia neurophylla seed by its elaiosome: Benoit Guenard photographer, Figure 1A in Szabolcs Lengyel, Aaron D. Gove, Andrew M. Latimer, Jonathan D. Majer and Robert R. Dunn, PLOS ONE 2009, https://doi.org/10.1371/journal.pone.0005480.g001. Creative Commons Attribution as published; UC open repository links CC BY 4.0 at https://escholarship.org/uc/item/9s28544d. Only actual photograph in panel A, map excluded.
+• Real seed close-ups showing an elaiosome in a different example (Viola elatior): Hans Stuessi, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Compilation_of_seeds_with_elaiosomes_9.jpg. Not the same seed genus pictured in the ant’s mandibles.
+• Exact Part 84 teaser: monk parakeet (Myiopsitta monachus) naturally moving about a stick nest, G. M. Hampshire, CC BY 2.0, https://www.flickr.com/photos/gails_pictures/54241838458/. Same source and native offset as the next episode, beginning 2.40s. Nest-building footage does not independently show multiple entrances.
+• Cache graphic is an original Orbit Shorts schematic, labeled as simplified and not animal footage. It shows one possible fate of a cached seed, not a time lapse of the real photo or clip.
+
+FACTS
+• Agouti dispersal and caching: Patrick A. Jansen and colleagues, https://doi.org/10.1073/pnas.1205184109 (documented seed recaching by Central American agoutis).
+• Toucan research: Smithsonian Tropical Research Institute airborne seed-dispersal work, https://insider.si.edu/2011/07/toucans-wearing-gps-backpacks-help-smithsonian-scientists-study-seed-dispersal/, and Rainforest Alliance species account https://www.rainforest-alliance.org/species/keel-billed-toucan/. Not all ingested seeds disperse by the same route.
+• Egyptian fruit bat behavior and seed dispersal: I. Izhaki, C. Korine and Z. Arad, https://doi.org/10.1007/BF00328820 and https://pubmed.ncbi.nlm.nih.gov/28307055/. Large seeds may be spat out and some smaller ones can pass through the gut.
+• Ant transport and seed attachments: Lengyel et al. and credited photograph, https://doi.org/10.1371/journal.pone.0005480.
+
+SCORE, NARRATION AND LICENSE LINKS
+Original Orbit Shorts score and graphics. No fabricated animal sounds. Kokoro v1.0 licensed voice (bm_george), https://huggingface.co/hexgrad/Kokoro-82M.
+CC BY 2.0 https://creativecommons.org/licenses/by/2.0/ · CC BY 3.0 https://creativecommons.org/licenses/by/3.0/ · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ · CC0 https://creativecommons.org/publicdomain/zero/1.0/. Source assets reframed and excerpted for sequence. Use does not imply endorsement. Native 1080×1920 60 fps, exact 90s, Rec.709 limited H.264 and AAC stereo. Phone-safe captions burned in alongside a separate SRT.

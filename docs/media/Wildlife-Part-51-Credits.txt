@@ -1,0 +1,49 @@
+ANIMALS YOU NEVER KNEW EXISTED • PART 51
+Thousands Move Like One
+90-second original vertical edit. Narration and original score produced for the series. All animal visuals are real. The colored fish paths are explicitly labeled as a research visualization of a filmed event.
+
+00:00–00:21 • European starling (Sturnus vulgaris)
+Karen Roe, “Starling Murmuration,” Strumpshaw Fen, Norfolk, UK, CC BY 2.0. Exact continuation from Part 50 (first seven seconds, original field footage at 39.65–46.65). Additional genuine cuts elsewhere in the clip. Reframing and editorial treatment only. The footage is not presented as original data for the neighbor-count study.
+https://commons.wikimedia.org/wiki/File:Flock_of_starlings_(Sturnus_vulgaris).webm
+https://www.flickr.com/photos/karen_roe/38609728842/
+Bernard Spragg. NZ, “Starling.” (actual individual starling), CC0. Portrait reference photographed in Christchurch, New Zealand; not represented as an individual from the UK flock.
+https://commons.wikimedia.org/wiki/File:Starling._(15004973662).jpg
+Caroline Legg/cazalegg, “Starling Murmuration – ‘The Bird’,” CC BY 2.0. Actual flock photographed at Gretna, Dumfries and Galloway. Still shown in edit and postercard; cropped and globally brightened for legibility.
+https://commons.wikimedia.org/wiki/File:Starling_Murmuration_-'The_Bird'_(49014710416).jpg
+Science: Michele Ballerini et al., PNAS field study reconstructing neighbor interactions, https://doi.org/10.1073/pnas.0711437105; Alessandro Attanasi et al., Nature Physics, “Information transfer and behavioural inertia in starling flocks,” https://doi.org/10.1038/nphys3035.
+
+00:21–00:40 • Rummy-nose tetra (Petitella rhodostoma; study: Hemigrammus rhodostomus)
+Igor Balashov, iNaturalist 183323833 / photo 319808594, CC BY 4.0. Real close-up from Oceanarium Kazka, cropped around one fish. A separate aquarium photograph, not a still from the lab test.
+https://www.inaturalist.org/observations/183323833
+https://inaturalist-open-data.s3.amazonaws.com/photos/319808594/large.jpg
+Li Jiang, Luca Giuggioli, Andrea Perna, Ramón Escobedo, Valentin Lecheval, Clément Sire, Zhangang Han and Guy Theraulaz, “Identifying influential neighbors in animal flocking,” PLOS Computational Biology, 2017, CC BY 4.0. Video S1: real rummy-nose tetra U-turn; Video S2: author visualization of the same filmed turn, not a simulation. Cropped active areas, exact turn timing retained and second pass marked replay.
+https://doi.org/10.1371/journal.pcbi.1005822
+https://doi.org/10.1371/journal.pcbi.1005822.s001
+https://doi.org/10.1371/journal.pcbi.1005822.s002
+
+00:40–01:00 • Desert locust (Schistocerca gregaria)
+Gil Ariel, Yotam Ophir, Sagi Levi, Eshel Ben-Jacob and Amir Ayali, “Individual Pause-and-Go Motion Is Instrumental to the Formation and Maintenance of Swarms of Marching Locust Nymphs,” PLOS One, 2014, CC BY 4.0; original Movie S3, true field observations of marching desert locust nymphs in the Negev (not the paper’s lab experiment, and not a simulation). Cropped and cut for length.
+https://doi.org/10.1371/journal.pone.0101636
+https://doi.org/10.1371/journal.pone.0101636.s018
+Christiaan Kooyman, actual solitary-phase desert locust photographed in Niger, 1990; dedicated to public domain by the creator. Shown as the same species in its separate, solitary phase, not as a marching juvenile.
+https://commons.wikimedia.org/wiki/File:Schistocerca_gregaria_solitary.jpg
+
+01:00–01:19 • Army ant (Eciton burchellii)
+Simon Garnier, Tucker Murphy, Matthew Lutz, Edward Hurme, Simon Leblanc, and Iain D. Couzin, “Stability and Responsiveness in a Self-Organized Living Architecture,” PLOS Computational Biology, 2013, CC BY 4.0. Supplementary Video S1 (.s004): original footage of a natural living bridge before removal only. The experimenter's later intervention is excluded.
+https://doi.org/10.1371/journal.pcbi.1002984
+https://doi.org/10.1371/journal.pcbi.1002984.s004
+
+01:19–01:30 • Next time / Schmidtea mediterranea
+Claire G. Stevenson and Wendy Scott Beane, live flatworm photograph, original study of Schmidtea mediterranea, PLOS ONE (2010), CC BY 2.5. A whole animal and one real photo crop show the head/eye spots, not a claim that the images literally show regeneration in progress.
+https://commons.wikimedia.org/wiki/File:Smediterranea.jpg
+https://doi.org/10.1371/journal.pone.0015310
+
+CC0 https://creativecommons.org/publicdomain/zero/1.0/
+CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+CC BY 2.5 https://creativecommons.org/licenses/by/2.5/
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+PLOS license versions documented in the publisher archival records. Visual edits: crop, exposure correction, editorial portrait framing, timing selections, and descriptive text.
+
+Suggested title: Thousands Move Like One | Animals You Never Knew Existed, Part 51
+Suggested caption: A flock turns. Five fish copy one another. Some locusts pause without halting the march. Then the ants turn part of themselves into a bridge.
+#Shorts #Wildlife #StarlingMurmuration #AnimalBehavior #AnimalsYouNeverKnewExisted

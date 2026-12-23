@@ -1,0 +1,42 @@
+ORBIT SHORTS / WILDLIFE • PART 49
+Animals You Never Knew Existed
+THAT MOVE MEANS SOMETHING
+
+Suggested YouTube title
+A Dance With Directions | Animals You Never Knew Existed, Part 49
+
+Suggested YouTube description
+A honeybee gives directions by dancing, a fiddler crab has an oversized signal, and a ring-tailed lemur can leave a message it doesn’t need to be there to deliver. Then watch a peacock’s fan in slow motion: the feathers shake, but the eyespots barely move. Part 50 begins with a fish on a beach.
+
+#Shorts #Wildlife #AnimalFacts #Honeybee #FiddlerCrab #RingTailedLemur #Peacock #OrbitShorts
+
+Cover
+Choose the clear, caption-free “THAT SHAKE TALKS” frame at about 00:66.0 in the YouTube mobile Shorts editor. Cover is a real peacock display frame from Dakin et al., PLOS ONE (2016), CC BY 4.0.
+
+MEDIA ATTRIBUTIONS
+
+0:00–0:21 • HONEYBEES
+- Tao Lin, Shihao Dong, Gaoying Gu, Fu Zhang, Xiuchuan Ye, Tianyi Wang, Ziqi Wang, Jianjun Li, James C. Nieh, Lars Chittka & Ken Tan, PNAS (2026), “The audience shapes the information content of the honey bee waggle dance,” Movies S1 and S2, CC BY 4.0. Original clips show the same forager under two audience conditions. Researchers used paint to identify bees. These colors are not naturally occurring animal markings. Real footage was selected and reframed, and the audio is a separate original narration and instrumental track. https://doi.org/10.1073/pnas.2518687123
+- The first shot reuses the exact stage of native Movie S1 previously introduced in Part 48. The narration about angle and duration summarizes the directional/distance code; it does not purport to calculate a real compass heading from this particular clip. https://content.ces.ncsu.edu/honey-bee-dance-language
+
+0:21–0:40 • SAND FIDDLER CRABS (Leptuca pugilator)
+- Eridan Xharahi, wild male plus close detail showing the real oversized claw, CC BY 4.0. https://www.inaturalist.org/photos/172805942 ; https://www.inaturalist.org/photos/172805905
+- Jody Shugart, natural sand fiddler crab aggregation and pair on the tidal flats, CC BY 4.0. https://www.inaturalist.org/photos/79224641 ; https://www.inaturalist.org/photos/79224647
+- These are separately photographed wild animals. No photo is presented as a documented wave, and the photos do not establish the sexes or motives of both members of the pictured pair. General waving behavior: “Synchronous waving in fiddler crabs: a review,” Royal Society. https://pmc.ncbi.nlm.nih.gov/articles/PMC6347057/
+
+0:40–1:00 • RING-TAILED LEMUR (Lemur catta)
+- Rafael Medina, portrait, wrist and face details of a wild ring-tailed lemur in Madagascar, CC BY 4.0. The wrist photograph shows the animal gripping a twig and is not presented as scent-marking footage. https://www.inaturalist.org/photos/2068076 ; https://www.inaturalist.org/photos/2068077 ; https://www.inaturalist.org/photos/2068078
+- William Stephens, wild ring-tailed lemur in the branches, CC BY 4.0. https://www.inaturalist.org/photos/64427867
+- n_armstrong, wild ring-tailed lemur in forest in Madagascar, CC0 1.0. https://www.inaturalist.org/photos/235042823
+- Exact species scent-marking overview, Duke Lemur Center. https://lemur.duke.edu/ring-tailed-lemur-scent-marking-and-breeding-season/
+
+1:00–1:19 • INDIAN PEAFOWL (Pavo cristatus)
+- Roslyn Dakin, Owen McCrossan, James F. Hare, Robert Montgomerie & Suzanne Amador Kane, PLOS ONE (2016), “Biomechanics of the Peacock’s Display,” original Supplementary Movie S1, CC BY 4.0. Real-time study footage first, followed by the original 5× slower frontal view and 10× slower rear view. The slowdowns are labeled. Original letterbox borders are cropped for mobile display and the peacock’s motion is unchanged. https://doi.org/10.1371/journal.pone.0152759.s002
+
+1:19–1:30 • PART 50 TEASER
+- Eric Wittman, “Grunion female spawning,” California grunion (Leuresthes tenuis) in the sand, CC BY 2.0. Actual female photographed ashore; narrow crop and wider view of the same source. https://commons.wikimedia.org/wiki/File:Grunion_female_spawning.jpg
+- California Department of Fish and Wildlife, California grunion biology and beach spawning. https://wildlife.ca.gov/Fishing/Ocean/Grunion
+
+License links: https://creativecommons.org/licenses/by/2.0/ ; https://creativecommons.org/licenses/by/4.0/ ; https://creativecommons.org/publicdomain/zero/1.0/
+Narration: British English synthetic voice, Kokoro-82M bm_george (Apache 2.0). https://huggingface.co/hexgrad/Kokoro-82M
+Music: original synthesized instrumental score; no simulated animal calls.

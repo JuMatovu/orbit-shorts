@@ -1,0 +1,43 @@
+ORBIT SHORTS / WILDLIFE
+Animals You Never Knew Existed — Part 48
+Shorts upload title: That Bird Climbs! | Animals You Never Knew Existed — Part 48
+Episode headline: Life on a Cliff
+YouTube Shorts selectable frame: 00:07.88. Separate native vertical thumbnail included for websites.
+
+Description:
+A wallcreeper flashes red on a sheer cliff. A desert bighorn sheep crosses ledges, a rock hyrax grips stone with rubbery footpads, and a torrent frog hangs on under flowing water. Real wild photography, footage and a clearly labelled frog experiment. Next: a bee whose dance gives directions.
+
+#Shorts #Wildlife #Wallcreeper #BighornSheep #Frog #AnimalFacts
+
+VISUAL SOURCES
+• Wallcreeper (Tichodroma muraria) on a vertical rock face, exact Part 47 carryover: David Álvarez / Naturaleza Cantábrica, CC BY 3.0. https://commons.wikimedia.org/wiki/File:Wallcreeper_(Tichodroma_muraria).webm. Official 720p derivative used, positions and timing preserved except editorial crops and cuts; the opening is from 33.80 seconds of the native recording.
+• Close wild wallcreeper photograph, Karsten Ste, CC BY, https://www.inaturalist.org/photos/772304084, observation https://www.inaturalist.org/observations/419106377.
+• Wallcreeper on rock with wings spread, still used as the site thumbnail: Christoph Moning, CC BY, https://www.inaturalist.org/photos/92252498, observation https://www.inaturalist.org/observations/57814718. Genuine animal and wing colours, not composited.
+• Desert bighorn sheep (Ovis canadensis nelsoni) on a cliff ledge: National Park Service, public domain as credited by U.S. Fish & Wildlife Service. https://www.fws.gov/media/desert-bighorn-sheep-cliff; original https://www.fws.gov/sites/default/files/2021-06/bighorn-on-cliff-credit-NPS.jpg.
+• Desert bighorn sheep in motion on open ground, Hemenway Park, Nevada: James Marvin Phelps, CC BY 3.0. https://commons.wikimedia.org/wiki/File:Desert_bighorn_sheep_at_Hemenway_Park_in_July_2011.webm. Official 480p transcode, excerpted and reframed; this shot does not show cliff climbing.
+• Wild desert bighorn herd on a ridge: Irene (iNaturalist), CC0, https://www.inaturalist.org/photos/637465326. Original photograph distinct from the government ledge photograph.
+• The rock hyrax (Procavia capensis) between boulders: Svyatoslav Knyazev, CC BY, https://www.inaturalist.org/photos/624574973, observation https://www.inaturalist.org/observations/342932743.
+• Rock hyrax side view on a rock: Zygy, CC0, https://www.inaturalist.org/photos/21714923, observation https://www.inaturalist.org/observations/14572844.
+• Rock hyrax walking, Procavia capensis johnstoni: avocat, CC BY, https://www.inaturalist.org/photos/20712865, observation https://www.inaturalist.org/observations/14003896. The footpads discussed in narration are not visible in this side view.
+• Another wild rock hyrax: Robin Fokker, CC BY, https://www.inaturalist.org/photos/485434329, observation https://www.inaturalist.org/observations/269951362. The actual hyrax sound was recorded separately.
+• Torrent frog / black-spotted rock skipper (Staurois guttatus) in the wild: John Witton on rock, CC BY, https://www.inaturalist.org/photos/517163254; Kelly Abram among wet stones, CC0, https://www.inaturalist.org/photos/582001295; Dan Osipov on a moss-covered rock, CC BY, https://www.inaturalist.org/photos/659044960. These are wild animals separate from the lab demonstrations.
+• True wet platform test (only excerpt before the animal loses contact) and separate LED body-contact video (lower torrent frog panel only): Thomas Endlein, W. Jon P. Barnes, Diana S. Samuel, Niall A. Crawford, Ang Bee Biaw, and Ulmar Grafe, PLOS ONE (2013). Both CC BY. Video S1 https://doi.org/10.1371/journal.pone.0073810.s003 and Video S3 https://doi.org/10.1371/journal.pone.0073810.s005. Excerpted, original speed, with identifying labels and with the S3 contact view cropped away from the other frog and charts. The bright zones are illuminated contact patches, not a thermal image or a generated frog.
+• Part 49 teaser, actual honeybee waggle dance: Tao Lin, Shihao Dong, Gaoying Gu, Fu Zhang, Xiuchuan Ye, Tianyi Wang, Ziqi Wang, Jianjun Li, James C. Nieh, Lars Chittka & Ken Tan, “The audience shapes the information content of the honey bee waggle dance,” PNAS (2026), Video S1, CC BY 4.0. https://doi.org/10.1073/pnas.2518687123. Native supplement https://pmc-oa-opendata.s3.amazonaws.com/PMC13056074.1/pnas.2518687123.sm01.m4v from 4.95 seconds; marks are applied by researchers to identify tracked bees.
+
+AUDIO
+• A real wild rock hyrax call in Namibia, exact field recording by dune_ninja, CC0 1.0. https://www.inaturalist.org/observations/272964769 and https://static.inaturalist.org/sounds/1395630.m4a?1745571626. 1.80–4.78-second excerpt, filtered for audibility.
+• Original synth score “Cliff” and graphics by Orbit Shorts; no imitation wildlife sounds. Licensed Kokoro voice bm_george for narration. https://huggingface.co/hexgrad/Kokoro-82M.
+
+SCIENCE
+• Wallcreeper structure and cliff behaviour: University of Zurich alpine ecology teaching material, https://microsite.geo.uzh.ch/alpecole/static/course/lessons/22/22m.htm.
+• Bighorn use of padded soles on rock: U.S. Fish & Wildlife Service, https://www.fws.gov/story/surveys-sierra; desert subgroup https://www.nps.gov/grca/learn/nature/bighorn-sheep.htm.
+• Rock hyrax body and pads: Smithsonian National Zoo https://nationalzoo.si.edu/animals/rock-hyrax.
+• Torrent frog attachment in water and large-surface contact: https://doi.org/10.1371/journal.pone.0073810.
+• Honeybee direction cues and waggle dance: https://doi.org/10.1073/pnas.2518687123.
+
+LICENSES
+CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+CC0 https://creativecommons.org/publicdomain/zero/1.0/
+iNaturalist photo and sound pages identify the individual licence applied to each source. The video uses authentic images, natural motion and one separate real call. Colour and crop changes are editorial and do not invent an animal movement. Credit does not imply endorsement.
+Native 1080 × 1920 vertical, 60 fps, H.264 Rec.709 limited, AAC stereo, 90 s. Caption sidecar supplied. 

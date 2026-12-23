@@ -1,0 +1,46 @@
+ORBIT SHORTS / WILDLIFE • PART 33
+Animals You Never Knew Existed
+FINDING THEIR FEET
+
+Suggested YouTube title
+This Fish Walks | Animals You Never Knew Existed, Part 33
+
+Suggested YouTube description
+Why would a fish need feet? The spotted handfish walks on its fins, an African jacana spreads its weight across floating leaves, a mole cricket has shovels for front legs, and a springtail turns one tiny leap into a backflip. Real wildlife photographs, burrow footage and high-speed lab footage. Part 34 opens on a flower look-alike that hunts.
+
+#Shorts #Wildlife #AnimalFacts #SpottedHandfish #Jacana #MoleCricket #Springtail #OrbitShorts
+
+Cover
+In YouTube's mobile app, choose the caption-free title frame with the genuine handfish at approximately 00:17.7. The standalone portrait JPG is for the catalog and promotions. Cover image: Barry Bruce, CSIRO (CC BY 3.0). Reframed from a real photograph.
+
+MEDIA ATTRIBUTIONS
+
+0:00–0:18 • SPOTTED HANDFISH (Brachionichthys hirsutus)
+- Lincoln Wong/CSIRO, “Brachionichthys hirsutus, Tasmania,” CC BY 3.0. The real photograph at the opening is the same one that previewed the species in Part 32. https://commons.wikimedia.org/wiki/File:Brachionichthys_hirsutus,_Tasmania.JPG
+- Barry Bruce/CSIRO, “The Endangered Spotted Handfish,” CC BY 3.0. The fish is shown resting on sand, with an editorial crop of its fin. https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_10_The_Endangered_Spotted_Handfish.jpg
+- CSIRO species account on walking on the fins and life on the sandy seafloor. https://www.csiro.au/en/research/animals/marine-life/Spotted-Handfish
+- All handfish imagery is still photography. Camera reframing does not animate an animal’s body or demonstrate actual walking.
+
+0:18–0:37 • AFRICAN JACANA (Actophilornis africanus)
+- William Stephens, African jacana in Malawi, CC BY 4.0. https://commons.wikimedia.org/wiki/File:Actophilornis_africanus_in_Malawi_444013361.jpg
+- Paul Hoekman, African jacana on wetland vegetation, CC BY 4.0. https://commons.wikimedia.org/wiki/File:Actophilornis_africanus_502260911.jpg
+- Paulo Caseirito, an African jacana with splayed toes in Tanzania, CC0 1.0, cropped. https://www.inaturalist.org/photos/771676213
+- Alan Manson, two African jacana photographs in South Africa, CC BY 4.0, reframed. https://www.inaturalist.org/photos/757908881 ; https://www.inaturalist.org/photos/757908874
+- Weight distribution across floating vegetation: BirdLife South Africa regional assessment, African Jacana. https://www.birdlife.org.za/red-data-book/red-list/african-jacana/
+
+0:37–0:55 • EUROPEAN MOLE CRICKET (Gryllotalpa gryllotalpa)
+- Wolfgang Forstmeier, “Gryllotalpa gryllotalpa — Gewöhnliche Maulwurfsgrille — European Mole-cricket,” CC BY 3.0. Selected excerpts from the Wikimedia 1080p edition of the original field film. Reframed to isolate the natural movements, with original audio omitted. https://commons.wikimedia.org/wiki/File:Gryllotalpa_gryllotalpa_--_Gew%C3%B6hnliche_Maulwurfsgrille_--_European_Mole-cricket.webm
+- SteveM4560, real detail and side photographs of the exact species, CC BY 4.0. https://www.inaturalist.org/photos/289241852 ; https://www.inaturalist.org/photos/289241733
+- New South Wales Department of Education, mole cricket morphology and burrowing overview. https://fieldofmar-e.schools.nsw.gov.au/fact-sheets/invertebrates/mole-crickets-fact-sheet
+
+0:55–1:19 • GLOBULAR SPRINGTAIL (Dicyrtomina minuta)
+- A. A. Smith and J. S. Harrison, “Jumping Performance and Behavior of the Globular Springtail Dicyrtomina minuta,” Integrative Organismal Biology (2024), supplementary video, CC BY 4.0. Real high-speed take-off and backward body rotation are cropped and excerpted. One replay is additionally slowed and marked. The landing is a separate trial by the same researchers, not the same jump. https://doi.org/10.1093/iob/obae029
+- Official supplemental file archive: https://pmc-oa-opendata.s3.amazonaws.com/PMC11360184.1/obae029_supplemental_files.zip
+
+1:19–1:30 • PART 34 TEASER
+- Jserranolopes, “Orchid Mantis” (Hymenopus coronatus), CC BY 4.0, reframed. https://commons.wikimedia.org/wiki/File:Orchid_Mantis.jpg
+- James C. O’Hanlon, Gregory I. Holwell and Marie E. Herberstein, “Pollinator deception in the orchid mantis,” The American Naturalist (2014). https://doi.org/10.1086/673858
+
+License links: https://creativecommons.org/licenses/by/3.0/ ; https://creativecommons.org/licenses/by/4.0/ ; https://creativecommons.org/publicdomain/zero/1.0/
+Narration: synthetic British English voice, Kokoro-82M bm_george (Apache 2.0). https://huggingface.co/hexgrad/Kokoro-82M
+Music: original synthesized plucked and soft percussion score.

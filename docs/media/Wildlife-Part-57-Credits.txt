@@ -1,0 +1,31 @@
+ORBIT SHORTS WILDLIFE | ANIMALS YOU NEVER KNEW EXISTED | PART 57
+THAT SOUND ISN’T A VOICE
+
+Suggested YouTube title: That Sound Isn’t a Voice | Animals You Never Knew Existed, Part 57
+Alternative: A Bird That Drums With Its Wings and Three Other Animal Sounds
+Suggested YouTube Shorts in-app thumbnail frame: 00:02.6, with the actual grouse in profile and the “NOT A VOICE” opening headline. The separate JPG is the website poster.
+A grouse drums with its wings. A Wilson’s snipe makes a sound with tail feathers. A bumblebee shakes a flower, and a spiny lobster rasps underwater. The next episode looks closely at four spiders with medically important bites.
+#Shorts #Wildlife #AnimalSounds #Birds #Nature
+
+MEDIA NOTES
+This episode opens with real synchronous drumming from the same wild ruffed grouse video shown. The Wilson’s snipe audio is a separate authentic field recording and not claimed to match the separately captured photograph. The bee sample is a sonification of actual measured flower vibration, from a separate experiment, not a microphone track from the clip on screen: one measured sample per acoustic sample at the original sample rate, followed by resampling and leveling without changing pitch. The lobster rasp is discussed, not artificially recreated. Stills remain genuine photographs and use only editorial framing. The P58 spider teaser is a genuine field image, not an encounter or a visual ID guide for treatment.
+
+00:00–00:20.40 · Ruffed grouse (Bonasa umbellus)
+- U.S. National Park Service, Yellowstone National Park, “Minute Out In It: Drumbeats in the Forest,” Neal Herbert and Jennifer Jerrett; U.S. government/public-domain work. Actual synchronized drumming and actual wild video, trimmed and reframed; later segment uses the same authentic footage with narration/replay. The first picture continues the exact Part 56 teaser cut starting at source 44.85 s. https://www.nps.gov/media/video/view.htm?id=A86F1BC5-155D-451F-675E9A1C88B7861C ; https://www.nps.gov/yell/learn/photosmultimedia/sounds-ruffedgrouse.htm .
+
+00:20.40–00:38.80 · Wilson’s snipe (Gallinago delicata)
+- Neal Herbert / Yellowstone National Park, “Wilson's snipe in flight,” public-domain government photograph; reframed at different sizes. Jennifer Jerrett / Yellowstone National Park, separate exact field recording of winnowing, public-domain government audio; excerpt starting about 9.76 s, leveled/mixed, no pitch alteration. https://www.nps.gov/yell/learn/photosmultimedia/sounds-wilsonssnip.htm ; https://www.nps.gov/nps-audiovideo/legacy/mp3/imr/avElement/yell-Snipe.mp3 .
+
+00:38.80–00:57.20 · Buff-tailed bumblebee (Bombus terrestris)
+- Charlie Woodrow, Noah Jafferis, Yuchen Kang and Mario Vallejo-Marín (2024), “Buzz-pollinating bees deliver thoracic vibrations to flowers through periodic biting,” Current Biology, CC BY 4.0, genuine high-speed research camera excerpts of Bombus terrestris with flowers. Reframed, original scientific context retained; source segments supplied without audible buzz. https://doi.org/10.1016/j.cub.2024.07.044 .
+- Measured flower vibration from David J. Pritchard & Mario Vallejo-Marin (2020), University of Stirling DataSTORRE, CC BY 4.0, exact flower-accelerometer trace (Bombus terrestris audax), separate scientific recording. One short actual trace played as sonified audio with on-screen label; original timing and relative waveform retained, level and sample format adapted. https://datastorre.stir.ac.uk/handle/11667/151 ; https://doi.org/10.1242/jeb.220541 .
+
+00:57.20–01:18.20 · European spiny lobster (Palinurus elephas)
+- Sarah Faulwetter, genuine field photographs, CC BY 4.0. Cropped/reframed; no claim to show the rubbing movement or record its sound. https://www.inaturalist.org/photos/222463092 ; https://www.inaturalist.org/photos/222398398 .
+- Authoritative source on the rasp and its origin: https://doi.org/10.1038/s41598-020-64830-7 .
+
+01:18.20–01:30.00 · Part 58 teaser, Sydney funnel-web spider (Atrax robustus)
+- Thomas Mesaglio, field photograph Mosman, Sydney, CC BY 4.0, cropped for the teaser title. https://www.inaturalist.org/observations/34519923 ; https://commons.wikimedia.org/wiki/File:Atrax_robustus_54337827.jpg .
+- Australian Museum account, updated species context and general risk: https://australian.museum/learn/animals/spiders/sydney-funnel-web-spider/ .
+
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . British English Kokoro-82M bm_george narration (Apache 2.0) https://huggingface.co/hexgrad/Kokoro-82M ; original instrumental score. 90 seconds, 1080 × 1920, 60 fps.

@@ -1,0 +1,63 @@
+ORBIT WILDLIFE SHORTS | ANIMALS YOU NEVER KNEW EXISTED | PART 35
+
+Upload title: Who Made That Noise? A Fish That Hums
+Series display title: Animals You Never Knew Existed — Part 35
+Description: Can you identify a fish, an insect and two mammals by listening alone? These are genuine field and research recordings, from a plainfin midshipman’s nighttime hum to the low rumbles of an African elephant. Headphones make some of the low details easier to hear.
+#Shorts #Wildlife #AnimalSounds #NatureSounds #Midshipman #Treehopper #Pika #Elephants #OrbitShorts
+
+90 seconds. 1080 × 1920 (9:16), H.264 60 fps, AAC, English captions. Please use separate vertical cover, or select the 00:05.2 frame of the USGS fish as a Shorts poster. Every featured voice is real. Volume and frequency balance were adjusted, but no recording is pitch-shifted or synthesized. The waveform animations show the actual corresponding recording. Audio and imagery of different individuals or places are identified as separate where relevant. No endorsement implied.
+
+SOURCE RECORDINGS
+• Fish: “Plainfin Midshipman (Channel Islands),” NOAA SanctSound, hydrophone recording from 2019-04-26 08:59:21 UTC (CI01_02). CC0 1.0 as recorded in the NOAA metadata and archive terms. First sound repeats the short Part 34 bridge (native source 00:00.35–00:02.65; 2.30 s); second uses another overlapping 3 s portion, excerpts and volume/low-frequency noise adjusted.
+  Archive: https://www.fisheries.noaa.gov/inport/item/80343/full-list
+  Archive species page: https://sanctsound.ioos.us/sounds.html#plainfin-midshipman-channel-islands
+  Original audio container: https://sanctsound.ioos.us/files/SanctSound_CI01_02_plainfinmidshipman_20190426T085921Z.mp4
+  https://creativecommons.org/publicdomain/zero/1.0/
+• Treehoppers: “Supplementary audio file to BEH 3774,” Ignacio Escalante, Jerald R. Kellner, Rafael L. Rodríguez & Camille Desjonquères. True male advertisement and separate genuine male–female exchange from the Enchenopa binotata species complex, not the two middle mimic trials. Plant-borne vibrations captured by researchers and played as audible audio. Excerpted and filtered for presentation.
+  https://doi.org/10.6084/m9.figshare.20712457.v1
+  https://ndownloader.figshare.com/files/36927874
+  https://creativecommons.org/licenses/by/4.0/
+• American pika: National Park Service / Mount Rainier video, “Why does the pika call?”, original audio and matching visual from the same continuous portions, first one clear eep, later two. Federal agency-authored media. Portions excerpted, filtered to reduce wind, reframed. The calls are labeled as pika calls, not necessarily warnings; the narration describes what pika calls can do in general.
+  https://www.nps.gov/media/video/view.htm?id=5833D73D-CDF3-4B07-A008-D668ADCD51D5
+  https://www.nps.gov/nps-audiovideo/audiovideo/2630cd29-d715-42a4-ade2-acd1775fef9e1080p.mp4
+• Elephant: Source S3 of “Bee Threat Elicits Alarm Call in African Elephants,” Lucy E. King, Joseph Soltis, Iain Douglas-Hamilton, Anne Savage & Fritz Vollrath, PLOS ONE (2010), CC BY 2.5. This particular file is genuine control-period rumbles before the stimulus; it is not the experimentally altered audio. Audio equalized/boosted, with no pitch change. Footage from separate animals is not synchronized to it.
+  https://doi.org/10.1371/journal.pone.0010346.s003
+  https://pmc-oa-opendata.s3.amazonaws.com/PMC2859947.1/pone.0010346.s003.wav
+  https://creativecommons.org/licenses/by/2.5/
+
+VISUAL CREDITS
+• Same fish photograph used in Part 34; U.S. Geological Survey / Western Fisheries Research Center, 2012, public domain. True plainfin midshipman collected during a survey; shown in episode and separate thumbnail, not the individual on the hydrophone. Cropped/graded.
+  https://commons.wikimedia.org/wiki/File:Plainfin_Midshipman.JPG
+• Underwater plainfin midshipman, dpcmiller / iNaturalist, picture 630818367, CC BY 4.0, cropped and graded.
+  https://www.inaturalist.org/photos/630818367
+• Plainfin midshipman eggs, Tom and T Herman / iNaturalist, picture 698693457, CC BY 4.0, cropped and graded. Separate observation.
+  https://www.inaturalist.org/photos/698693457
+• Plainfin midshipman close head, Tynen Benson / iNaturalist, picture 703050934, CC BY 4.0, cropped and graded. Separate observation.
+  https://www.inaturalist.org/photos/703050934
+  https://creativecommons.org/licenses/by/4.0/
+• Two-marked treehopper on a stem, two photographs by Ryan Hodnett, CC BY-SA 4.0, cropped and graded. The dark guess plate is a blurred, dimmed version of the second photo.
+  https://commons.wikimedia.org/wiki/File:Two-marked_Treehopper_(Enchenopa_binotata)_-_Guelph,_Ontario.jpg
+  https://commons.wikimedia.org/wiki/File:Two-marked_Treehopper_(Enchenopa_binotata)_-_Guelph,_Ontario_01.jpg
+  https://creativecommons.org/licenses/by-sa/4.0/
+• Two-marked treehopper on leaf, Andrew C, Flickr image 18618746873, CC BY 2.0, cropped and graded.
+  https://www.flickr.com/photos/acryptozoo/18618746873/
+• Enchenopa binotata group close-up, Andy Reago & Chrissy McClarren, Flickr image 14831464123, CC BY 2.0, cropped and graded.
+  https://www.flickr.com/photos/wildreturn/14831464123/
+  https://creativecommons.org/licenses/by/2.0/
+• American pika in the Canadian Rockies, photographer sevenstar, public domain dedication, cropped and graded. All other live pika views and extracted pika frames are from the credited original NPS footage above.
+  https://commons.wikimedia.org/wiki/File:Ochotona_princeps_rockies.JPG
+• African elephant heading toward the forest in Murchison Falls National Park, Uganda, Chapelle musa, “African Elephant Feeding in a Game Park.webm,” CC BY-SA 4.0. Excerpted, reframed and original sound muted (separate elephant audio and narration).
+  https://commons.wikimedia.org/wiki/File:African_Elephant_Feeding_in_a_Game_Park.webm
+  https://creativecommons.org/licenses/by-sa/4.0/
+• African bush elephants at Naboisho Conservancy, Kenya, Regina Hart, CC BY 2.0. Excerpted, reframed and original sound muted. Separately recorded visual.
+  https://commons.wikimedia.org/wiki/File:Elephants_at_Naibosho_Conservancy,_Kenya.webm
+  https://creativecommons.org/licenses/by/2.0/
+• Elephant family from Samburu, Sam Kasimba, CC BY-SA 4.0; graded and reframed. Video opens elephant chapter on a blurred/low-light derivative of the same photograph as the later recording panel. It does not show the elephants who were recorded in Sound S3.
+  https://commons.wikimedia.org/wiki/File:Elephant_family_at_Samburu_National_Park.jpg
+  https://creativecommons.org/licenses/by-sa/4.0/
+• Part 36 preview: Humpback whale bubble-net feeding, actual overhead photo by Christin Khan / NOAA Fisheries, public domain, cropped and graded.
+  https://commons.wikimedia.org/wiki/File:Humpback_whale_bubble_net_feeding_Christin_Khan_NOAA.jpg
+
+Edited versions of the ShareAlike source visuals and copyright in the remix involving those visuals are offered under CC BY-SA 4.0; separate underlying media keep their source licenses. No simulated animal footage is used. Narration: Kokoro open Apache 2.0 synthetic voice, produced locally; original background score, fully muted underneath the featured recordings.
+
+Natural history: NOAA SanctSound fish species page above; original Enchenopa study material above; Mount Rainier Pika program above; African elephant vocal communication https://doi.org/10.1002/zoo.20251; original elephant long-distance call experiments https://www.sciencedirect.com/science/article/abs/pii/S0003347203920471.

@@ -1,0 +1,116 @@
+ANIMALS YOU NEVER KNEW EXISTED — PART 6
+90 seconds  •  1080 × 1920  •  60 fps
+
+YOUTUBE TITLE
+This Animal Smells Like POPCORN! 🍿 #Shorts #Animals
+
+ALTERNATE TITLES
+• Four Real Animals That Look Made Up #Shorts #Wildlife
+• A Walking Cuttlefish and a Popcorn-Scented Mammal #Shorts #AnimalFacts
+
+YOUTUBE DESCRIPTION
+Meet four real animals with surprising abilities: the flamboyant cuttlefish, the popcorn-scented binturong, the armour-plated white-bellied pangolin, and the matamata turtle. Watch to the end for a tiny ocean mystery coming in Part 7. Which animal surprised you most?
+
+#Shorts #Animals #Wildlife #UnusualAnimals #Nature #AnimalFacts #Binturong #Pangolin #Cuttlefish #Matamata
+
+MEDIA CREDITS
+Live footage: flamboyant cuttlefish and binturong. Pangolin, matamata and the teaser use authentic still photographs. The thumbnail combines authentic wildlife photos with typography and an original popcorn icon. The locations in the film refer to species ranges, not necessarily the sites where the media was recorded.
+Editorial changes: photos cropped/reframed into a vertical layout and animated; clips trimmed, reframed, captioned, and, for the binturong, lightly brightened. Recorded clip audio is not used.
+ShareAlike adaptations and original editorial contributions: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). The underlying Pexels stock clip remains subject to the Pexels License; no license to extract or republish it as stock is granted here. Other credited source materials retain the terms below.
+
+Binturong Zoo Pont Scorff 17082015 2.jpg
+By Vassil · CC0 1.0
+https://commons.wikimedia.org/wiki/File:Binturong_Zoo_Pont_Scorff_17082015_2.jpg
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Binturong 02.jpg
+By Konrads Bilderwerkstatt · CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Binturong_02.jpg
+https://creativecommons.org/licenses/by/2.0/
+
+A binturong resting on the forest floor, showcasing its fluffy fur and unique features
+By Mikhail Nilov · Pexels License
+https://www.pexels.com/video/close-up-shot-of-a-ferret-7723185/
+https://www.pexels.com/license/
+
+Ascarosepion pfefferi 1.jpg
+By Jenny (JennyHuang) from Taipei · CC BY 2.0
+https://commons.wikimedia.org/wiki/File:Ascarosepion_pfefferi_1.jpg
+https://creativecommons.org/licenses/by/2.0/
+
+Flamboyant cuttlefish neutral palette.webm
+By Sgerbic · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Flamboyant_cuttlefish_neutral_palette.webm
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Flamboyant Cuttlefish, Lembeh Strait, Indonesia imported from iNaturalist photo 332532765.jpg
+By Pauline Walsh Jacobson · CC BY 4.0
+https://commons.wikimedia.org/wiki/File:Flamboyant_Cuttlefish%2C_Lembeh_Strait%2C_Indonesia_imported_from_iNaturalist_photo_332532765.jpg
+https://creativecommons.org/licenses/by/4.0/
+
+Ascarosepion pfefferi grabs shrimp with tentacles.webm
+By Rhinopias · CC BY-SA 3.0
+https://commons.wikimedia.org/wiki/File:Ascarosepion_pfefferi_grabs_shrimp_with_tentacles.webm
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Glaucus atlanticus
+By eklemp · CC BY 4.0
+https://www.inaturalist.org/photos/444181968
+https://creativecommons.org/licenses/by/4.0/
+
+Glaucus atlanticus
+By Thomas Mesaglio · CC BY 4.0
+https://www.inaturalist.org/photos/175027232
+https://creativecommons.org/licenses/by/4.0/
+
+Chelus fimbriata
+By no rights reserved · CC0
+https://www.inaturalist.org/photos/768763669
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Chelus fimbriata
+By no rights reserved · CC0
+https://www.inaturalist.org/photos/768763666
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Chelus fimbriata 205032125.jpg
+By Whaldener Endo · CC0
+https://commons.wikimedia.org/wiki/File:Chelus_fimbriata_205032125.jpg
+http://creativecommons.org/publicdomain/zero/1.0/deed.en
+
+Phataginus tricuspis.jpg
+By Justin Miller (EdgeOfMidnight) · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Phataginus_tricuspis.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Tree pangolin (Phataginus tricuspis) Nyamebe Bepo 5.jpg
+By Charles J. Sharp · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Tree_pangolin_(Phataginus_tricuspis)_Nyamebe_Bepo_5.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+Tree pangolin (Phataginus tricuspis) Nyamebe Bepo.jpg
+By Charles J. Sharp · CC BY-SA 4.0
+https://commons.wikimedia.org/wiki/File:Tree_pangolin_(Phataginus_tricuspis)_Nyamebe_Bepo.jpg
+https://creativecommons.org/licenses/by-sa/4.0
+
+FACT-CHECK: MATAMATA FEEDING STUDY
+https://pubmed.ncbi.nlm.nih.gov/11976360/
+
+PART 6 — AUDIO AND FACT-CHECK CREDITS
+
+Narration
+Synthetic British English male narration: Kokoro v1.0, voice bm_george; hexgrad/Kokoro-82M. The upstream weights are licensed under Apache License 2.0; the upstream model card permits production/commercial deployment. Rendered offline via thewh1teagle/kokoro-onnx using its v1.0 INT8 export. No pre-recorded or third-party voiceover was inserted.
+https://huggingface.co/hexgrad/Kokoro-82M
+https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md
+https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0
+https://www.apache.org/licenses/LICENSE-2.0
+
+Music and sound design
+Original instrumental bed and transitions synthesized for this episode (procedural strings, felt-like keys, percussion, and filtered-air accents). No third-party music, samples, or wild recordings are used. Designed for use in this video, including commercial publication.
+
+Species fact-check references
+Flamboyant cuttlefish: Monterey Bay Aquarium, https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/flamboyant-cuttlefish
+Binturong: San Diego Zoo Wildlife Alliance, https://animals.sandiegozoo.org/animals/binturong
+White-bellied pangolin: San Diego Zoo Wildlife Alliance, https://animals.sandiegozoo.org/animals/tree-pangolin
+Matamata turtle: Smithsonian’s National Zoo & Conservation Biology Institute, https://nationalzoo.si.edu/animals/matamata-turtle
+Part 7 teaser scientific reference: Oceana, https://oceana.org/marine-life/blue-glaucus/

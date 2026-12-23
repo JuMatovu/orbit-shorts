@@ -1,0 +1,38 @@
+ORBIT SHORTS WILDLIFE | ANIMALS YOU NEVER KNEW EXISTED | PART 37
+IT’S A TOOTH. / THAT ISN’T A HORN
+
+Suggested YouTube title: A Narwhal’s “Horn” Is a Tooth | Animals You Never Knew Existed, Part 37
+Alternative: These Four Animals Don’t Grow “Horns” the Same Way
+Suggested YouTube Shorts app thumbnail frame: 00:00.47, on the actual wild pod and the clean “IT’S A TOOTH.” opening. The separate JPG serves as the site poster.
+A narwhal’s tusk is a tooth. A Japanese rhinoceros beetle’s horn belongs to its outer skeleton. A rhinoceros hornbill wears a casque, and a pronghorn sheds the outer covering of its horns. Four shapes with four different stories, with a real octopus teaser for Part 38.
+#Shorts #Wildlife #Narwhal #AnimalFacts #Nature
+
+Actual field photographs, tag-camera and captive study footage, one labelled scientific diagram and a labelled 3D reconstruction of a real beetle specimen. None of the wildlife material or apparent behavior was generated. The tag-camera clips are separate from the 2025 drone observations described in the narration. No exact 2025 contact video is presented; the panel is explicitly a study diagram. The beetle walking is not a fight, and the skull structure labels do not imply the pronghorn loses its entire horn. Cropping, titles, score, grading and camera moves on stills are editorial.
+
+00:00–00:21.80 · Narwhal (Monodon monoceros)
+- Wild pod, Dr. Kristin Laidre, Polar Science Center (UW), NOAA Office of Ocean Exploration, United States public domain photo. Reframed, cropped and used for the poster. https://commons.wikimedia.org/wiki/File:Pod_Monodon_monoceros.jpg .
+- Genuine footage from a tag camera on a free-ranging narwhal: Rune Dietz and co-authors (2007), “Upside-down swimming behaviour of free-ranging narwhals,” BMC Ecology 7:14, S1; CC BY 2.0. Cut/reframed, no audio used, distinct from the other study. https://doi.org/10.1186/1472-6785-7-14 ; https://commons.wikimedia.org/wiki/File:Upside-down-swimming-behaviour-of-free-ranging-narwhals-1472-6785-7-14-S1.ogv .
+- Figure 3F, an original study diagram derived from wild observations by Gregory O’Corry-Crowe and co-authors (2025), Frontiers in Marine Science, CC BY 4.0. Cropped from the multipanel diagram and labelled as an illustration. Describes related behavior; not photographic contact footage. https://doi.org/10.3389/fmars.2025.1518605 .
+- NOAA Fisheries species information: https://www.fisheries.noaa.gov/species/narwhal .
+
+00:21.80–00:38.68 · Japanese rhinoceros beetle (Trypoxylus dichotomus)
+- Adult male photo, Kim Hyun-tae, CC BY 4.0, crop/layout edits. https://www.inaturalist.org/observations/2510025 ; https://www.inaturalist.org/photos/2820427 .
+- 3D reconstruction of an actual folded prepupal horn primordium from study imagery, Matsuda, Gotoh and co-authors (2017), “Complex furrows in a 2D epithelial sheet code the 3D structure of a beetle horn,” Scientific Reports, Supplementary Movie 1, CC BY 4.0. Edited excerpt; computer rotation of the reconstructed specimen, not time-lapse of beetle movement. https://doi.org/10.1038/s41598-017-14170-w .
+- Actual live male walking at ~23.2–28.5 s of Supplementary Material 1, Wataru Ichiishi, Shinpei Shimada, Takashi Motobayashi and Hiroaki Abe (2019), ZooKeys, CC BY 4.0. Captive research footage, trimmed and reframed; other species from the supplementary video excluded. https://doi.org/10.3897/zookeys.813.29236 .
+
+00:38.68–00:56.00 · Rhinoceros hornbill (Buceros rhinoceros)
+- Ramen Ghaz, “Rhinoceros Hornbill Perched in Lush Foliage,” Pexels license. Reframed close view of the casque. https://www.pexels.com/photo/rhinoceros-hornbill-perched-in-lush-foliage-31828754/ ; https://www.pexels.com/license/ .
+- WildReturn iNaturalist profile photograph, CC0 1.0, cropped. https://www.inaturalist.org/observations/254676000 ; https://www.inaturalist.org/photos/456204733 .
+
+00:56.00–01:19.00 · Pronghorn (Antilocapra americana)
+- Live close pronghorn photograph, Craig Martin, CC0 1.0; https://www.inaturalist.org/observations/89574101 ; https://www.inaturalist.org/photos/147933023 .
+- Actual shed horn sheath: Jacob W. Frank / Yellowstone National Park, U.S. National Park Service, public domain, cropped. https://www.flickr.com/photos/80223459@N05/42265507641 ; https://commons.wikimedia.org/wiki/File:Pronghorn_shed_(42265507641).jpg .
+- Broadside, Todd Boland, CC BY 4.0, cropped. https://www.inaturalist.org/observations/69561058 ; https://www.inaturalist.org/photos/112894979 .
+- Running pronghorn in a real single photograph, Tom Koerner / U.S. Fish and Wildlife Service, public domain, crop and camera move. https://www.fws.gov/media/running-pronghorn .
+- Horn/sheath factual source: https://www.nps.gov/articles/hornsvantlers.htm .
+
+01:19.00–01:30.00 · Part 38 teaser (Octopus laqueus)
+- Genuine laboratory camera of active sleep with color changes: Pophale, Shimizu and co-authors (2023), Nature, Supplementary Video 1, CC BY 4.0. Actual speed, excerpt starting about 8.2 s; freeze of an actual frame in the end card. These observations do not demonstrate dreaming. https://doi.org/10.1038/s41586-023-06203-4 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC10322707/ .
+
+License links: https://creativecommons.org/licenses/by/2.0/ ; https://creativecommons.org/licenses/by/4.0/ ; https://creativecommons.org/publicdomain/zero/1.0/ .
+British English Kokoro-82M bm_george narration (Apache 2.0) https://huggingface.co/hexgrad/Kokoro-82M ; original instrumental score. Vertical 1080 × 1920, 90 seconds, 60 fps.

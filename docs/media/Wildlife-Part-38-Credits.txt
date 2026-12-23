@@ -1,0 +1,38 @@
+ORBIT SHORTS / WILDLIFE
+Animals You Never Knew Existed — Part 38
+Shorts upload title: This Octopus Is ASLEEP? | Animals You Never Knew Existed — Part 38
+Episode headline: Sleeping Doesn’t Always Look Like Sleep
+YouTube Shorts selectable cover frame: 00:00.62. A separate 1080 × 1920 thumbnail is included for sites.
+
+Description:
+This octopus changes its colours while asleep. See a jumping spider’s rest under infrared, a parrotfish’s mucus sleeping bag, and how scientists tracked an elephant seal’s underwater sleep spiral. Next: a crustacean that waits out dry seasons as an egg.
+
+#Shorts #Wildlife #Octopus #JumpingSpider #AnimalFacts #Nature
+
+VISUALS & PROVENANCE
+• Octopus laqueus, real active- and quiet-sleep transitions: Aditi Pophale, Kazumichi Shimizu, Tomoyuki Mano, Teresa L. Iglesias, Kerry Martin, Makoto Hiroi, Keishu Asada, Paulette García Andaluz, Thi Thu Van Dinh, Leenoy Meshulam & Sam Reiter; Nature, Supplementary Video 1, “Wake-like skin patterning and neural activity during octopus sleep,” 2023. CC BY 4.0. https://doi.org/10.1038/s41586-023-06203-4. Camera reframing and excerpts only; original playback speed. This is the same original recorded octopus as the Part 37 teaser. The cover uses a frame extracted from this real recording.
+• Jumping spider (Evarcha arcuata), adult hanging and leg curling, and magnified juvenile: Daniela C. Rößler et al., “Regularly occurring bouts of retinal movements suggest an REM sleep–like state in jumping spiders,” PNAS 2022, Supplementary Movies S3 and S7, CC BY 4.0. https://doi.org/10.1073/pnas.2204754119. Original adult S7: https://pmc-oa-opendata.s3.amazonaws.com/PMC9388130.1/pnas.2204754119.sm07.mp4; original juvenile S3: https://pmc-oa-opendata.s3.amazonaws.com/PMC9388130.1/pnas.2204754119.sm03.mp4. Infrared camera footage, cropped for the vertical frame. The observed movements do not demonstrate an animal’s subjective experience.
+• Resting parrotfish (Hipposcarus harid), photo #29090; then actual cocoon around a different parrotfish (originally labelled Scarus, no species claim in this video), photo #29089. Both Jérôme Paillet / Ifremer, CC BY 4.0. https://image.ifremer.fr/data/00619/73123/hd/29090.jpg and https://image.ifremer.fr/data/00619/73123/hd/29089.jpg.
+Rights records: https://commons.wikimedia.org/wiki/File:Poisson-perroquet_dormant_(Hipposcarus_harid)_(Ifremer_00619-73123_-_29090).jpg and https://commons.wikimedia.org/wiki/File:Poisson-perroquet_dormant_(Scarus)_(Ifremer_00619-73123_-_29089).jpg. The documentary claim about parasites refers to published experiments on one parrotfish species, not the creators’ unrelated hypothesis about sharks.
+• Northern elephant seal (Mirounga angustirostris) resting on shore: Cricket Raspet, CC BY, exact https://www.inaturalist.org/photos/171239051, observation https://www.inaturalist.org/observations/102439492.
+• Northern elephant seal swimming at the surface: Jay Pruett, CC BY, exact https://www.inaturalist.org/photos/286602131, observation https://www.inaturalist.org/observations/165562148. This image does not show sleep.
+• Elephant seal colony resting at the shore: Irene (iNaturalist), CC0, exact https://www.inaturalist.org/photos/224871230, observation https://www.inaturalist.org/observations/132079825.
+• Dive/spiral schematic: original Orbit Shorts line illustration based on behaviour measured by Kendall-Bar et al.; not film, actual mapped dive or a reconstruction to scale. https://doi.org/10.1126/science.adf0566.
+• Part 39 preview Triops newberryi (tadpole shrimp), authentic adult aquarium footage by Africa Gómez, CC BY 3.0. https://commons.wikimedia.org/wiki/File:Triops_newberryi_digging_a_nest_and_egg_laying.webm. Opening 0.0–7.1 material, reframed, original speed, followed by a still hold from the recording. Does not show the eggs hatching.
+
+LICENSE REFERENCES
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
+CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+For the iNaturalist licenses, the exact original photo pages are linked above.
+All visual media selected from authentic animal photo/video observations or the explicitly labeled line diagram. Colour/contrast treatment where used was for visibility; no generated animal or simulated imagery presented as evidence. Asset reuse does not imply endorsement.
+
+SCIENCE & CONTEXT
+• Octopus skin, behaviour and neural activity: https://doi.org/10.1038/s41586-023-06203-4.
+• Jumping spider retinal movements and rest: https://doi.org/10.1073/pnas.2204754119.
+• Parrotfish mucus against gnathiid isopods: Grutter et al., Biology Letters https://doi.org/10.1098/rsbl.2010.0916.
+• Elephant seals’ diving sleep states: Kendall-Bar et al., Science 2023, https://doi.org/10.1126/science.adf0566; associated dive data https://doi.org/10.7291/D1ZT2B.
+• Triops newberryi resting eggs and successive hydrations: Su & Mulla, Biological Control 2002, https://doi.org/10.1006/bcon.2001.0982.
+
+AUDIO & EDIT
+Original instrumental synth score “Sleep Near” and graphics by Orbit Shorts; no third-party soundtrack or simulated animal sounds. Narration produced with licensed Kokoro v1.0, voice bm_george, https://huggingface.co/hexgrad/Kokoro-82M. Captions supplied both in-video and as sidecar SRT. Native 1080 × 1920 vertical, 60 frames/s, H.264/Rec.709 limited, AAC stereo.

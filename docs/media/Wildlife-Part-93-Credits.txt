@@ -1,0 +1,66 @@
+ORBIT SHORTS / WILDLIFE
+Animals You Never Knew Existed — Part 93
+Editorial title: What Animals Wear
+Suggested upload title: Is That Algae? | Animals You Never Knew Existed — Part 93
+YouTube Shorts suggested frame: 00:04.12 (real green-coated brown-throated three-toed sloth).
+Format: 90 seconds · 1080 × 1920 · 60 fps · 9:16
+Hashtags: #Wildlife #Sloth #AnimalBehavior #Nature #YouTubeShorts
+
+Description
+A sloth can grow a green coat, an urchin picks up something to wear, a young masked hunter picks up dust, and a carrier snail cements other shells onto its own. See real photographs, real film of a released sloth climbing, a research frame, and an animated view of a Smithsonian scan of an actual shell. Next: real ants that store food in their own bodies.
+
+PICTURE CREDITS
+• Exact Part 92 handoff: Dick Culbert, actual wild brown-throated three-toed sloth (Bradypus variegatus) in Tayrona, Colombia. Source CC BY 2.0, verified by Wikimedia Commons; editorial crop and typography.
+  https://commons.wikimedia.org/wiki/File:Bradypus_variegatus,_the_Brown-throated_Three-toed_Sloth_(12687597105).jpg
+  https://www.flickr.com/photos/92252798@N07/12687597105/
+  https://creativecommons.org/licenses/by/2.0/
+• Real green-toned B. variegatus coat, used in video and as the cover: Steven Perez, iNaturalist photo 553492791, CC BY 4.0. Green coloration is visible in the original; no coloring was added. Individual pictured not tested for algae in this film.
+  https://www.inaturalist.org/photos/553492791
+  https://www.inaturalist.org/observations/306897754
+  https://creativecommons.org/licenses/by/4.0/
+• Separate B. variegatus portrait: Charlotte Kirchner, iNaturalist photo 612370704, CC BY 4.0. Additional animal in a tree photograph: Aitor, iNaturalist photo 60587910, CC BY 4.0. Both reframed; these are distinct individuals.
+  https://www.inaturalist.org/photos/612370704
+  https://www.inaturalist.org/photos/60587910
+  https://creativecommons.org/licenses/by/4.0/
+• Real brown-throated three-toed sloth released after a health check and independently climbing a tree: Maya Kaup, Sam Trull and Erik F. Y. Hom, Biological Reviews, “On the move: sloths and their epibionts as model mobile ecosystems” (2021), original Supplementary Video S1. CC BY 4.0 (Crossref version-of-record and NIH open-access record both confirm). Post-release native excerpt approximately 13.12–19.22 seconds; muted and cropped, not a wildlife handling demonstration. No separate third-party S2 film used.
+  https://doi.org/10.1111/brv.12773
+  https://pmc.ncbi.nlm.nih.gov/articles/PMC9290738/
+  https://pmc-oa-opendata.s3.amazonaws.com/PMC9290738.1/BRV-96-2638-s001.mp4
+  https://creativecommons.org/licenses/by/4.0/
+• Real wild collector urchin (Tripneustes gratilla) carrying natural objects: Debra Baker, iNaturalist photo 303320153, CC BY 4.0. Separate individual with material over its spines: Cricket Raspet, iNaturalist photo 265350042, CC BY 4.0. Both cropped/reframed.
+  https://www.inaturalist.org/photos/303320153
+  https://www.inaturalist.org/photos/265350042
+  https://creativecommons.org/licenses/by/4.0/
+• Real T. gratilla tube feet gripping a coral rubble fragment: Glyn A. Barrett, Dominic Revell, Lucy Harding, Ian Mills, Axelle Jorcin and Klaus M. Stiefel, “Tool Use by Four Species of Indo-Pacific Sea Urchins,” Journal of Marine Science and Engineering (2019), Fig. 7A (native field capture). CC BY 4.0. One frame reproduced and cropped from the published figure; its arrow is the authors’ mark. No external movie copied.
+  https://doi.org/10.3390/jmse7030069
+  https://creativecommons.org/licenses/by/4.0/
+• Actual dusty masked hunter nymphs (Reduvius personatus): Lon Brehmer, iNaturalist photo 445754464, CC BY 4.0 (a found insect in a book cover, not filmed movement); Alexander A. Fomichev, photo 637609556, CC BY 4.0; Liubov Ilminska, photo 190935416, CC0 1.0. Separate natural photographs; crops and screen moves do not simulate animal motion.
+  https://www.inaturalist.org/photos/445754464
+  https://www.inaturalist.org/photos/637609556
+  https://www.inaturalist.org/photos/190935416
+  https://creativecommons.org/licenses/by/4.0/
+  https://creativecommons.org/publicdomain/zero/1.0/
+• Real Atlantic carrier snail (Xenophora conchyliophora) specimens photographed at Bailey-Matthews Shell Museum by James St. John, two distinct photographs reviewed CC BY 2.0. Reframed; museum objects, not live action.
+  https://commons.wikimedia.org/wiki/File:Xenophora_conchyliophora_(Atlantic_carrier_snail)_9_(24385463890).jpg
+  https://commons.wikimedia.org/wiki/File:Xenophora_conchyliophora_(Atlantic_carrier_snail)_4_(24681009745).jpg
+  https://creativecommons.org/licenses/by/2.0/
+• Real Atlantic carrier snail shell (dry specimen catalog number USNM 92924), Smithsonian Institution, National Museum of Natural History, Invertebrate Zoology Department, Smithsonian Open Access / CC0. Media itself marked public domain by institution. The camera moves around the museum scan under studio lights; there is no animation of a living snail or shell attachment. Download copy archived in codepawl’s Smithsonian GLB dataset, with original institution credited.
+  https://3d.si.edu/object/3d/a31855b6-3872-416b-aab0-cf0d06fa291a
+  https://huggingface.co/datasets/codepawl/smithsonian-3d-glb/tree/main/objects/xenophora-conchyliophora-a31855b6
+  https://creativecommons.org/publicdomain/zero/1.0/
+• Exact Part 94 teaser: Greg Hume, true Myrmecocystus honeypot ant repletes photographed at Cincinnati Zoo, CC BY 2.5. Genus-only identification. 
+  https://commons.wikimedia.org/wiki/File:HoneyAnt.jpg
+  https://creativecommons.org/licenses/by/2.5/
+
+FACT CHECKS
+• Algae in sloth hair: Suutari et al. 2010, direct green algae evidence, including brown-throated three-toed sloths. Not every individual is green, and this episode does not claim that algae improve camouflage.
+  https://pubmed.ncbi.nlm.nih.gov/20353556/
+  https://pubmed.ncbi.nlm.nih.gov/28288943/
+• Collector urchin tube feet and spines carry fragments: Barrett et al. 2019 (above), and Australian Museum species account.
+  https://australian.museum/learn/animals/sea-stars/pin-cushion-urchin/
+• Masked hunter nymph builds a disguise with dust and debris: University of Wisconsin Extension.
+  https://hort.extension.wisc.edu/articles/masked-hunter-bug/
+• Carrier snail adds foreign material to its shell: identified specimen record and Bailey-Matthews Shell Museum displays photographed by James St. John (above), and NOAA marine shell guide.
+  https://repository.library.noaa.gov/view/noaa/41769/noaa_41769_DS1.pdf#page=112
+
+Original score and editorial design prepared for Orbit Shorts; synthetic narration. No animal image or footage generated. The explicitly labeled 3D sequence is a camera render of an existing public-domain digitization of a real shell.
