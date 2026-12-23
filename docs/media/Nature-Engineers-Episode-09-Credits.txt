@@ -1,0 +1,52 @@
+ORBIT SHORTS · NATURE’S ENGINEERS · EPISODE 09
+Three Extendable Hunters
+Format: 105-second portrait wildlife documentary.
+Research, narration, subtitles, editing and original instrumental score: Orbit Shorts production.
+The photographs and motion footage show real animals; preserved nymphal skin and anatomical illustrations are clearly labeled. Ribbon-worm and dragonfly strikes are actual laboratory photo sequences, not live-action film. Reef footage depicts the wrasse swimming, not a verified prey capture. Original video audio has been replaced by narration and original music.
+Crops, reframing, colour/contrast, motion zoom and caption treatments were applied. The complete edited video and thumbnail adaptations are distributed under Creative Commons Attribution-ShareAlike 4.0 International, https://creativecommons.org/licenses/by-sa/4.0/. The original sources maintain their individual licenses listed below. For reuse, preserve credits and license links.
+
+SCIENTIFIC SOURCES
+Slingjaw wrasse (Epibulus insidiator) — Westneat, M.W. and Wainwright, P.C. (1989), Feeding mechanism of Epibulus insidiator (Labridae; Teleostei): Evolution of a novel functional system. Journal of Morphology 202:129–150. https://doi.org/10.1002/jmor.1052020202. Reported extreme jaw protrusion of 65% of head length (not body length).
+Fishes of Australia, Museums Victoria, species profile: https://fishesofaustralia.net.au/home/species/229 — jaw extension and suction, fish/crustacean prey.
+Australian Museum, species profile: https://australian.museum/learn/animals/fishes/slingjaw-wrasse-epibulus-insidiator-pallas-1770/ — diet and Indo-Pacific reef range.
+Ribbon worm Cephalothrix cf. simula — Kuznetsov V.G., Melnikova D.I., Shabelnikov S.V., Magarlamov T.Y. (2026), Proteinaceous Toxins in the Mucus and Proboscis of the Ribbon Worm Cephalothrix cf. simula (Palaeonemertea: Nemertea), Toxins 18:17. https://doi.org/10.3390/toxins18010017, https://pmc.ncbi.nlm.nih.gov/articles/PMC12846013/ . Figures 2 and 4, live animal and microscope predation sequence. “cf.” indicates provisional taxonomic comparison (researchers identify the worm as similar to C. simula).
+Southern hawker dragonfly (Aeshna cyanea) — Chovanec A., Hilfert-Rüppell D., Wegl P. (2025), Dragonflies (Insecta: Odonata) in environmental education. Acta ZooBot Austria 161:133–155. https://doi.org/10.25365/azba.161.09 . Figure 11 documents actual extension, hook closure and retraction with mosquito larva.
+Natural History Museum, “A year of British garden wildlife” https://www.nhm.ac.uk/discover/british-garden-wildlife.html . Explains aquatic nymph's hunting labium and adult phase.
+Büsse S., Koehnsen A., Rajabi H., Gorb S.N. (2021), A controllable dual-catapult system inspired by the biomechanics of the dragonfly larvae's predatory strike. Science Robotics 6:eabc8170. https://doi.org/10.1126/scirobotics.abc8170 . Supports extensible mouthpart mechanism including spring structures; no detailed biomechanical mechanism claimed here.
+
+VISUAL ASSETS
+Slingjaw wrasse photographs:
+• NOAA photograph by Kevin Lino NOAA/NMFS/PIFSC/ESD, NOAA Photo Library, Coral Kingdom Collection corl0244, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/).
+https://commons.wikimedia.org/wiki/File:Corl0244_(28009733412).jpg
+• Alain Feulvarch, “Epibulus insidiator 2.jpg,” CC BY 2.0.
+https://commons.wikimedia.org/wiki/File:Epibulus_insidiator_2.jpg
+• Matthieu Sontag (Mirgolth), “Epibulus insidiator.jpg,” CC BY-SA 4.0, (https://creativecommons.org/licenses/by-sa/4.0/).
+https://commons.wikimedia.org/wiki/File:Epibulus_insidiator.jpg
+• Kora27, “Epibulus insidiator. Slingjaw wrasse. Большеротый губан DSCF5622.webm,” 29 Nov 2025, actual Red Sea reef footage, CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:Epibulus_insidiator._Slingjaw_wrasse._Большеротый_губан_DSCF5622.webm
+• Georges Cuvier, Le règne animal (1828), edited/cropped from Commons image “Epibulus insidiator jaw protrusion.jpg,” Commons file license CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/).
+https://commons.wikimedia.org/wiki/File:Epibulus_insidiator_jaw_protrusion.jpg
+Historical illustration and line drawings labeled as such.
+
+Ribbon worm photographs:
+• © 2025 the authors: V.G. Kuznetsov, D.I. Melnikova, S.V. Shabelnikov, T.Y. Magarlamov, Toxins 2026, 18, 17, Figures 2 (A–D) and 4 (C). CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+https://doi.org/10.3390/toxins18010017
+https://pmc.ncbi.nlm.nih.gov/articles/PMC12846013/
+Panel A: worm alongside Eulalia sp. polychaete prey. Panel B: proboscis attack. Panel C: coils around prey. Panel D: feeding. Fig. 4C is live ribbon worm. All captions identify the images as real research stills.
+
+Southern hawker photos and footage:
+• Aka, “Aeshna cyanea - larva (aka).jpg,” CC BY-SA 2.5 https://creativecommons.org/licenses/by-sa/2.5/.
+https://commons.wikimedia.org/wiki/File:Aeshna_cyanea_-_larva_(aka).jpg
+• Christian Fischer, “AeshnaCyaneaFangmaske.jpg,” CC BY-SA 3.0. Actual shed larval skin (exuvia), enlarged underside view shows folded labium.
+https://commons.wikimedia.org/wiki/File:AeshnaCyaneaFangmaske.jpg
+• Dagmar Hilfert-Rüppell, photographs in Figure 11 of Chovanec, Hilfert-Rüppell and Wegl (2025), Acta ZooBot Austria 161:138; actual Aeshna cyanea nymph and mosquito-larva strike sequence. CC BY 4.0 per journal author instructions, https://creativecommons.org/licenses/by/4.0/
+https://doi.org/10.25365/azba.161.09
+https://www.zoobot.org/wp-content/uploads/2025/12/acta161_chovanec_et_al_14_dez_2025.pdf
+https://www.zoobot.org/wp-content/uploads/2022/07/Instructions_for_authors_Acta_ZooBot_Austria_2022-1.pdf
+• Gailhampshire, “Southern Hawker emerging from Nymphal case under Lily Pad video,” CC BY 2.0.
+https://commons.wikimedia.org/wiki/File:Southern_Hawker_emerging_from_Nymphal_case_under_Lily_Pad_video.webm
+https://www.flickr.com/photos/gails_pictures/23104921350
+Actual adult emergence footage. Not prey-catching footage.
+
+Suggested YouTube title: Three Animals With Extendable Hunting Organs | Nature's Engineers #09
+#NaturesEngineers #UnusualAnimals #Wildlife #Shorts #NatureDocumentary #AnimalFacts

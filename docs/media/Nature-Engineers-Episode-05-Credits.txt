@@ -1,0 +1,34 @@
+NATURE’S ENGINEERS — EPISODE 05
+Spiders That Build Traps
+Original 1:45 documentary short | 1080 × 1920 portrait | English narration
+
+Scientific sources:
+• Han, S. I. & Blackledge, T. A. (2024). Directional web strikes are performed by ray spiders in response to airborne prey vibrations. Journal of Experimental Biology 227, jeb249237. https://doi.org/10.1242/jeb.249237 — experiments with Theridiosoma gemmosum, spring-like web, airborne insect vibrations, acceleration up to 504 m/s².
+  Open author repository: https://ideaexchange.uakron.edu/university_research/71/ (CC BY 4.0).
+• Suter, R. B. & Stratton, G. E. (2009). Spitting performance parameters and their biomechanical implications in the spitting spider, Scytodes thoracica. Journal of Insect Science 9:62 https://doi.org/10.1673/031.009.6201 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC3011943/ — fang movement, observed adhesive fibers and maximum ejection velocity of 28.8 m/s, fiber contraction after deposition. The toxic role of externally applied spit is debated, so this video focuses on the documented physical adhesion/contraction instead.
+• Ferretti, N., Copperi, S., Schwerdt, L. & Pompozzi, G. (2014). Another migid in the wall: natural history of the endemic and rare spider Calathotarsus simoni (Mygalomorphae: Migidae) from a hill slope in central Argentina. Journal of Natural History 48:1907–1921. https://doi.org/10.1080/00222933.2014.886344 — burrow structure, beveled rigid lid, moss camouflage, hinge and silk lining. 
+• Ferretti, N., Pompozzi, G. & Cardoso, P. (2017). Species conservation profile of the rare and endemic trapdoor spider Calathotarsus simoni (Araneae, Migidae) from Central Argentina. Biodiversity Data Journal 5, e14790. https://doi.org/10.3897/BDJ.5.e14790 ; https://pmc.ncbi.nlm.nih.gov/articles/PMC5665003/ 
+• General trapdoor spiders' ambush behavior: Arizona-Sonora Desert Museum https://desertmuseum.org/books/nhsd_trapdoor_spider.php?print=y and Australian Museum https://australian.museum/learn/animals/spiders/prey-capture-and-feeding/ . The precise hunting strike of C. simoni was not filmed in this Short, and the general group hunting behavior is described as such.
+
+Media attribution (actual exact species photographs and high-speed research footage; image crops, zooms, placement, captioning, montage and excerpts are edits):
+• 0–4s and 29.95–34.05s: Han & Blackledge (2024), JEB 227 jeb249237, Supplementary Movie 2. https://movie.biologists.com/video/10.1242/jeb.249237/video-2 — tethered mosquito lab experiment, high-speed recording, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . Excerpts, muted and fitted into portrait layout. This is lab footage, not natural free-flight wildlife footage.
+• 24.95–29.95s: Han & Blackledge (2024), Supplementary Movie 1. https://movie.biologists.com/video/10.1242/jeb.249237/video-1 — laboratory high-speed research footage, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/. Excerpt and portrait placement.
+• Ray spider adult females, Phil on Flickr, “Theridiosoma gemmosum X2,” June 14 2012. https://commons.wikimedia.org/wiki/File:Theridiosoma_gemmosum.jpg ; CC BY 2.0 https://creativecommons.org/licenses/by/2.0/. Two photo panels cropped separately, used in thumbnail and recap.
+• Ray spider immature female, CBG Photography Group, Centre for Biodiversity Genomics. https://commons.wikimedia.org/wiki/File:Theridiosoma_gemmosum_f2.jpg ; CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/.
+• Ray web schematic: original illustrative drawing based on Han and Blackledge (2024), Fig. 1. Not to scale, diagram only; reproduced neither as a wildlife photograph nor fabricated hunting footage.
+• Spitting spider, Radu Teodoreanu, June 14 2025, https://commons.wikimedia.org/wiki/File:Scytodes_thoracica_520793691.jpg ; CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ . Also used on thumbnail and recap.
+• Spitting spider, Judy Gallagher, May 22 2014, https://commons.wikimedia.org/wiki/File:Spitting_Spider_-_Scytodes_thoracica,_Sapelo_Island,_Georgia.jpg ; CC BY 2.0 https://creativecommons.org/licenses/by/2.0/.
+• Spitting spider head (Fig. 1), silk-zigzag photo composite (Fig. 3), and DICM microscopy (Fig. 5), Suter & Stratton (2009), Journal of Insect Science 9:62. CC BY 3.0 https://creativecommons.org/licenses/by/3.0/. https://doi.org/10.1673/031.009.6201 . Fig. 3 is a published scientific photo composite, not a prey attack still; its left section is enlarged. The researchers noted that a straight line linking the spider and spit pattern was added to their composite to represent a connecting silk strand. 
+• Argentine trapdoor spider adult male, adult female holding egg sac, juvenile burrow and trapdoor aggregation: Nelson Ferretti, Gabriel Pompozzi and Pedro Cardoso (2017), Biodiversity Data Journal 5:e14790, Figures 1, 2, 6 and 5 respectively. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/.
+  https://commons.wikimedia.org/wiki/File:Calathotarsus_simoni_adult_male.jpg
+  https://commons.wikimedia.org/wiki/File:Calathotarsus_simoni_adult_female.jpg
+  https://commons.wikimedia.org/wiki/File:Calathotarsus_simoni_juvenile_burrow.jpg
+  https://commons.wikimedia.org/wiki/File:Calathotarsus_simoni_trapdoor_aggregation.jpg
+  The adult male is also featured in the cover and recap. Actual photographed burrows are shown open; no animal capture footage is implied.
+
+Voice: synthesized British English original narration (Kokoro ONNX bm_george).
+Music: original synthesized documentary score; no third-party track.
+Script, poster design, labels, timing and edit: Orbit Shorts / Nature’s Engineers.
+No AI-generated animal images. No graphic hunting footage.
+Suggested YouTube title: Spiders That Build Traps 🕷️ | Nature’s Engineers Part 5
+#NatureEngineers #Spiders #Wildlife #Animals #Shorts #Science #Nature

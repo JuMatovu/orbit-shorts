@@ -3064,5 +3064,317 @@
         "url": "media/Creature-Lifespan-Episode-09.srt"
       }
     ]
+  },
+  {
+    "title": "Three Hidden Traps",
+    "description": "A wormlion digs a tiny funnel, a triangle-weaver spider uses its elastic web to tangle prey, and Allomerus ants construct a shared ambush gallery from plant hairs and fungal threads.",
+    "series": "engineers",
+    "number": 1,
+    "video": "https://github.com/JuMatovu/orbit-shorts-archive-07/releases/download/archive-v1/Nature-Engineers-Episode-01.mp4",
+    "asset": "Nature-Engineers-Episode-01.mp4",
+    "cover": "media/Nature-Engineers-Episode-01-Thumbnail.jpg",
+    "sha256": "49f614c7a742031c3b9608c1e6c54f6a42c7d70f54d1a53dcbe392a24ac95738",
+    "bytes": 14837162,
+    "repo": "orbit-shorts-archive-07",
+    "extras": [
+      {
+        "name": "Nature-Engineers-Episode-01-Thumbnail.jpg",
+        "url": "media/Nature-Engineers-Episode-01-Thumbnail.jpg"
+      },
+      {
+        "name": "Nature-Engineers-Episode-01.srt",
+        "url": "media/Nature-Engineers-Episode-01.srt"
+      },
+      {
+        "name": "Nature-Engineers-Episode-01-Credits.txt",
+        "url": "media/Nature-Engineers-Episode-01-Credits.txt"
+      }
+    ]
+  },
+  {
+    "title": "Living Traps of the Deep",
+    "description": "A carnivorous Chondrocladia sponge catches small crustaceans on microscopic hooks, a basket star spreads its branching arms like a living fishing net, and a predatory tunicate waits to engulf drifting prey with a giant mouthlike siphon.",
+    "series": "engineers",
+    "number": 2,
+    "video": "https://github.com/JuMatovu/orbit-shorts-archive-07/releases/download/archive-v1/Nature-Engineers-Episode-02.mp4",
+    "asset": "Nature-Engineers-Episode-02.mp4",
+    "cover": "media/Nature-Engineers-Episode-02-Thumbnail.jpg",
+    "sha256": "e431e1b313fe4e23d98c4c917cef1fa7f62c59a2157bd3b173c082fad96a9da4",
+    "bytes": 17636421,
+    "repo": "orbit-shorts-archive-07",
+    "extras": [
+      {
+        "name": "Nature-Engineers-Episode-02-Thumbnail.jpg",
+        "url": "media/Nature-Engineers-Episode-02-Thumbnail.jpg"
+      },
+      {
+        "name": "Nature-Engineers-Episode-02.srt",
+        "url": "media/Nature-Engineers-Episode-02.srt"
+      },
+      {
+        "name": "Nature-Engineers-Episode-02-Credits.txt",
+        "url": "media/Nature-Engineers-Episode-02-Credits.txt"
+      }
+    ]
+  },
+  {
+    "title": "They Hunt With Fake Bait",
+    "description": "A spider-tailed horned viper attracts birds with its tail, a hairy frogfish fishes with a built-in wormlike lure, and female Photuris fireflies deceive other fireflies with light.",
+    "series": "engineers",
+    "number": 3,
+    "video": "https://github.com/JuMatovu/orbit-shorts-archive-07/releases/download/archive-v1/Nature-Engineers-Episode-03.mp4",
+    "asset": "Nature-Engineers-Episode-03.mp4",
+    "cover": "media/Nature-Engineers-Episode-03-Thumbnail.jpg",
+    "sha256": "1fa19de8b0b5bc01fb853315f6200e6a3fe2cffbe90777a1d0a6ea6986ee5b39",
+    "bytes": 19711230,
+    "repo": "orbit-shorts-archive-07",
+    "extras": [
+      {
+        "name": "Nature-Engineers-Episode-03-Thumbnail.jpg",
+        "url": "media/Nature-Engineers-Episode-03-Thumbnail.jpg"
+      },
+      {
+        "name": "Nature-Engineers-Episode-03.srt",
+        "url": "media/Nature-Engineers-Episode-03.srt"
+      },
+      {
+        "name": "Nature-Engineers-Episode-03-Credits.txt",
+        "url": "media/Nature-Engineers-Episode-03-Credits.txt"
+      }
+    ]
+  },
+  {
+    "title": "Hidden Hunters Beneath the Waves",
+    "description": "A bobbit worm’s buried ambush, the Atlantic stargazer’s wormlike bait, and the geography cone snail’s chemical net. Real field-study capture footage, living-animal photographs and a research photo sequence show how they catch prey.",
+    "series": "engineers",
+    "number": 4,
+    "video": "https://github.com/JuMatovu/orbit-shorts-archive-07/releases/download/archive-v1/Nature-Engineers-Episode-04.mp4",
+    "asset": "Nature-Engineers-Episode-04.mp4",
+    "cover": "media/Nature-Engineers-Episode-04-Thumbnail.jpg",
+    "sha256": "82c6939ad8e6d311500807e1b33b6d57e5f1dd0ac1d0aa9d4480d1d9ba4ceee0",
+    "bytes": 12751596,
+    "repo": "orbit-shorts-archive-07",
+    "extras": [
+      {
+        "name": "Nature-Engineers-Episode-04-Thumbnail.jpg",
+        "url": "media/Nature-Engineers-Episode-04-Thumbnail.jpg"
+      },
+      {
+        "name": "Nature-Engineers-Episode-04.srt",
+        "url": "media/Nature-Engineers-Episode-04.srt"
+      },
+      {
+        "name": "Nature-Engineers-Episode-04-Credits.txt",
+        "url": "media/Nature-Engineers-Episode-04-Credits.txt"
+      }
+    ]
+  },
+  {
+    "title": "Spiders That Build Traps",
+    "description": "A tiny ray spider releases its web like a slingshot, a spitting spider catches prey with instantly sticky zigzag fibers, and a rare Argentine trapdoor spider hides behind a moss-covered hinged lid.",
+    "series": "engineers",
+    "number": 5,
+    "video": "https://github.com/JuMatovu/orbit-shorts-archive-07/releases/download/archive-v1/Nature-Engineers-Episode-05.mp4",
+    "asset": "Nature-Engineers-Episode-05.mp4",
+    "cover": "media/Nature-Engineers-Episode-05-Thumbnail.jpg",
+    "sha256": "cb3f18c1b16d695e6d8323c8c57539e940fa055b0cbf111025fb8fe2d1b79401",
+    "bytes": 11321950,
+    "repo": "orbit-shorts-archive-07",
+    "extras": [
+      {
+        "name": "Nature-Engineers-Episode-05-Thumbnail.jpg",
+        "url": "media/Nature-Engineers-Episode-05-Thumbnail.jpg"
+      },
+      {
+        "name": "Nature-Engineers-Episode-05.srt",
+        "url": "media/Nature-Engineers-Episode-05.srt"
+      },
+      {
+        "name": "Nature-Engineers-Episode-05-Credits.txt",
+        "url": "media/Nature-Engineers-Episode-05-Credits.txt"
+      }
+    ]
+  },
+  {
+    "title": "Three Insects That Hunt Back",
+    "description": "A thread-legged assassin bug turns a spider’s web against its owner, a feather-legged assassin bug lets a bull ant grab its leg first, and an Epomis beetle larva lures an amphibian into a remarkable predator-prey reversal.",
+    "series": "engineers",
+    "number": 6,
+    "video": "https://github.com/JuMatovu/orbit-shorts-archive-07/releases/download/archive-v1/Nature-Engineers-Episode-06.mp4",
+    "asset": "Nature-Engineers-Episode-06.mp4",
+    "cover": "media/Nature-Engineers-Episode-06-Thumbnail.jpg",
+    "sha256": "b36aadf418b5d994a0d8518a1a4b0d7c2d93bd8be71aa25cf5f8699775eba080",
+    "bytes": 12913906,
+    "repo": "orbit-shorts-archive-07",
+    "extras": [
+      {
+        "name": "Nature-Engineers-Episode-06-Thumbnail.jpg",
+        "url": "media/Nature-Engineers-Episode-06-Thumbnail.jpg"
+      },
+      {
+        "name": "Nature-Engineers-Episode-06.srt",
+        "url": "media/Nature-Engineers-Episode-06.srt"
+      },
+      {
+        "name": "Nature-Engineers-Episode-06-Credits.txt",
+        "url": "media/Nature-Engineers-Episode-06-Credits.txt"
+      }
+    ]
+  },
+  {
+    "title": "Feathered Engineers: Three Birds That Use Tools",
+    "description": "Woodpecker finches probe for hidden insects, burrowing owls attract dung beetles, and Egyptian vultures use stones to open eggs.",
+    "series": "engineers",
+    "number": 7,
+    "video": "https://github.com/JuMatovu/orbit-shorts-archive-07/releases/download/archive-v1/Nature-Engineers-Episode-07.mp4",
+    "asset": "Nature-Engineers-Episode-07.mp4",
+    "cover": "media/Nature-Engineers-Episode-07-Thumbnail.jpg",
+    "sha256": "667ac4556aae688f18b4c0b4980cbd7ad7b385945f6fb2b4ab205fd8766ec320",
+    "bytes": 16139229,
+    "repo": "orbit-shorts-archive-07",
+    "extras": [
+      {
+        "name": "Nature-Engineers-Episode-07-Thumbnail.jpg",
+        "url": "media/Nature-Engineers-Episode-07-Thumbnail.jpg"
+      },
+      {
+        "name": "Nature-Engineers-Episode-07.srt",
+        "url": "media/Nature-Engineers-Episode-07.srt"
+      },
+      {
+        "name": "Nature-Engineers-Episode-07-Credits.txt",
+        "url": "media/Nature-Engineers-Episode-07-Credits.txt"
+      }
+    ]
+  },
+  {
+    "title": "Fishing Without a Rod",
+    "description": "A six-spotted fishing spider reads vibrations and occasionally captures fish, a greater bulldog bat locates prey by echoes and snags it with oversized hind claws, and a tentacled snake can predict where a startled fish will turn.",
+    "series": "engineers",
+    "number": 8,
+    "video": "https://github.com/JuMatovu/orbit-shorts-archive-07/releases/download/archive-v1/Nature-Engineers-Episode-08.mp4",
+    "asset": "Nature-Engineers-Episode-08.mp4",
+    "cover": "media/Nature-Engineers-Episode-08-Thumbnail.jpg",
+    "sha256": "7f4e47d4e7f894ad9779fefd5dc249cebe9b445f5fa52cee6afa56743c1fc047",
+    "bytes": 9960913,
+    "repo": "orbit-shorts-archive-07",
+    "extras": [
+      {
+        "name": "Nature-Engineers-Episode-08-Thumbnail.jpg",
+        "url": "media/Nature-Engineers-Episode-08-Thumbnail.jpg"
+      },
+      {
+        "name": "Nature-Engineers-Episode-08.srt",
+        "url": "media/Nature-Engineers-Episode-08.srt"
+      },
+      {
+        "name": "Nature-Engineers-Episode-08-Credits.txt",
+        "url": "media/Nature-Engineers-Episode-08-Credits.txt"
+      }
+    ]
+  },
+  {
+    "title": "Three Extendable Hunters",
+    "description": "The slingjaw wrasse extends its mouth, a ribbon worm everts a prey-catching proboscis, and a southern hawker dragonfly nymph launches a hinged lower lip to catch food.",
+    "series": "engineers",
+    "number": 9,
+    "video": "https://github.com/JuMatovu/orbit-shorts-archive-07/releases/download/archive-v1/Nature-Engineers-Episode-09.mp4",
+    "asset": "Nature-Engineers-Episode-09.mp4",
+    "cover": "media/Nature-Engineers-Episode-09-Thumbnail.jpg",
+    "sha256": "e2e7cffab00f7fc2c00c414ae4b9d4b39eb6cbc9cb0fe56313774d3c490e1369",
+    "bytes": 16099360,
+    "repo": "orbit-shorts-archive-07",
+    "extras": [
+      {
+        "name": "Nature-Engineers-Episode-09-Thumbnail.jpg",
+        "url": "media/Nature-Engineers-Episode-09-Thumbnail.jpg"
+      },
+      {
+        "name": "Nature-Engineers-Episode-09.srt",
+        "url": "media/Nature-Engineers-Episode-09.srt"
+      },
+      {
+        "name": "Nature-Engineers-Episode-09-Credits.txt",
+        "url": "media/Nature-Engineers-Episode-09-Credits.txt"
+      }
+    ]
+  },
+  {
+    "title": "Three Hunters With Invisible Powers",
+    "description": "A Pacific electric ray stuns fish with electric pulses, the Namib golden mole may locate prey through ground vibrations, and the bigclaw snapping shrimp creates a bubble that collapses in a pressure wave.",
+    "series": "engineers",
+    "number": 10,
+    "video": "https://github.com/JuMatovu/orbit-shorts-archive-07/releases/download/archive-v1/Nature-Engineers-Episode-10.mp4",
+    "asset": "Nature-Engineers-Episode-10.mp4",
+    "cover": "media/Nature-Engineers-Episode-10-Thumbnail.jpg",
+    "sha256": "6f72c4d77ec200b3ba0c030d59b44556968ca687343bbe3fa033f87a01f19b45",
+    "bytes": 16402645,
+    "repo": "orbit-shorts-archive-07",
+    "extras": [
+      {
+        "name": "Nature-Engineers-Episode-10-Thumbnail.jpg",
+        "url": "media/Nature-Engineers-Episode-10-Thumbnail.jpg"
+      },
+      {
+        "name": "Nature-Engineers-Episode-10.srt",
+        "url": "media/Nature-Engineers-Episode-10.srt"
+      },
+      {
+        "name": "Nature-Engineers-Episode-10-Credits.txt",
+        "url": "media/Nature-Engineers-Episode-10-Credits.txt"
+      }
+    ]
+  },
+  {
+    "title": "A Mouth Like a Fishing Net",
+    "description": "Meet the translucent lion’s mane nudibranch with its net-like oral hood, a shark-eye moon snail that drills a round hole through tough shells, and a rosy wolf snail that detects the chemical trails of other snails.",
+    "series": "engineers",
+    "number": 11,
+    "video": "https://github.com/JuMatovu/orbit-shorts-archive-07/releases/download/archive-v1/Nature-Engineers-Episode-11.mp4",
+    "asset": "Nature-Engineers-Episode-11.mp4",
+    "cover": "media/Nature-Engineers-Episode-11-Thumbnail.jpg",
+    "sha256": "8811afe9889723d67747bcb5590a12cf5c9d10ac2b3751e40692c12f9e32c3aa",
+    "bytes": 15930347,
+    "repo": "orbit-shorts-archive-07",
+    "extras": [
+      {
+        "name": "Nature-Engineers-Episode-11-Thumbnail.jpg",
+        "url": "media/Nature-Engineers-Episode-11-Thumbnail.jpg"
+      },
+      {
+        "name": "Nature-Engineers-Episode-11.srt",
+        "url": "media/Nature-Engineers-Episode-11.srt"
+      },
+      {
+        "name": "Nature-Engineers-Episode-11-Credits.txt",
+        "url": "media/Nature-Engineers-Episode-11-Credits.txt"
+      }
+    ]
+  },
+  {
+    "title": "Hunters That Listen With Their Feet",
+    "description": "The dune scorpion detects prey vibrations through sand, the Florida tailless whip scorpion uses sensory feelers and spiny pincers, and social pseudoscorpions hunt cooperatively under bark. Three uncommon arachnids with astonishing hunting adaptations.",
+    "series": "engineers",
+    "number": 12,
+    "video": "https://github.com/JuMatovu/orbit-shorts-archive-07/releases/download/archive-v1/Nature-Engineers-Episode-12.mp4",
+    "asset": "Nature-Engineers-Episode-12.mp4",
+    "cover": "media/Nature-Engineers-Episode-12-Thumbnail.jpg",
+    "sha256": "fc97061a0f6554fea23fed940ec137f233e8fcd15a258bbcfa9571fe32a19798",
+    "bytes": 13451022,
+    "repo": "orbit-shorts-archive-07",
+    "extras": [
+      {
+        "name": "Nature-Engineers-Episode-12-Thumbnail.jpg",
+        "url": "media/Nature-Engineers-Episode-12-Thumbnail.jpg"
+      },
+      {
+        "name": "Nature-Engineers-Episode-12.srt",
+        "url": "media/Nature-Engineers-Episode-12.srt"
+      },
+      {
+        "name": "Nature-Engineers-Episode-12-Credits.txt",
+        "url": "media/Nature-Engineers-Episode-12-Credits.txt"
+      }
+    ]
   }
 ]
