@@ -1,6 +1,6 @@
 # Orbit Shorts
 
-151 original videos and 613 source assets archived in 8 volumes. [Open the catalog](https://jumatovu.github.io/orbit-shorts/).
+151 original videos and 757 source assets archived in 9 volumes. [Open the catalog](https://jumatovu.github.io/orbit-shorts/).
 
 - [orbit-shorts-archive-01](https://github.com/JuMatovu/orbit-shorts-archive-01) — 19 videos, [ZIP](https://github.com/JuMatovu/orbit-shorts-archive-01/releases/download/archive-v1/Orbit-Shorts-Archive-01.zip)
 - [orbit-shorts-archive-02](https://github.com/JuMatovu/orbit-shorts-archive-02) — 23 videos, [ZIP](https://github.com/JuMatovu/orbit-shorts-archive-02/releases/download/archive-v1/Orbit-Shorts-Archive-02.zip)
@@ -12,5 +12,7 @@
 - [orbit-shorts-archive-08](https://github.com/JuMatovu/orbit-shorts-archive-08) — 18 videos, [ZIP](https://github.com/JuMatovu/orbit-shorts-archive-08/releases/download/archive-v1/Orbit-Shorts-Archive-08.zip)
 
 - [Original-quality master extras](https://github.com/JuMatovu/orbit-shorts-archive-08/releases/download/quality-masters-v1/Orbit-Shorts-Quality-Master-Extras.zip) — 2 higher-bitrate original videos and original Klipspringer cover; existing editions unchanged.
+
+- [orbit-shorts-archive-09](https://github.com/JuMatovu/orbit-shorts-archive-09) — 18 narrated versions (not new episode numbers); [ZIP](https://github.com/JuMatovu/orbit-shorts-archive-09/releases/download/narrated-v1/Orbit-Shorts-Archive-09-Narrated.zip)
 
 See docs/manifest.json and docs/SHA256SUMS.txt for exact file inventory.

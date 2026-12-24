@@ -1,0 +1,251 @@
+{
+  "file": "Nature-Engineers-Episode-15-Narrated.mp4",
+  "sha256": "b963c7e45c437f0736867831238a2128799510ca1ff4c6a0d676ec68f66cd39b",
+  "source_sha256": "5a4122a23a2a9328794f86cbf7b17e22e63eeb0447678944bed328556fec2c84",
+  "video_payload_hash": "SHA256=f574a4a07ee890081a88a5967996f2248a65abe869913d65e3f5233abe0e3ad2",
+  "voice": "bm_george",
+  "engine": "Kokoro v1.0 local TTS (Apache 2.0)",
+  "music": "none",
+  "cues": [
+    {
+      "cue": 1,
+      "start": 0.13,
+      "finish": 4.7062083333333335,
+      "text": "Three tiny hunters turn ordinary vegetation into a place of ambush.",
+      "seconds": 4.576208333333334,
+      "speed": 0.94,
+      "unretimed_seconds": 5.24,
+      "rms_db": -22.60463523864746,
+      "peak": 0.3644850254058838
+    },
+    {
+      "cue": 2,
+      "start": 5.13,
+      "finish": 9.76,
+      "text": "In Hawai\u2018i, some inchworms hunt insects instead of eating leaves.",
+      "seconds": 4.63,
+      "speed": 0.94,
+      "unretimed_seconds": 4.63,
+      "rms_db": -22.317752838134766,
+      "peak": 0.4735617935657501
+    },
+    {
+      "cue": 3,
+      "start": 10.13,
+      "finish": 14.700625,
+      "text": "This predatory Eupithecia caterpillar blends in with the surrounding greenery.",
+      "seconds": 4.570625,
+      "speed": 1.119805128205128,
+      "unretimed_seconds": 5.52,
+      "rms_db": -22.71117401123047,
+      "peak": 0.4382028877735138
+    },
+    {
+      "cue": 4,
+      "start": 15.13,
+      "finish": 19.701625,
+      "text": "It waits for a passing insect to brush sensitive hairs near its rear.",
+      "seconds": 4.571625,
+      "speed": 0.94,
+      "unretimed_seconds": 4.92,
+      "rms_db": -22.52874183654785,
+      "peak": 0.39898696541786194
+    },
+    {
+      "cue": 5,
+      "start": 20.13,
+      "finish": 24.70675,
+      "text": "The caterpillar bends its front end backward in a lightning-fast strike.",
+      "seconds": 4.57675,
+      "speed": 0.94,
+      "unretimed_seconds": 4.98,
+      "rms_db": -22.39851188659668,
+      "peak": 0.4898710250854492
+    },
+    {
+      "cue": 6,
+      "start": 25.13,
+      "finish": 29.33,
+      "text": "Long, spiny legs seize the insect before it can escape.",
+      "seconds": 4.2,
+      "speed": 0.94,
+      "unretimed_seconds": 4.2,
+      "rms_db": -22.48838233947754,
+      "peak": 0.3431958258152008
+    },
+    {
+      "cue": 7,
+      "start": 30.13,
+      "finish": 34.725833333333334,
+      "text": "The caterpillar later becomes a moth. The remarkable hunts happen during its larval life.",
+      "seconds": 4.595833333333333,
+      "speed": 1.2296754527523759,
+      "unretimed_seconds": 5.82,
+      "rms_db": -22.755210876464844,
+      "peak": 0.5064998865127563
+    },
+    {
+      "cue": 8,
+      "start": 35.13,
+      "finish": 39.70154166666667,
+      "text": "A flower can hide another extraordinary predator: the jagged ambush bug.",
+      "seconds": 4.571541666666667,
+      "speed": 0.94,
+      "unretimed_seconds": 5.24,
+      "rms_db": -22.622888565063477,
+      "peak": 0.3691987097263336
+    },
+    {
+      "cue": 9,
+      "start": 40.13,
+      "finish": 44.70070833333334,
+      "text": "Its angular shape and colours help it blend into its flower hunting ground.",
+      "seconds": 4.570708333333333,
+      "speed": 1.073146581196581,
+      "unretimed_seconds": 5.29,
+      "rms_db": -22.613773345947266,
+      "peak": 0.3641425669193268
+    },
+    {
+      "cue": 10,
+      "start": 45.13,
+      "finish": 49.70333333333333,
+      "text": "The bug waits without moving until a visiting insect comes close enough.",
+      "seconds": 4.573333333333333,
+      "speed": 0.94,
+      "unretimed_seconds": 4.9,
+      "rms_db": -22.400924682617188,
+      "peak": 0.4020770192146301
+    },
+    {
+      "cue": 11,
+      "start": 50.13,
+      "finish": 54.260000000000005,
+      "text": "A small bee approaches. The bug\u2019s hooked front legs grab it.",
+      "seconds": 4.13,
+      "speed": 0.94,
+      "unretimed_seconds": 4.13,
+      "rms_db": -22.562644958496094,
+      "peak": 0.3844825029373169
+    },
+    {
+      "cue": 12,
+      "start": 55.13,
+      "finish": 59.70183333333333,
+      "text": "Its raptorial forelegs work like grasping pincers, holding the bee in place.",
+      "seconds": 4.571833333333333,
+      "speed": 1.089375641025641,
+      "unretimed_seconds": 5.37,
+      "rms_db": -22.609834671020508,
+      "peak": 0.4362005293369293
+    },
+    {
+      "cue": 13,
+      "start": 60.13,
+      "finish": 64.713125,
+      "text": "Another Phymata specimen has captured a much larger honeybee.",
+      "seconds": 4.583125,
+      "speed": 0.94,
+      "unretimed_seconds": 4.69,
+      "rms_db": -22.494033813476562,
+      "peak": 0.40132930874824524
+    },
+    {
+      "cue": 14,
+      "start": 65.13,
+      "finish": 69.72066666666666,
+      "text": "This slender pale green assassin bug uses a surprisingly different hunting tool.",
+      "seconds": 4.5906666666666665,
+      "speed": 1.17052094017094,
+      "unretimed_seconds": 5.77,
+      "rms_db": -22.889596939086914,
+      "peak": 0.38645076751708984
+    },
+    {
+      "cue": 15,
+      "start": 70.13,
+      "finish": 74.70579166666666,
+      "text": "Zelus luridus produces adhesive secretions from glands in its front legs.",
+      "seconds": 4.5757916666666665,
+      "speed": 1.136034188034188,
+      "unretimed_seconds": 5.6,
+      "rms_db": -22.54813003540039,
+      "peak": 0.41702064871788025
+    },
+    {
+      "cue": 16,
+      "start": 75.13,
+      "finish": 79.72099999999999,
+      "text": "Specialized hairs help retain this glue-like coating, assisting the bug in catching prey.",
+      "seconds": 4.591,
+      "speed": 1.2760098290598292,
+      "unretimed_seconds": 6.29,
+      "rms_db": -22.485979080200195,
+      "peak": 0.4575284421443939
+    },
+    {
+      "cue": 17,
+      "start": 80.13,
+      "finish": 84.701375,
+      "text": "This photographed Zelus luridus has several tiny insects adhering to its legs.",
+      "seconds": 4.571375,
+      "speed": 1.2171794871794872,
+      "unretimed_seconds": 6.0,
+      "rms_db": -22.69930076599121,
+      "peak": 0.49227699637413025
+    },
+    {
+      "cue": 18,
+      "start": 85.13,
+      "finish": 89.42,
+      "text": "Newly hatched nymphs gather sticky material left on their eggs and spread it onto their legs.",
+      "seconds": 4.29,
+      "speed": 1.3377323531169683,
+      "unretimed_seconds": 5.54,
+      "rms_db": -22.641551971435547,
+      "peak": 0.379267156124115
+    },
+    {
+      "cue": 19,
+      "start": 90.13,
+      "finish": 94.72141666666666,
+      "text": "Older bugs produce the adhesive from glands. The secretion aids prey capture.",
+      "seconds": 4.5914166666666665,
+      "speed": 1.1096619658119657,
+      "unretimed_seconds": 5.47,
+      "rms_db": -22.649137496948242,
+      "peak": 0.3849382996559143
+    },
+    {
+      "cue": 20,
+      "start": 95.13,
+      "finish": 99.70541666666666,
+      "text": "The backward strike. The grabbing legs. The sticky coating. Nature\u2019s inventions.",
+      "seconds": 4.5754166666666665,
+      "speed": 1.1299482905982907,
+      "unretimed_seconds": 5.57,
+      "rms_db": -22.618322372436523,
+      "peak": 0.43073344230651855
+    },
+    {
+      "cue": 21,
+      "start": 100.13,
+      "finish": 104.703,
+      "text": "Which of these extraordinary insect hunting techniques would you never have expected?",
+      "seconds": 4.573,
+      "speed": 0.94,
+      "unretimed_seconds": 5.05,
+      "rms_db": -22.295839309692383,
+      "peak": 0.3830330967903137
+    }
+  ],
+  "loudness": "Integrated loudness:\n    I:         -16.1 LUFS\n    Threshold: -26.3 LUFS\n\n  Loudness range:\n    LRA:         1.4 LU\n    Threshold: -36.4 LUFS\n    LRA low:   -17.2 LUFS\n    LRA high:  -15.8 LUFS\n\n  True peak:\n    Peak:       -4.5 dBFS\n[out#0/null @ 0x561db5450200] video:0KiB audio:19688KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:01:45.00 bitrate=N/A speed= 243x",
+  "speech_recognition_QA": {
+    "model": "Whisper tiny.en, local speech recognition check",
+    "match_ratio": 0.9580838323353293,
+    "words_expected": 251,
+    "words_recognized": 250,
+    "all_cues_voiced": true,
+    "note": "Approximate transcript comparison, scientific names can be misrecognized; original script supplied."
+  }
+}

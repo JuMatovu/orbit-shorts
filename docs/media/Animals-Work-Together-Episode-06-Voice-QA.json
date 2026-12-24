@@ -1,0 +1,251 @@
+{
+  "file": "Animals-Work-Together-Episode-06-Narrated.mp4",
+  "sha256": "55b6d1994b63539696b3c9e879169187358b5ceb676eb288db29df4dbfe80c35",
+  "source_sha256": "5191a6ea9ad6ae6d254374cb60998b647b5586db8a3e1aa4d825f8f6791ce175",
+  "video_payload_hash": "SHA256=2dd2d0c67ace5d6dcd77f0db930687bfc40a964496d1c4425093fa059c300fcd",
+  "voice": "bm_george",
+  "engine": "Kokoro v1.0 local TTS (Apache 2.0)",
+  "music": "none",
+  "cues": [
+    {
+      "cue": 1,
+      "start": 0.13,
+      "finish": 4.722125,
+      "text": "An ant army, a tiny pollinator, and a bat in a botanical hotel.",
+      "seconds": 4.592125,
+      "speed": 0.94,
+      "unretimed_seconds": 5.11,
+      "rms_db": -22.687297821044922,
+      "peak": 0.41584131121635437
+    },
+    {
+      "cue": 2,
+      "start": 5.13,
+      "finish": 9.73,
+      "text": "In East Africa, whistling-thorn acacias give some ants a home.",
+      "seconds": 4.6,
+      "speed": 0.94,
+      "unretimed_seconds": 4.6,
+      "rms_db": -22.55887222290039,
+      "peak": 0.36180511116981506
+    },
+    {
+      "cue": 3,
+      "start": 10.13,
+      "finish": 14.07,
+      "text": "These swollen thorns contain hollow nesting spaces.",
+      "seconds": 3.94,
+      "speed": 0.94,
+      "unretimed_seconds": 3.94,
+      "rms_db": -22.43026351928711,
+      "peak": 0.39241719245910645
+    },
+    {
+      "cue": 4,
+      "start": 15.13,
+      "finish": 19.52,
+      "text": "The tree also offers sweet nectar from glands on its leaves.",
+      "seconds": 4.39,
+      "speed": 0.94,
+      "unretimed_seconds": 4.39,
+      "rms_db": -22.49553871154785,
+      "peak": 0.38313671946525574
+    },
+    {
+      "cue": 5,
+      "start": 20.13,
+      "finish": 24.703791666666667,
+      "text": "One resident species is Crematogaster mimosae, a small but fierce defender.",
+      "seconds": 4.573791666666667,
+      "speed": 1.1867499999999997,
+      "unretimed_seconds": 5.85,
+      "rms_db": -22.514495849609375,
+      "peak": 0.35714298486709595
+    },
+    {
+      "cue": 6,
+      "start": 25.13,
+      "finish": 29.703,
+      "text": "Resident ants can swarm over browsing animals, even deterring elephants.",
+      "seconds": 4.573,
+      "speed": 1.0650320512820513,
+      "unretimed_seconds": 5.25,
+      "rms_db": -22.544851303100586,
+      "peak": 0.31866830587387085
+    },
+    {
+      "cue": 7,
+      "start": 30.13,
+      "finish": 34.36,
+      "text": "The ants get shelter and food. Their host gains protection.",
+      "seconds": 4.23,
+      "speed": 0.94,
+      "unretimed_seconds": 4.23,
+      "rms_db": -22.496726989746094,
+      "peak": 0.3620908856391907
+    },
+    {
+      "cue": 8,
+      "start": 35.13,
+      "finish": 39.719750000000005,
+      "text": "A western Joshua tree needs a tiny moth to pollinate its flowers.",
+      "seconds": 4.58975,
+      "speed": 0.94,
+      "unretimed_seconds": 5.0,
+      "rms_db": -22.517459869384766,
+      "peak": 0.31292417645454407
+    },
+    {
+      "cue": 9,
+      "start": 40.13,
+      "finish": 44.57,
+      "text": "This is its actual specialist: the Joshua tree yucca moth.",
+      "seconds": 4.44,
+      "speed": 0.94,
+      "unretimed_seconds": 4.44,
+      "rms_db": -22.515979766845703,
+      "peak": 0.38244321942329407
+    },
+    {
+      "cue": 10,
+      "start": 45.13,
+      "finish": 49.72083333333334,
+      "text": "The female actively gathers pollen and transfers it to another flower.",
+      "seconds": 4.590833333333333,
+      "speed": 0.94,
+      "unretimed_seconds": 4.86,
+      "rms_db": -22.581222534179688,
+      "peak": 0.48657873272895813
+    },
+    {
+      "cue": 11,
+      "start": 50.13,
+      "finish": 54.42,
+      "text": "She places eggs inside the flowers, where seeds will develop.",
+      "seconds": 4.29,
+      "speed": 0.94,
+      "unretimed_seconds": 4.29,
+      "rms_db": -22.673316955566406,
+      "peak": 0.42654380202293396
+    },
+    {
+      "cue": 12,
+      "start": 55.13,
+      "finish": 58.260000000000005,
+      "text": "The larvae eat some of those seeds, but not all.",
+      "seconds": 3.13,
+      "speed": 0.94,
+      "unretimed_seconds": 3.13,
+      "rms_db": -22.22410011291504,
+      "peak": 0.402439147233963
+    },
+    {
+      "cue": 13,
+      "start": 60.13,
+      "finish": 64.72745833333333,
+      "text": "The surviving seeds can grow into new trees. Both species benefit.",
+      "seconds": 4.597458333333333,
+      "speed": 0.94,
+      "unretimed_seconds": 4.96,
+      "rms_db": -22.41717529296875,
+      "peak": 0.45754268765449524
+    },
+    {
+      "cue": 14,
+      "start": 65.13,
+      "finish": 69.71,
+      "text": "In Borneo, an unlikely shelter awaits this tiny woolly bat.",
+      "seconds": 4.58,
+      "speed": 0.94,
+      "unretimed_seconds": 4.58,
+      "rms_db": -22.514982223510742,
+      "peak": 0.344656765460968
+    },
+    {
+      "cue": 15,
+      "start": 70.13,
+      "finish": 74.70679166666666,
+      "text": "The aerial pitchers of Nepenthes hemsleyana can serve as daytime roosts.",
+      "seconds": 4.576791666666667,
+      "speed": 1.140091452991453,
+      "unretimed_seconds": 5.62,
+      "rms_db": -22.660247802734375,
+      "peak": 0.40536680817604065
+    },
+    {
+      "cue": 16,
+      "start": 75.13,
+      "finish": 79.70454166666666,
+      "text": "Its tubular pitcher has ample space above the low fluid level.",
+      "seconds": 4.574541666666667,
+      "speed": 0.94,
+      "unretimed_seconds": 4.79,
+      "rms_db": -22.422182083129883,
+      "peak": 0.3698432147502899
+    },
+    {
+      "cue": 17,
+      "start": 80.13,
+      "finish": 84.72175,
+      "text": "A distinctive echo-reflecting surface helps bats locate the entrance.",
+      "seconds": 4.59175,
+      "speed": 0.94,
+      "unretimed_seconds": 5.04,
+      "rms_db": -22.453876495361328,
+      "peak": 0.3978676199913025
+    },
+    {
+      "cue": 18,
+      "start": 85.13,
+      "finish": 89.75,
+      "text": "The bats leave nitrogen-rich droppings that fertilize the plant.",
+      "seconds": 4.62,
+      "speed": 0.94,
+      "unretimed_seconds": 4.62,
+      "rms_db": -22.57946014404297,
+      "peak": 0.4996141493320465
+    },
+    {
+      "cue": 19,
+      "start": 90.13,
+      "finish": 94.69941666666666,
+      "text": "One Bornean study estimated about 34% of leaf nitrogen came from bat droppings.",
+      "seconds": 4.569416666666666,
+      "speed": 1.36,
+      "unretimed_seconds": 7.07,
+      "rms_db": -22.687973022460938,
+      "peak": 0.34243282675743103
+    },
+    {
+      "cue": 20,
+      "start": 95.13,
+      "finish": 99.70049999999999,
+      "text": "Food for protection. Seeds for pollination. Nutrients for shelter.",
+      "seconds": 4.5705,
+      "speed": 0.94,
+      "unretimed_seconds": 4.82,
+      "rms_db": -22.432069778442383,
+      "peak": 0.4342765808105469
+    },
+    {
+      "cue": 21,
+      "start": 100.13,
+      "finish": 104.75999999999999,
+      "text": "Would you choose the ant guards, the moth gardeners, or the bat hotel?",
+      "seconds": 4.63,
+      "speed": 0.94,
+      "unretimed_seconds": 4.63,
+      "rms_db": -22.46211051940918,
+      "peak": 0.36575013399124146
+    }
+  ],
+  "loudness": "Integrated loudness:\n    I:         -16.0 LUFS\n    Threshold: -26.3 LUFS\n\n  Loudness range:\n    LRA:         1.5 LU\n    Threshold: -36.5 LUFS\n    LRA low:   -17.3 LUFS\n    LRA high:  -15.7 LUFS\n\n  True peak:\n    Peak:       -4.5 dBFS\n[out#0/null @ 0x5643104c5d80] video:0KiB audio:19688KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:01:45.00 bitrate=N/A speed= 241x",
+  "speech_recognition_QA": {
+    "model": "Whisper tiny.en, local speech recognition check",
+    "match_ratio": 0.96,
+    "words_expected": 224,
+    "words_recognized": 226,
+    "all_cues_voiced": true,
+    "note": "Approximate transcript comparison, scientific names can be misrecognized; original script supplied."
+  }
+}

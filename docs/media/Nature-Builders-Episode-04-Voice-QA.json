@@ -1,0 +1,251 @@
+{
+  "file": "Nature-Builders-Episode-04-Narrated.mp4",
+  "sha256": "1283897526128f72202704a9c08fedfdb5ad1a156c723d70769087ede8529cb8",
+  "source_sha256": "34ecfe04905ae17f066a5898b10ff93671fb9795ed0454a5be4480665f664392",
+  "video_payload_hash": "SHA256=9f92f83cbc27ad7527a06c1f582f28330ab33ffc80c7f53c7c03d909d99dea88",
+  "voice": "bm_george",
+  "engine": "Kokoro v1.0 local TTS (Apache 2.0)",
+  "music": "none",
+  "cues": [
+    {
+      "cue": 1,
+      "start": 0.13,
+      "finish": 4.701833333333333,
+      "text": "These extraordinary structures are built by tiny marine worms, grain by grain.",
+      "seconds": 4.571833333333333,
+      "speed": 1.1299482905982907,
+      "unretimed_seconds": 5.57,
+      "rms_db": -22.540111541748047,
+      "peak": 0.4402191638946533
+    },
+    {
+      "cue": 2,
+      "start": 5.13,
+      "finish": 9.704083333333333,
+      "text": "The California sandcastle worm, Phragmatopoma californica, lives in a protective tube.",
+      "seconds": 4.574083333333333,
+      "speed": 1.3023820512820512,
+      "unretimed_seconds": 6.42,
+      "rms_db": -22.749902725219727,
+      "peak": 0.4301855266094208
+    },
+    {
+      "cue": 3,
+      "start": 10.13,
+      "finish": 14.721458333333334,
+      "text": "It collects sand and small shell fragments and places them onto the end of its tube.",
+      "seconds": 4.591458333333334,
+      "speed": 1.1188811188811187,
+      "unretimed_seconds": 4.98,
+      "rms_db": -22.58990478515625,
+      "peak": 0.5272051692008972
+    },
+    {
+      "cue": 4,
+      "start": 15.13,
+      "finish": 19.4,
+      "text": "The worm secretes protein-rich cement that bonds mineral particles together even underwater.",
+      "seconds": 4.27,
+      "speed": 1.36,
+      "unretimed_seconds": 6.71,
+      "rms_db": -22.71042823791504,
+      "peak": 0.3697655498981476
+    },
+    {
+      "cue": 5,
+      "start": 20.13,
+      "finish": 24.714583333333334,
+      "text": "Microscopy revealed that the hardened cement has a foam-like structure with closed cells.",
+      "seconds": 4.584583333333334,
+      "speed": 1.2557235042735044,
+      "unretimed_seconds": 6.19,
+      "rms_db": -22.634246826171875,
+      "peak": 0.372907429933548
+    },
+    {
+      "cue": 6,
+      "start": 25.13,
+      "finish": 29.703541666666666,
+      "text": "When submerged, the worm can extend delicate tentacles to collect food particles.",
+      "seconds": 4.573541666666666,
+      "speed": 1.174578205128205,
+      "unretimed_seconds": 5.79,
+      "rms_db": -22.440155029296875,
+      "peak": 0.37887054681777954
+    },
+    {
+      "cue": 7,
+      "start": 30.13,
+      "finish": 34.705375,
+      "text": "Individual tubes packed together create colonies of sandcastles along rocky shores.",
+      "seconds": 4.575375,
+      "speed": 1.2577521367521367,
+      "unretimed_seconds": 6.2,
+      "rms_db": -22.615875244140625,
+      "peak": 0.40787389874458313
+    },
+    {
+      "cue": 8,
+      "start": 35.13,
+      "finish": 39.709208333333336,
+      "text": "This is Sabellaria alveolata, the honeycomb worm. Its densely packed tubes form reefs.",
+      "seconds": 4.579208333333334,
+      "speed": 1.3023820512820512,
+      "unretimed_seconds": 6.42,
+      "rms_db": -22.729915618896484,
+      "peak": 0.4279061555862427
+    },
+    {
+      "cue": 9,
+      "start": 40.13,
+      "finish": 44.70133333333334,
+      "text": "The holes resemble honeycomb. Each opening is a separate worm-built tube.",
+      "seconds": 4.5713333333333335,
+      "speed": 1.0914042735042737,
+      "unretimed_seconds": 5.38,
+      "rms_db": -22.635934829711914,
+      "peak": 0.37005549669265747
+    },
+    {
+      "cue": 10,
+      "start": 45.13,
+      "finish": 49.703583333333334,
+      "text": "Moving water brings suspended sand grains that the worms collect for construction.",
+      "seconds": 4.573583333333334,
+      "speed": 1.1684923076923077,
+      "unretimed_seconds": 5.76,
+      "rms_db": -22.561275482177734,
+      "peak": 0.369014173746109
+    },
+    {
+      "cue": 11,
+      "start": 50.13,
+      "finish": 54.72666666666667,
+      "text": "Microscopy of a Sicilian reef found an organic lining and three distinct grain layers.",
+      "seconds": 4.596666666666667,
+      "speed": 1.3247534516765285,
+      "unretimed_seconds": 6.27,
+      "rms_db": -22.692670822143555,
+      "peak": 0.35508957505226135
+    },
+    {
+      "cue": 12,
+      "start": 55.13,
+      "finish": 59.721583333333335,
+      "text": "Extensive reefs can help hold coastal sediment in place and reduce erosion.",
+      "seconds": 4.591583333333333,
+      "speed": 1.17052094017094,
+      "unretimed_seconds": 5.77,
+      "rms_db": -22.608041763305664,
+      "peak": 0.5065170526504517
+    },
+    {
+      "cue": 13,
+      "start": 60.13,
+      "finish": 64.72083333333333,
+      "text": "Honeycomb reefs also provide surfaces and shelter for other marine organisms.",
+      "seconds": 4.590833333333333,
+      "speed": 1.182692735042735,
+      "unretimed_seconds": 5.83,
+      "rms_db": -22.731101989746094,
+      "peak": 0.4430762827396393
+    },
+    {
+      "cue": 14,
+      "start": 65.13,
+      "finish": 69.38,
+      "text": "Lanice conchilega is a sand mason worm. Its tube has a distinctive branched fringe.",
+      "seconds": 4.25,
+      "speed": 1.3564461179845795,
+      "unretimed_seconds": 6.42,
+      "rms_db": -22.789108276367188,
+      "peak": 0.4173711836338043
+    },
+    {
+      "cue": 15,
+      "start": 70.13,
+      "finish": 74.78999999999999,
+      "text": "Sand grains and shell fragments form an elongated protective tube, mostly buried in sediment.",
+      "seconds": 4.66,
+      "speed": 1.36,
+      "unretimed_seconds": 6.95,
+      "rms_db": -22.737293243408203,
+      "peak": 0.3907325267791748
+    },
+    {
+      "cue": 16,
+      "start": 75.13,
+      "finish": 79.70204166666666,
+      "text": "Only the fringed end commonly protrudes. Its rigid branches are part of the built tube.",
+      "seconds": 4.572041666666666,
+      "speed": 1.3107181280258204,
+      "unretimed_seconds": 5.79,
+      "rms_db": -22.709278106689453,
+      "peak": 0.3446366488933563
+    },
+    {
+      "cue": 17,
+      "start": 80.13,
+      "finish": 84.70325,
+      "text": "The soft worm usually stays hidden, extending separate feeding tentacles when submerged.",
+      "seconds": 4.57325,
+      "speed": 1.2658666666666667,
+      "unretimed_seconds": 6.24,
+      "rms_db": -22.697603225708008,
+      "peak": 0.5645449757575989
+    },
+    {
+      "cue": 18,
+      "start": 85.13,
+      "finish": 89.70570833333333,
+      "text": "In a laboratory study, washed-out adults burrowed and built new tubes within 48 hours.",
+      "seconds": 4.575708333333333,
+      "speed": 1.3205277628354553,
+      "unretimed_seconds": 6.25,
+      "rms_db": -22.64399528503418,
+      "peak": 0.3764968514442444
+    },
+    {
+      "cue": 19,
+      "start": 90.13,
+      "finish": 94.61,
+      "text": "In the same study, wave-exposed worms made thicker fringe branches oriented across the waves.",
+      "seconds": 4.48,
+      "speed": 1.36,
+      "unretimed_seconds": 6.47,
+      "rms_db": -22.86785125732422,
+      "peak": 0.46925798058509827
+    },
+    {
+      "cue": 20,
+      "start": 95.13,
+      "finish": 99.47,
+      "text": "Wet glue. Vast honeycomb reefs. Fringed tubes. Every structure starts with a tiny worm.",
+      "seconds": 4.34,
+      "speed": 1.3458818958818959,
+      "unretimed_seconds": 6.37,
+      "rms_db": -22.69731903076172,
+      "peak": 0.41648420691490173
+    },
+    {
+      "cue": 21,
+      "start": 100.13,
+      "finish": 104.55933333333333,
+      "text": "Look closer next time you visit a rocky shore or sandy beach. Which builder surprised you most?",
+      "seconds": 4.429333333333333,
+      "speed": 1.36,
+      "unretimed_seconds": 5.61,
+      "rms_db": -22.965009689331055,
+      "peak": 0.4470476508140564
+    }
+  ],
+  "loudness": "Integrated loudness:\n    I:         -16.1 LUFS\n    Threshold: -26.3 LUFS\n\n  Loudness range:\n    LRA:         1.4 LU\n    Threshold: -36.4 LUFS\n    LRA low:   -17.1 LUFS\n    LRA high:  -15.7 LUFS\n\n  True peak:\n    Peak:       -4.5 dBFS\n[out#0/null @ 0x5605e615d880] video:0KiB audio:19688KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:01:45.00 bitrate=N/A speed= 209x",
+  "speech_recognition_QA": {
+    "model": "Whisper tiny.en, local speech recognition check",
+    "match_ratio": 0.9516994633273703,
+    "words_expected": 279,
+    "words_recognized": 280,
+    "all_cues_voiced": true,
+    "note": "Approximate transcript comparison, scientific names can be misrecognized; original script supplied."
+  }
+}

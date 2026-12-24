@@ -1,0 +1,251 @@
+{
+  "file": "Nature-Builders-Episode-03-Narrated.mp4",
+  "sha256": "72ba820e3d92929bdc873bc85a35612ac66f371a73314e4ab14642397fa896b0",
+  "source_sha256": "b780fe6bea6f3b99af4f6847d9bd148075cd1fe089dacf234f7c4c23de7ac7e2",
+  "video_payload_hash": "SHA256=8b0cdf88297badf3d4a9cb0b91325ac9c5ff469733352578f89d6f798ffb421b",
+  "voice": "bm_george",
+  "engine": "Kokoro v1.0 local TTS (Apache 2.0)",
+  "music": "none",
+  "cues": [
+    {
+      "cue": 1,
+      "start": 0.13,
+      "finish": 4.706291666666667,
+      "text": "One wasp builds pottery. Another builds pipes. A bee makes rooms from leaves.",
+      "seconds": 4.576291666666667,
+      "speed": 1.119805128205128,
+      "unretimed_seconds": 5.52,
+      "rms_db": -22.523405075073242,
+      "peak": 0.3045656383037567
+    },
+    {
+      "cue": 2,
+      "start": 5.13,
+      "finish": 9.399999999999999,
+      "text": "These tiny architects build nurseries that protect their young.",
+      "seconds": 4.27,
+      "speed": 0.94,
+      "unretimed_seconds": 4.27,
+      "rms_db": -22.42003631591797,
+      "peak": 0.38801416754722595
+    },
+    {
+      "cue": 3,
+      "start": 10.13,
+      "finish": 14.420000000000002,
+      "text": "This wasp collects wet clay to construct a miniature nursery.",
+      "seconds": 4.29,
+      "speed": 0.94,
+      "unretimed_seconds": 4.29,
+      "rms_db": -22.254600524902344,
+      "peak": 0.36968669295310974
+    },
+    {
+      "cue": 4,
+      "start": 15.13,
+      "finish": 19.67,
+      "text": "She gathers small balls of damp clay and carries them to the nest site.",
+      "seconds": 4.54,
+      "speed": 0.979020979020979,
+      "unretimed_seconds": 4.54,
+      "rms_db": -22.679529190063477,
+      "peak": 0.43955540657043457
+    },
+    {
+      "cue": 5,
+      "start": 20.13,
+      "finish": 24.706791666666668,
+      "text": "Potter wasps shape their clay into little vessels with a narrow entrance.",
+      "seconds": 4.576791666666667,
+      "speed": 0.94,
+      "unretimed_seconds": 4.82,
+      "rms_db": -22.44962501525879,
+      "peak": 0.3669590950012207
+    },
+    {
+      "cue": 6,
+      "start": 25.13,
+      "finish": 29.719625,
+      "text": "This real nest is attached to stone. Others are built on stems.",
+      "seconds": 4.589625,
+      "speed": 0.94,
+      "unretimed_seconds": 4.77,
+      "rms_db": -22.440677642822266,
+      "peak": 0.39456063508987427
+    },
+    {
+      "cue": 7,
+      "start": 30.13,
+      "finish": 34.70579166666666,
+      "text": "The female stocks the nest with caterpillars that her developing offspring can eat.",
+      "seconds": 4.5757916666666665,
+      "speed": 1.131976923076923,
+      "unretimed_seconds": 5.58,
+      "rms_db": -22.37554931640625,
+      "peak": 0.46417734026908875
+    },
+    {
+      "cue": 8,
+      "start": 35.13,
+      "finish": 39.72141666666667,
+      "text": "After laying an egg and stocking the chamber, she seals its entrance with mud.",
+      "seconds": 4.5914166666666665,
+      "speed": 0.979020979020979,
+      "unretimed_seconds": 4.97,
+      "rms_db": -22.42760467529297,
+      "peak": 0.40990006923675537
+    },
+    {
+      "cue": 9,
+      "start": 40.13,
+      "finish": 44.701875,
+      "text": "These long mud tubes belong to a different species of solitary wasp.",
+      "seconds": 4.571875,
+      "speed": 0.94,
+      "unretimed_seconds": 5.0,
+      "rms_db": -22.615901947021484,
+      "peak": 0.37096107006073
+    },
+    {
+      "cue": 10,
+      "start": 45.13,
+      "finish": 49.35,
+      "text": "Females collect mud and carry it back to sheltered surfaces.",
+      "seconds": 4.22,
+      "speed": 0.94,
+      "unretimed_seconds": 4.22,
+      "rms_db": -22.44684410095215,
+      "peak": 0.36540156602859497
+    },
+    {
+      "cue": 11,
+      "start": 50.13,
+      "finish": 54.700500000000005,
+      "text": "The wasps construct long tubes, often arranged like the pipes of an organ.",
+      "seconds": 4.5705,
+      "speed": 1.0792324786324787,
+      "unretimed_seconds": 5.32,
+      "rms_db": -22.45067596435547,
+      "peak": 0.3675244152545929
+    },
+    {
+      "cue": 12,
+      "start": 55.13,
+      "finish": 59.70229166666667,
+      "text": "Inside the tubes, mud partitions separate individual cells for the developing larvae.",
+      "seconds": 4.572291666666667,
+      "speed": 1.288181623931624,
+      "unretimed_seconds": 6.35,
+      "rms_db": -22.612001419067383,
+      "peak": 0.4433230459690094
+    },
+    {
+      "cue": 13,
+      "start": 60.13,
+      "finish": 64.69966666666667,
+      "text": "These spiders were recovered from a single brood cell. They are provisions for one larva.",
+      "seconds": 4.5696666666666665,
+      "speed": 1.2201676528599603,
+      "unretimed_seconds": 5.39,
+      "rms_db": -22.585115432739258,
+      "peak": 0.3644724488258362
+    },
+    {
+      "cue": 14,
+      "start": 65.13,
+      "finish": 69.70179166666667,
+      "text": "When the next generation is ready, adults chew their own exit through the mud.",
+      "seconds": 4.571791666666667,
+      "speed": 0.979020979020979,
+      "unretimed_seconds": 4.72,
+      "rms_db": -22.397357940673828,
+      "peak": 0.36559051275253296
+    },
+    {
+      "cue": 15,
+      "start": 70.13,
+      "finish": 74.70016666666666,
+      "text": "This small bee builds brood cells from carefully cut pieces of leaves.",
+      "seconds": 4.570166666666666,
+      "speed": 0.94,
+      "unretimed_seconds": 4.85,
+      "rms_db": -22.47632598876953,
+      "peak": 0.4017530679702759
+    },
+    {
+      "cue": 16,
+      "start": 75.13,
+      "finish": 79.72999999999999,
+      "text": "Using her jaws, a leafcutter bee cuts sections from living leaves.",
+      "seconds": 4.6,
+      "speed": 0.94,
+      "unretimed_seconds": 4.6,
+      "rms_db": -22.433212280273438,
+      "peak": 0.43113431334495544
+    },
+    {
+      "cue": 17,
+      "start": 80.13,
+      "finish": 84.75999999999999,
+      "text": "She carries each leaf piece under her abdomen, bringing it to her nest.",
+      "seconds": 4.63,
+      "speed": 0.94,
+      "unretimed_seconds": 4.63,
+      "rms_db": -22.41684913635254,
+      "peak": 0.4499434530735016
+    },
+    {
+      "cue": 18,
+      "start": 85.13,
+      "finish": 89.70320833333332,
+      "text": "Within a cavity, she arranges leaf pieces into a row of individual brood chambers.",
+      "seconds": 4.5732083333333335,
+      "speed": 1.2888350965274042,
+      "unretimed_seconds": 6.1,
+      "rms_db": -22.78754425048828,
+      "peak": 0.4681195914745331
+    },
+    {
+      "cue": 19,
+      "start": 90.13,
+      "finish": 94.72,
+      "text": "Each cell receives a supply of pollen and nectar before she lays an egg.",
+      "seconds": 4.59,
+      "speed": 0.979020979020979,
+      "unretimed_seconds": 4.59,
+      "rms_db": -22.709320068359375,
+      "peak": 0.4028540849685669
+    },
+    {
+      "cue": 20,
+      "start": 95.13,
+      "finish": 99.70841666666666,
+      "text": "She closes each chamber with leaf pieces and starts building the next.",
+      "seconds": 4.578416666666667,
+      "speed": 0.94,
+      "unretimed_seconds": 4.87,
+      "rms_db": -22.367794036865234,
+      "peak": 0.49572643637657166
+    },
+    {
+      "cue": 21,
+      "start": 100.13,
+      "finish": 104.70466666666667,
+      "text": "A pot, a pipe, and a leaf room. Which tiny architect surprised you most?",
+      "seconds": 4.574666666666666,
+      "speed": 0.979020979020979,
+      "unretimed_seconds": 5.2,
+      "rms_db": -22.570938110351562,
+      "peak": 0.3665594458580017
+    }
+  ],
+  "loudness": "Integrated loudness:\n    I:         -16.0 LUFS\n    Threshold: -26.3 LUFS\n\n  Loudness range:\n    LRA:         1.4 LU\n    Threshold: -36.4 LUFS\n    LRA low:   -17.1 LUFS\n    LRA high:  -15.8 LUFS\n\n  True peak:\n    Peak:       -4.5 dBFS\n[out#0/null @ 0x55efba065740] video:0KiB audio:19688KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:01:45.00 bitrate=N/A speed= 199x",
+  "speech_recognition_QA": {
+    "model": "Whisper tiny.en, local speech recognition check",
+    "match_ratio": 0.9659090909090909,
+    "words_expected": 263,
+    "words_recognized": 265,
+    "all_cues_voiced": true,
+    "note": "Approximate transcript comparison, scientific names can be misrecognized; original script supplied."
+  }
+}

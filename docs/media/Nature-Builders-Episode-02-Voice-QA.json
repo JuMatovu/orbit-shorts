@@ -1,0 +1,251 @@
+{
+  "file": "Nature-Builders-Episode-02-Narrated.mp4",
+  "sha256": "bc199829372e7c958ba6b1b24686c7fea04ce2d72fde76b872a38544790c5a52",
+  "source_sha256": "0691b4053b59e646306dfbb0e4700a5a44241e27518f47442ff6bc6f66787c15",
+  "video_payload_hash": "SHA256=9276568fdfcff1038aa4813e02918177b224ae6355c271ef4dbce9de0582453f",
+  "voice": "bm_george",
+  "engine": "Kokoro v1.0 local TTS (Apache 2.0)",
+  "music": "none",
+  "cues": [
+    {
+      "cue": 1,
+      "start": 0.13,
+      "finish": 4.701375,
+      "text": "From swinging pouches to enormous hanging sacks, birds build extraordinary homes without tools.",
+      "seconds": 4.571375,
+      "speed": 1.322668376068376,
+      "unretimed_seconds": 6.52,
+      "rms_db": -22.55939483642578,
+      "peak": 0.4395918846130371
+    },
+    {
+      "cue": 2,
+      "start": 5.13,
+      "finish": 9.721,
+      "text": "Here are three birds whose nest-building skills would surprise even a professional weaver.",
+      "seconds": 4.591,
+      "speed": 1.2313799145299145,
+      "unretimed_seconds": 6.07,
+      "rms_db": -22.61601448059082,
+      "peak": 0.3630121350288391
+    },
+    {
+      "cue": 3,
+      "start": 10.13,
+      "finish": 14.65,
+      "text": "This masked little bird begins constructing a hanging pouch, often on branches near water.",
+      "seconds": 4.52,
+      "speed": 1.335317673779212,
+      "unretimed_seconds": 6.32,
+      "rms_db": -22.86888885498047,
+      "peak": 0.39030078053474426
+    },
+    {
+      "cue": 4,
+      "start": 15.13,
+      "finish": 19.701208333333334,
+      "text": "The male attaches fibers to a branch, weaving a supporting outer frame.",
+      "seconds": 4.571208333333334,
+      "speed": 0.94,
+      "unretimed_seconds": 5.17,
+      "rms_db": -22.467987060546875,
+      "peak": 0.39150160551071167
+    },
+    {
+      "cue": 5,
+      "start": 20.13,
+      "finish": 24.703375,
+      "text": "Plant fibers, seed fluff, and spider silk are worked together to make a soft nest.",
+      "seconds": 4.573375,
+      "speed": 1.048951048951049,
+      "unretimed_seconds": 5.16,
+      "rms_db": -22.438077926635742,
+      "peak": 0.40372318029403687
+    },
+    {
+      "cue": 6,
+      "start": 25.13,
+      "finish": 29.27,
+      "text": "The finished pouch has a small tubular opening, providing a protected entrance to the chamber.",
+      "seconds": 4.14,
+      "speed": 1.349202079971311,
+      "unretimed_seconds": 5.96,
+      "rms_db": -22.79822540283203,
+      "peak": 0.44820407032966614
+    },
+    {
+      "cue": 7,
+      "start": 30.13,
+      "finish": 34.70191666666666,
+      "text": "Males build to attract mates, and females may join them to finish the nest.",
+      "seconds": 4.571916666666667,
+      "speed": 0.979020979020979,
+      "unretimed_seconds": 4.99,
+      "rms_db": -22.46173858642578,
+      "peak": 0.41206395626068115
+    },
+    {
+      "cue": 8,
+      "start": 35.13,
+      "finish": 39.709625,
+      "text": "The nest hangs from its support rather than sitting in an ordinary fork of a tree.",
+      "seconds": 4.579625,
+      "speed": 1.1188811188811187,
+      "unretimed_seconds": 4.96,
+      "rms_db": -22.466575622558594,
+      "peak": 0.3864460587501526
+    },
+    {
+      "cue": 9,
+      "start": 40.13,
+      "finish": 44.70245833333334,
+      "text": "In tropical America, Montezuma oropendolas are talented builders of much larger suspended nests.",
+      "seconds": 4.5724583333333335,
+      "speed": 1.36,
+      "unretimed_seconds": 7.72,
+      "rms_db": -22.804357528686523,
+      "peak": 0.47114819288253784
+    },
+    {
+      "cue": 10,
+      "start": 45.13,
+      "finish": 49.47,
+      "text": "Females weave their own long pendant nests, often clustered together on branches in a colony.",
+      "seconds": 4.34,
+      "speed": 1.36,
+      "unretimed_seconds": 6.25,
+      "rms_db": -22.8917293548584,
+      "peak": 0.3340483605861664
+    },
+    {
+      "cue": 11,
+      "start": 50.13,
+      "finish": 54.704,
+      "text": "The birds interlace plant fibers, including banana fiber, into sturdy hanging pouches.",
+      "seconds": 4.574,
+      "speed": 1.2476089743589744,
+      "unretimed_seconds": 6.15,
+      "rms_db": -22.674663543701172,
+      "peak": 0.33513060212135315
+    },
+    {
+      "cue": 12,
+      "start": 55.13,
+      "finish": 59.440000000000005,
+      "text": "Cornell\u2019s bird experts report that the nests may extend three feet or more below the branch.",
+      "seconds": 4.31,
+      "speed": 1.3401470324547244,
+      "unretimed_seconds": 5.55,
+      "rms_db": -22.742462158203125,
+      "peak": 0.32319074869155884
+    },
+    {
+      "cue": 13,
+      "start": 60.13,
+      "finish": 64.70391666666667,
+      "text": "The deep shape may help protect eggs and young from predators and strong winds.",
+      "seconds": 4.573916666666666,
+      "speed": 0.979020979020979,
+      "unretimed_seconds": 5.19,
+      "rms_db": -22.469770431518555,
+      "peak": 0.35138818621635437
+    },
+    {
+      "cue": 14,
+      "start": 65.13,
+      "finish": 69.72087499999999,
+      "text": "Rather than one shared nest, there can be more than a hundred separate nests together.",
+      "seconds": 4.590875,
+      "speed": 1.048951048951049,
+      "unretimed_seconds": 4.87,
+      "rms_db": -22.51543426513672,
+      "peak": 0.35222887992858887
+    },
+    {
+      "cue": 15,
+      "start": 70.13,
+      "finish": 74.70033333333333,
+      "text": "A Costa Rican study found the males did not help build nests or provide parental care.",
+      "seconds": 4.570333333333333,
+      "speed": 1.306341521726137,
+      "unretimed_seconds": 5.41,
+      "rms_db": -22.63304901123047,
+      "peak": 0.5329012274742126
+    },
+    {
+      "cue": 16,
+      "start": 75.13,
+      "finish": 79.35,
+      "text": "This tiny bird takes a different approach, weaving a domed nest instead of a dangling pouch.",
+      "seconds": 4.22,
+      "speed": 1.36,
+      "unretimed_seconds": 5.69,
+      "rms_db": -22.749116897583008,
+      "peak": 0.4094737768173218
+    },
+    {
+      "cue": 17,
+      "start": 80.13,
+      "finish": 84.70204166666666,
+      "text": "Moss loops together with silk from spider egg cocoons, forming a flexible outer structure.",
+      "seconds": 4.572041666666666,
+      "speed": 1.2529167413782798,
+      "unretimed_seconds": 5.93,
+      "rms_db": -22.58824920654297,
+      "peak": 0.3657410740852356
+    },
+    {
+      "cue": 18,
+      "start": 85.13,
+      "finish": 89.70587499999999,
+      "text": "Pale lichen covers the outside, helping disguise the nest among surrounding branches.",
+      "seconds": 4.575875,
+      "speed": 1.2415230769230767,
+      "unretimed_seconds": 6.12,
+      "rms_db": -22.603191375732422,
+      "peak": 0.3528869152069092
+    },
+    {
+      "cue": 19,
+      "start": 90.13,
+      "finish": 94.6995,
+      "text": "The birds collect small feathers for insulation. Some nests have as many as two thousand.",
+      "seconds": 4.5695,
+      "speed": 1.3039268423883807,
+      "unretimed_seconds": 5.76,
+      "rms_db": -22.559497833251953,
+      "peak": 0.4220580756664276
+    },
+    {
+      "cue": 20,
+      "start": 95.13,
+      "finish": 99.69,
+      "text": "The finished nest is a compact bag-like structure with a roof and a small side entrance.",
+      "seconds": 4.56,
+      "speed": 1.3208295977526745,
+      "unretimed_seconds": 5.47,
+      "rms_db": -22.72087287902832,
+      "peak": 0.4481258988380432
+    },
+    {
+      "cue": 21,
+      "start": 100.13,
+      "finish": 104.75,
+      "text": "A hanging pouch, a whole colony of woven sacks, or a moss-and-silk dome? Which impresses you most?",
+      "seconds": 4.62,
+      "speed": 1.36,
+      "unretimed_seconds": 5.84,
+      "rms_db": -22.74828338623047,
+      "peak": 0.38271886110305786
+    }
+  ],
+  "loudness": "Integrated loudness:\n    I:         -16.0 LUFS\n    Threshold: -26.3 LUFS\n\n  Loudness range:\n    LRA:         1.5 LU\n    Threshold: -36.4 LUFS\n    LRA low:   -17.2 LUFS\n    LRA high:  -15.8 LUFS\n\n  True peak:\n    Peak:       -4.5 dBFS\n[out#0/null @ 0x560a84c50dc0] video:0KiB audio:19688KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:01:45.00 bitrate=N/A speed= 213x",
+  "speech_recognition_QA": {
+    "model": "Whisper tiny.en, local speech recognition check",
+    "match_ratio": 0.9562398703403565,
+    "words_expected": 308,
+    "words_recognized": 309,
+    "all_cues_voiced": true,
+    "note": "Approximate transcript comparison, scientific names can be misrecognized; original script supplied."
+  }
+}

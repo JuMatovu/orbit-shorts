@@ -1,0 +1,251 @@
+{
+  "file": "Animals-Work-Together-Episode-02-Narrated.mp4",
+  "sha256": "fe9d449092483d4f0bbef3899d08d03d2b523184089256b6e8f3e9d2b97d4fe0",
+  "source_sha256": "cd93b3395232413e4e46120e39d94067b50c9409f480a5e94130db2235926a1e",
+  "video_payload_hash": "SHA256=cb8e929dea0f5c6ca6a8e72f1e385ccde16f6f0ac81cd377c6b002b8f9a473f7",
+  "voice": "bm_george",
+  "engine": "Kokoro v1.0 local TTS (Apache 2.0)",
+  "music": "none",
+  "cues": [
+    {
+      "cue": 1,
+      "start": 0.13,
+      "finish": 4.700916666666666,
+      "text": "What if your next meal depended on an animal from a completely different species?",
+      "seconds": 4.570916666666666,
+      "speed": 0.979020979020979,
+      "unretimed_seconds": 5.09,
+      "rms_db": -22.402193069458008,
+      "peak": 0.34498390555381775
+    },
+    {
+      "cue": 2,
+      "start": 5.13,
+      "finish": 9.705166666666667,
+      "text": "A runner and a digger, birds and mongooses, and even an octopus with fish.",
+      "seconds": 4.575166666666667,
+      "speed": 0.979020979020979,
+      "unretimed_seconds": 4.99,
+      "rms_db": -22.44131851196289,
+      "peak": 0.3504246473312378
+    },
+    {
+      "cue": 3,
+      "start": 10.13,
+      "finish": 14.73,
+      "text": "In North America, coyotes and American badgers sometimes hunt burrowing rodents side by side.",
+      "seconds": 4.6,
+      "speed": 1.36,
+      "unretimed_seconds": 6.85,
+      "rms_db": -22.934473037719727,
+      "peak": 0.37881574034690857
+    },
+    {
+      "cue": 4,
+      "start": 15.13,
+      "finish": 19.12,
+      "text": "A coyote can chase a rodent that escapes above ground.",
+      "seconds": 3.99,
+      "speed": 0.94,
+      "unretimed_seconds": 3.99,
+      "rms_db": -22.61397361755371,
+      "peak": 0.3710131049156189
+    },
+    {
+      "cue": 5,
+      "start": 20.13,
+      "finish": 24.5,
+      "text": "The badger\u2019s powerful forelimbs and claws can dig into burrows that a coyote cannot reach.",
+      "seconds": 4.37,
+      "speed": 1.335619508696432,
+      "unretimed_seconds": 5.9,
+      "rms_db": -23.05078887939453,
+      "peak": 0.3711414039134979
+    },
+    {
+      "cue": 6,
+      "start": 25.13,
+      "finish": 29.729999999999997,
+      "text": "A rodent fleeing underground may encounter a badger; leaving its burrow exposes it to the coyote.",
+      "seconds": 4.6,
+      "speed": 1.36,
+      "unretimed_seconds": 6.3,
+      "rms_db": -22.779430389404297,
+      "peak": 0.3321254849433899
+    },
+    {
+      "cue": 7,
+      "start": 30.13,
+      "finish": 34.70558333333333,
+      "text": "Research in Wyoming suggested these hunting associations can increase prey vulnerability and help both predators.",
+      "seconds": 4.575583333333333,
+      "speed": 1.36,
+      "unretimed_seconds": 7.75,
+      "rms_db": -22.770517349243164,
+      "peak": 0.4464496672153473
+    },
+    {
+      "cue": 8,
+      "start": 35.13,
+      "finish": 39.67,
+      "text": "Both animals also hunt alone. Their cooperation is temporary and depends on local conditions.",
+      "seconds": 4.54,
+      "speed": 1.36,
+      "unretimed_seconds": 6.67,
+      "rms_db": -22.897640228271484,
+      "peak": 0.38330182433128357
+    },
+    {
+      "cue": 9,
+      "start": 40.13,
+      "finish": 44.706208333333336,
+      "text": "A study in Kenya\u2019s Taru desert documented an unusual partnership between dwarf mongooses and hornbills.",
+      "seconds": 4.576208333333334,
+      "speed": 1.36,
+      "unretimed_seconds": 7.49,
+      "rms_db": -22.630985260009766,
+      "peak": 0.4454845190048218
+    },
+    {
+      "cue": 10,
+      "start": 45.13,
+      "finish": 49.70179166666667,
+      "text": "As the mongooses search for food, they disturb insects hiding close to the ground.",
+      "seconds": 4.571791666666667,
+      "speed": 1.1388231426692963,
+      "unretimed_seconds": 5.39,
+      "rms_db": -22.46356201171875,
+      "peak": 0.37062162160873413
+    },
+    {
+      "cue": 11,
+      "start": 50.13,
+      "finish": 54.70316666666667,
+      "text": "Following hornbills catch some of the disturbed prey. Von der Decken\u2019s hornbills were documented partners.",
+      "seconds": 4.573166666666666,
+      "speed": 1.36,
+      "unretimed_seconds": 6.66,
+      "rms_db": -22.526145935058594,
+      "peak": 0.38782382011413574
+    },
+    {
+      "cue": 12,
+      "start": 55.13,
+      "finish": 59.70041666666667,
+      "text": "The birds give alarm calls when some predators approach, helping warn the small mammals.",
+      "seconds": 4.570416666666667,
+      "speed": 1.2191112306496923,
+      "unretimed_seconds": 5.77,
+      "rms_db": -22.626625061035156,
+      "peak": 0.35631540417671204
+    },
+    {
+      "cue": 13,
+      "start": 60.13,
+      "finish": 64.70254166666668,
+      "text": "The study found mongooses adjusted their guarding when more birds were present.",
+      "seconds": 4.572541666666667,
+      "speed": 0.94,
+      "unretimed_seconds": 5.22,
+      "rms_db": -22.665401458740234,
+      "peak": 0.5156993269920349
+    },
+    {
+      "cue": 14,
+      "start": 65.13,
+      "finish": 69.69999999999999,
+      "text": "Researchers even observed certain hornbills prompting the mongooses to begin their daily foraging.",
+      "seconds": 4.57,
+      "speed": 1.36,
+      "unretimed_seconds": 6.82,
+      "rms_db": -22.686206817626953,
+      "peak": 0.47617459297180176
+    },
+    {
+      "cue": 15,
+      "start": 70.13,
+      "finish": 74.70270833333333,
+      "text": "The birds gain extra feeding opportunities, while shared vigilance can aid the mongooses.",
+      "seconds": 4.572708333333333,
+      "speed": 1.2739811965811967,
+      "unretimed_seconds": 6.28,
+      "rms_db": -22.75311279296875,
+      "peak": 0.4083510637283325
+    },
+    {
+      "cue": 16,
+      "start": 75.13,
+      "finish": 79.72999999999999,
+      "text": "The day octopus is often solitary, but sometimes joins hunting groups with several kinds of fish.",
+      "seconds": 4.6,
+      "speed": 1.36,
+      "unretimed_seconds": 6.32,
+      "rms_db": -22.86078643798828,
+      "peak": 0.479198157787323
+    },
+    {
+      "cue": 17,
+      "start": 80.13,
+      "finish": 84.7025,
+      "text": "A 2024 study found that goatfish frequently lead searches for prey during these hunts.",
+      "seconds": 4.5725,
+      "speed": 1.36,
+      "unretimed_seconds": 6.89,
+      "rms_db": -22.660924911499023,
+      "peak": 0.4256465435028076
+    },
+    {
+      "cue": 18,
+      "start": 85.13,
+      "finish": 89.70066666666666,
+      "text": "Fish explore possible feeding spots, while the octopus helps determine when the group moves.",
+      "seconds": 4.570666666666667,
+      "speed": 1.2191112306496923,
+      "unretimed_seconds": 5.77,
+      "rms_db": -22.525917053222656,
+      "peak": 0.3613671064376831
+    },
+    {
+      "cue": 19,
+      "start": 90.13,
+      "finish": 94.36,
+      "text": "The octopus probes gaps and covers rocks with its arms, giving fish access to escaping prey.",
+      "seconds": 4.23,
+      "speed": 1.36,
+      "unretimed_seconds": 5.82,
+      "rms_db": -22.814313888549805,
+      "peak": 0.3724919855594635
+    },
+    {
+      "cue": 20,
+      "start": 95.13,
+      "finish": 99.72041666666667,
+      "text": "Researchers also observed octopuses physically displacing fish during group hunts. Cooperation is not always harmonious.",
+      "seconds": 4.590416666666667,
+      "speed": 1.36,
+      "unretimed_seconds": 8.52,
+      "rms_db": -22.738130569458008,
+      "peak": 0.45470356941223145
+    },
+    {
+      "cue": 21,
+      "start": 100.13,
+      "finish": 104.73791666666666,
+      "text": "Which team surprises you most: the prairie hunters, the insect finders, or the underwater hunting group?",
+      "seconds": 4.607916666666667,
+      "speed": 1.36,
+      "unretimed_seconds": 6.51,
+      "rms_db": -22.715227127075195,
+      "peak": 0.38494157791137695
+    }
+  ],
+  "loudness": "Integrated loudness:\n    I:         -16.1 LUFS\n    Threshold: -26.3 LUFS\n\n  Loudness range:\n    LRA:         1.5 LU\n    Threshold: -36.5 LUFS\n    LRA low:   -17.3 LUFS\n    LRA high:  -15.8 LUFS\n\n  True peak:\n    Peak:       -4.5 dBFS\n[out#0/null @ 0x55d5bc331280] video:0KiB audio:19688KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:01:45.00 bitrate=N/A speed= 228x",
+  "speech_recognition_QA": {
+    "model": "Whisper tiny.en, local speech recognition check",
+    "match_ratio": 0.8948247078464107,
+    "words_expected": 302,
+    "words_recognized": 297,
+    "all_cues_voiced": true,
+    "note": "Approximate transcript comparison, scientific names can be misrecognized; original script supplied."
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "file": "Nature-Engineers-Episode-18-Narrated.mp4",
+  "sha256": "fa79372f0b743328366279204ddeb3b5b99bb0e1786408104136a40c552879f0",
+  "source_sha256": "cacaa4a8bf8855eed45bf5fb7dab53ab5cdf10c1c11050d80d459b22cf6e28da",
+  "video_payload_hash": "SHA256=a8bb28b96672726dcf286a2f7723ba909326720f1f8322226a80e0908af69c97",
+  "voice": "bm_george",
+  "engine": "Kokoro v1.0 local TTS (Apache 2.0)",
+  "music": "none",
+  "cues": [
+    {
+      "cue": 1,
+      "start": 0.13,
+      "finish": 4.69975,
+      "text": "Three birds, three hunting tools. Watch what nature does with a bill.",
+      "seconds": 4.56975,
+      "speed": 0.94,
+      "unretimed_seconds": 4.71,
+      "rms_db": -22.49748420715332,
+      "peak": 0.3598402440547943
+    },
+    {
+      "cue": 2,
+      "start": 5.13,
+      "finish": 9.620000000000001,
+      "text": "Meet the snail kite, a raptor that hunts freshwater apple snails.",
+      "seconds": 4.49,
+      "speed": 0.94,
+      "unretimed_seconds": 4.49,
+      "rms_db": -22.416505813598633,
+      "peak": 0.35452380776405334
+    },
+    {
+      "cue": 3,
+      "start": 10.13,
+      "finish": 14.55,
+      "text": "It scans from perches or glides low over shallow marshes.",
+      "seconds": 4.42,
+      "speed": 0.94,
+      "unretimed_seconds": 4.42,
+      "rms_db": -22.77283477783203,
+      "peak": 0.4102219343185425
+    },
+    {
+      "cue": 4,
+      "start": 15.13,
+      "finish": 19.25,
+      "text": "When it spots a snail, it drops down and grips it with talons.",
+      "seconds": 4.12,
+      "speed": 0.94,
+      "unretimed_seconds": 4.12,
+      "rms_db": -22.54636573791504,
+      "peak": 0.3870116174221039
+    },
+    {
+      "cue": 5,
+      "start": 20.13,
+      "finish": 24.11,
+      "text": "Rather than breaking the shell, it has a slender, hooked bill.",
+      "seconds": 3.98,
+      "speed": 0.94,
+      "unretimed_seconds": 3.98,
+      "rms_db": -22.553939819335938,
+      "peak": 0.35496214032173157
+    },
+    {
+      "cue": 6,
+      "start": 25.13,
+      "finish": 29.029999999999998,
+      "text": "That hook reaches inside the shell and extracts the snail.",
+      "seconds": 3.9,
+      "speed": 0.94,
+      "unretimed_seconds": 3.9,
+      "rms_db": -22.401782989501953,
+      "peak": 0.4703269600868225
+    },
+    {
+      "cue": 7,
+      "start": 30.13,
+      "finish": 34.269999999999996,
+      "text": "Apple snails make up almost all of this specialist's diet.",
+      "seconds": 4.14,
+      "speed": 0.94,
+      "unretimed_seconds": 4.14,
+      "rms_db": -22.48480224609375,
+      "peak": 0.35674113035202026
+    },
+    {
+      "cue": 8,
+      "start": 35.13,
+      "finish": 39.68,
+      "text": "Next, the crab-plover hunts along the shores of the Indian Ocean.",
+      "seconds": 4.55,
+      "speed": 0.94,
+      "unretimed_seconds": 4.55,
+      "rms_db": -22.51781463623047,
+      "peak": 0.45440179109573364
+    },
+    {
+      "cue": 9,
+      "start": 40.13,
+      "finish": 44.719625,
+      "text": "At low tide, the mudflats reveal crabs and other tiny animals.",
+      "seconds": 4.589625,
+      "speed": 0.94,
+      "unretimed_seconds": 4.82,
+      "rms_db": -22.522998809814453,
+      "peak": 0.3726383447647095
+    },
+    {
+      "cue": 10,
+      "start": 45.13,
+      "finish": 49.300000000000004,
+      "text": "It mainly detects its targets by sight before pursuing them.",
+      "seconds": 4.17,
+      "speed": 0.94,
+      "unretimed_seconds": 4.17,
+      "rms_db": -22.504989624023438,
+      "peak": 0.3799096345901489
+    },
+    {
+      "cue": 11,
+      "start": 50.13,
+      "finish": 54.57,
+      "text": "Look at that heavy black bill, useful for handling hard-shelled prey.",
+      "seconds": 4.44,
+      "speed": 0.94,
+      "unretimed_seconds": 4.44,
+      "rms_db": -22.531646728515625,
+      "peak": 0.3853481709957123
+    },
+    {
+      "cue": 12,
+      "start": 55.13,
+      "finish": 59.72175,
+      "text": "Scientists even found remains of this crab species in plover pellets.",
+      "seconds": 4.59175,
+      "speed": 0.94,
+      "unretimed_seconds": 5.04,
+      "rms_db": -22.45282745361328,
+      "peak": 0.5502148270606995
+    },
+    {
+      "cue": 13,
+      "start": 60.13,
+      "finish": 64.4,
+      "text": "Little crabs are swallowed whole. Bigger ones are broken apart.",
+      "seconds": 4.27,
+      "speed": 0.94,
+      "unretimed_seconds": 4.27,
+      "rms_db": -22.636341094970703,
+      "peak": 0.40048712491989136
+    },
+    {
+      "cue": 14,
+      "start": 65.13,
+      "finish": 69.42,
+      "text": "Finally, the black skimmer finds fish by touch rather than sight.",
+      "seconds": 4.29,
+      "speed": 0.94,
+      "unretimed_seconds": 4.29,
+      "rms_db": -22.41988754272461,
+      "peak": 0.41980186104774475
+    },
+    {
+      "cue": 15,
+      "start": 70.13,
+      "finish": 73.61999999999999,
+      "text": "Its lower bill is much longer than the upper half.",
+      "seconds": 3.49,
+      "speed": 0.94,
+      "unretimed_seconds": 3.49,
+      "rms_db": -22.371421813964844,
+      "peak": 0.30778753757476807
+    },
+    {
+      "cue": 16,
+      "start": 75.13,
+      "finish": 79.70345833333333,
+      "text": "It flies just above the surface, slicing through water with that bill.",
+      "seconds": 4.573458333333333,
+      "speed": 0.94,
+      "unretimed_seconds": 4.92,
+      "rms_db": -22.625732421875,
+      "peak": 0.38612693548202515
+    },
+    {
+      "cue": 17,
+      "start": 80.13,
+      "finish": 83.75999999999999,
+      "text": "Contact with a fish triggers the bill to snap shut.",
+      "seconds": 3.63,
+      "speed": 0.94,
+      "unretimed_seconds": 3.63,
+      "rms_db": -22.367219924926758,
+      "peak": 0.4547904431819916
+    },
+    {
+      "cue": 18,
+      "start": 85.13,
+      "finish": 89.3,
+      "text": "Hunting by touch even works in the fading evening light.",
+      "seconds": 4.17,
+      "speed": 0.94,
+      "unretimed_seconds": 4.17,
+      "rms_db": -22.321887969970703,
+      "peak": 0.4524957537651062
+    },
+    {
+      "cue": 19,
+      "start": 90.13,
+      "finish": 94.32,
+      "text": "Small fish near the surface become dinner without a dive.",
+      "seconds": 4.19,
+      "speed": 0.94,
+      "unretimed_seconds": 4.19,
+      "rms_db": -22.358417510986328,
+      "peak": 0.3517889976501465
+    },
+    {
+      "cue": 20,
+      "start": 95.13,
+      "finish": 99.38,
+      "text": "A hook, a heavy bill, and a skimmer. Three different solutions.",
+      "seconds": 4.25,
+      "speed": 0.94,
+      "unretimed_seconds": 4.25,
+      "rms_db": -22.492412567138672,
+      "peak": 0.41625967621803284
+    },
+    {
+      "cue": 21,
+      "start": 100.13,
+      "finish": 104.08,
+      "text": "Which of these birds has the most surprising hunting technique?",
+      "seconds": 3.95,
+      "speed": 0.94,
+      "unretimed_seconds": 3.95,
+      "rms_db": -22.541362762451172,
+      "peak": 0.39092496037483215
+    }
+  ],
+  "loudness": "Integrated loudness:\n    I:         -16.0 LUFS\n    Threshold: -26.3 LUFS\n\n  Loudness range:\n    LRA:         2.3 LU\n    Threshold: -36.8 LUFS\n    LRA low:   -18.0 LUFS\n    LRA high:  -15.7 LUFS\n\n  True peak:\n    Peak:       -4.3 dBFS\n[out#0/null @ 0x563b22648200] video:0KiB audio:19688KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:01:45.00 bitrate=N/A speed= 231x",
+  "speech_recognition_QA": {
+    "model": "Whisper tiny.en, local speech recognition check",
+    "match_ratio": 1.0,
+    "words_expected": 228,
+    "words_recognized": 228,
+    "all_cues_voiced": true,
+    "note": "Approximate transcript comparison, scientific names can be misrecognized; original script supplied."
+  }
+}

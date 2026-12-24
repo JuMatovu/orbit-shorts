@@ -1,0 +1,251 @@
+{
+  "file": "Nature-Builders-Episode-01-Narrated.mp4",
+  "sha256": "94ce929eca615d42f17db056bac9ccc5d7af07fa5c0f7eb258e56e512d578bd5",
+  "source_sha256": "6d51c653241d0b2e50af352d6a9c8f10cab2f8c2581eba54364ff779f4f6d9e8",
+  "video_payload_hash": "SHA256=ea5b426dfb3a367c34a3f68a73e9b03e7b01f6a7d6e3d06ea658f7fe4745e96d",
+  "voice": "bm_george",
+  "engine": "Kokoro v1.0 local TTS (Apache 2.0)",
+  "music": "none",
+  "cues": [
+    {
+      "cue": 1,
+      "start": 0.13,
+      "finish": 4.7039583333333335,
+      "text": "Three birds build homes that look like stitched fabric, giant lodges, and clay ovens.",
+      "seconds": 4.573958333333334,
+      "speed": 1.2022084752853985,
+      "unretimed_seconds": 5.69,
+      "rms_db": -22.5797061920166,
+      "peak": 0.3538973927497864
+    },
+    {
+      "cue": 2,
+      "start": 5.13,
+      "finish": 9.724,
+      "text": "The common tailorbird is a small Asian songbird with an extraordinary nesting technique.",
+      "seconds": 4.594,
+      "speed": 1.2110935897435897,
+      "unretimed_seconds": 5.97,
+      "rms_db": -22.634305953979492,
+      "peak": 0.4442835748195648
+    },
+    {
+      "cue": 3,
+      "start": 10.13,
+      "finish": 14.699208333333335,
+      "text": "It brings living leaves together to form a concealed pouch for its nest.",
+      "seconds": 4.569208333333333,
+      "speed": 0.94,
+      "unretimed_seconds": 4.69,
+      "rms_db": -22.4593448638916,
+      "peak": 0.4231017827987671
+    },
+    {
+      "cue": 4,
+      "start": 15.13,
+      "finish": 19.700958333333332,
+      "text": "With its pointed beak, it pierces tiny holes along the leaf edges.",
+      "seconds": 4.5709583333333335,
+      "speed": 0.94,
+      "unretimed_seconds": 4.74,
+      "rms_db": -22.396080017089844,
+      "peak": 0.4012356996536255
+    },
+    {
+      "cue": 5,
+      "start": 20.13,
+      "finish": 24.720666666666666,
+      "text": "Spider silk or fine plant fibers pass through the holes, joining the leaf edges.",
+      "seconds": 4.5906666666666665,
+      "speed": 1.1472745203514434,
+      "unretimed_seconds": 5.43,
+      "rms_db": -22.574556350708008,
+      "peak": 0.39064961671829224
+    },
+    {
+      "cue": 6,
+      "start": 25.13,
+      "finish": 29.69995833333333,
+      "text": "Inside the leaf cradle sits a soft cup, often lined with fine plant materials.",
+      "seconds": 4.569958333333333,
+      "speed": 1.2085470085470085,
+      "unretimed_seconds": 5.72,
+      "rms_db": -22.529354095458984,
+      "peak": 0.40398120880126953
+    },
+    {
+      "cue": 7,
+      "start": 30.13,
+      "finish": 34.70366666666666,
+      "text": "The surrounding green leaves help conceal the little nest and its chicks.",
+      "seconds": 4.573666666666667,
+      "speed": 0.94,
+      "unretimed_seconds": 4.72,
+      "rms_db": -22.330142974853516,
+      "peak": 0.4224894940853119
+    },
+    {
+      "cue": 8,
+      "start": 35.13,
+      "finish": 39.70520833333334,
+      "text": "Africa\u2019s hamerkop builds an enclosed nest far larger than its own body.",
+      "seconds": 4.575208333333333,
+      "speed": 0.94,
+      "unretimed_seconds": 5.2,
+      "rms_db": -22.460100173950195,
+      "peak": 0.37663939595222473
+    },
+    {
+      "cue": 9,
+      "start": 40.13,
+      "finish": 44.72345833333333,
+      "text": "This hamerkop photographed in Queen Elizabeth National Park carries material for its nest.",
+      "seconds": 4.593458333333333,
+      "speed": 1.2658666666666667,
+      "unretimed_seconds": 6.24,
+      "rms_db": -22.701671600341797,
+      "peak": 0.41491010785102844
+    },
+    {
+      "cue": 10,
+      "start": 45.13,
+      "finish": 49.78,
+      "text": "The huge roofed structure can reach about one and a half meters across.",
+      "seconds": 4.65,
+      "speed": 0.94,
+      "unretimed_seconds": 4.65,
+      "rms_db": -22.4622802734375,
+      "peak": 0.3813706934452057
+    },
+    {
+      "cue": 11,
+      "start": 50.13,
+      "finish": 54.70408333333334,
+      "text": "Both birds work together, interweaving sticks to build thick walls and a roof.",
+      "seconds": 4.574083333333333,
+      "speed": 0.94,
+      "unretimed_seconds": 5.17,
+      "rms_db": -22.343563079833984,
+      "peak": 0.3972092866897583
+    },
+    {
+      "cue": 12,
+      "start": 55.13,
+      "finish": 59.70075,
+      "text": "A small entrance and tunnel lead to a sheltered chamber deep inside.",
+      "seconds": 4.57075,
+      "speed": 0.94,
+      "unretimed_seconds": 5.04,
+      "rms_db": -22.420949935913086,
+      "peak": 0.3898875117301941
+    },
+    {
+      "cue": 13,
+      "start": 60.13,
+      "finish": 64.705375,
+      "text": "A 2004 survey near Entebbe, Uganda counted 639 nests across about eight square kilometers.",
+      "seconds": 4.575375,
+      "speed": 1.36,
+      "unretimed_seconds": 8.94,
+      "rms_db": -22.75189208984375,
+      "peak": 0.39476728439331055
+    },
+    {
+      "cue": 14,
+      "start": 65.13,
+      "finish": 69.70391666666666,
+      "text": "Other birds and animals can use these sturdy nests after the hamerkops leave.",
+      "seconds": 4.573916666666666,
+      "speed": 1.0650320512820513,
+      "unretimed_seconds": 5.25,
+      "rms_db": -22.51091194152832,
+      "peak": 0.34967726469039917
+    },
+    {
+      "cue": 15,
+      "start": 70.13,
+      "finish": 74.44,
+      "text": "South America\u2019s rufous hornero builds a rounded mud home resembling an old clay oven.",
+      "seconds": 4.31,
+      "speed": 1.3416562070408224,
+      "unretimed_seconds": 6.35,
+      "rms_db": -22.89734649658203,
+      "peak": 0.36992019414901733
+    },
+    {
+      "cue": 16,
+      "start": 75.13,
+      "finish": 79.77,
+      "text": "A pair begins with a circular mud base, then builds walls upward.",
+      "seconds": 4.64,
+      "speed": 0.94,
+      "unretimed_seconds": 4.64,
+      "rms_db": -22.747642517089844,
+      "peak": 0.3762539029121399
+    },
+    {
+      "cue": 17,
+      "start": 80.13,
+      "finish": 84.719875,
+      "text": "Both parents deliver mud and plant fibers, gradually shaping the thick walls.",
+      "seconds": 4.589875,
+      "speed": 1.127919658119658,
+      "unretimed_seconds": 5.56,
+      "rms_db": -22.374418258666992,
+      "peak": 0.3978530168533325
+    },
+    {
+      "cue": 18,
+      "start": 85.13,
+      "finish": 89.69,
+      "text": "Researchers estimate that each partner transports roughly fifteen hundred portions of building material.",
+      "seconds": 4.56,
+      "speed": 1.36,
+      "unretimed_seconds": 7.03,
+      "rms_db": -22.827621459960938,
+      "peak": 0.45799773931503296
+    },
+    {
+      "cue": 19,
+      "start": 90.13,
+      "finish": 94.69999999999999,
+      "text": "An internal mud wall separates the entrance passage from the chamber holding eggs.",
+      "seconds": 4.57,
+      "speed": 1.156320512820513,
+      "unretimed_seconds": 5.7,
+      "rms_db": -22.55870819091797,
+      "peak": 0.4128302037715912
+    },
+    {
+      "cue": 20,
+      "start": 95.13,
+      "finish": 99.70220833333333,
+      "text": "The hardened mud can shelter the eggs from changing outside temperatures.",
+      "seconds": 4.572208333333333,
+      "speed": 0.94,
+      "unretimed_seconds": 5.02,
+      "rms_db": -22.53838348388672,
+      "peak": 0.39634448289871216
+    },
+    {
+      "cue": 21,
+      "start": 100.13,
+      "finish": 104.726125,
+      "text": "The sewn leaves, the enormous lodge, or the clay oven? Which would you choose?",
+      "seconds": 4.596125,
+      "speed": 0.979020979020979,
+      "unretimed_seconds": 4.92,
+      "rms_db": -22.428695678710938,
+      "peak": 0.5256731510162354
+    }
+  ],
+  "loudness": "Integrated loudness:\n    I:         -16.0 LUFS\n    Threshold: -26.3 LUFS\n\n  Loudness range:\n    LRA:         1.5 LU\n    Threshold: -36.4 LUFS\n    LRA low:   -17.2 LUFS\n    LRA high:  -15.7 LUFS\n\n  True peak:\n    Peak:       -4.5 dBFS\n[out#0/null @ 0x555bc23df200] video:0KiB audio:19688KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:01:45.00 bitrate=N/A speed= 207x",
+  "speech_recognition_QA": {
+    "model": "Whisper tiny.en, local speech recognition check",
+    "match_ratio": 0.9041591320072333,
+    "words_expected": 273,
+    "words_recognized": 280,
+    "all_cues_voiced": true,
+    "note": "Approximate transcript comparison, scientific names can be misrecognized; original script supplied."
+  }
+}

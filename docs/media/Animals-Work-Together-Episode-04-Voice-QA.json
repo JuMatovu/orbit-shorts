@@ -1,0 +1,251 @@
+{
+  "file": "Animals-Work-Together-Episode-04-Narrated.mp4",
+  "sha256": "f65d3acd95019e07b7d7e0ecf7f670ec9b5007e9d266831b72b05b6c852b9698",
+  "source_sha256": "2ec68860235698976b31d1ea39d085ac0d963f9fb7f2233b5a26bc15731772a7",
+  "video_payload_hash": "SHA256=89b909f33352a2f45a6fedafd266022e7138c7e91bc36ef0847c362db924712d",
+  "voice": "bm_george",
+  "engine": "Kokoro v1.0 local TTS (Apache 2.0)",
+  "music": "none",
+  "cues": [
+    {
+      "cue": 1,
+      "start": 0.13,
+      "finish": 4.702125,
+      "text": "Imagine living inside, on top of, or among the tentacles of another animal.",
+      "seconds": 4.572125,
+      "speed": 1.1522632478632477,
+      "unretimed_seconds": 5.68,
+      "rms_db": -22.611175537109375,
+      "peak": 0.42000287771224976
+    },
+    {
+      "cue": 2,
+      "start": 5.13,
+      "finish": 9.732166666666666,
+      "text": "Some relationships benefit both animals. Others are not so equal.",
+      "seconds": 4.602166666666666,
+      "speed": 0.94,
+      "unretimed_seconds": 4.99,
+      "rms_db": -22.54702377319336,
+      "peak": 0.5106009244918823
+    },
+    {
+      "cue": 3,
+      "start": 10.13,
+      "finish": 14.704958333333334,
+      "text": "Orange skunk anemonefish hide among the tentacles of a living anemone.",
+      "seconds": 4.574958333333333,
+      "speed": 0.94,
+      "unretimed_seconds": 5.2,
+      "rms_db": -22.427555084228516,
+      "peak": 0.4338747560977936
+    },
+    {
+      "cue": 4,
+      "start": 15.13,
+      "finish": 19.70075,
+      "text": "Merten\u2019s carpet anemone, Stichodactyla mertensii, provides shelter from predators.",
+      "seconds": 4.57075,
+      "speed": 1.2151508547008547,
+      "unretimed_seconds": 5.99,
+      "rms_db": -22.59662628173828,
+      "peak": 0.3646242022514343
+    },
+    {
+      "cue": 5,
+      "start": 20.13,
+      "finish": 24.52,
+      "text": "One field study found virtually all orange skunk anemonefish in Merten\u2019s carpet anemones.",
+      "seconds": 4.39,
+      "speed": 1.36,
+      "unretimed_seconds": 6.98,
+      "rms_db": -22.666812896728516,
+      "peak": 0.33735448122024536
+    },
+    {
+      "cue": 6,
+      "start": 25.13,
+      "finish": 29.719666666666665,
+      "text": "Special skin mucus is thought to help anemonefish avoid triggering stinging cells.",
+      "seconds": 4.589666666666667,
+      "speed": 1.1441487179487178,
+      "unretimed_seconds": 5.64,
+      "rms_db": -22.603248596191406,
+      "peak": 0.487790048122406
+    },
+    {
+      "cue": 7,
+      "start": 30.13,
+      "finish": 34.7055,
+      "text": "Anemonefish can defend their host and supply nutrients. Both partners can benefit.",
+      "seconds": 4.5755,
+      "speed": 1.1948645299145297,
+      "unretimed_seconds": 5.89,
+      "rms_db": -22.42595672607422,
+      "peak": 0.3598026633262634
+    },
+    {
+      "cue": 8,
+      "start": 35.13,
+      "finish": 39.70154166666667,
+      "text": "This is mutualism: a living refuge in exchange for services such as defense.",
+      "seconds": 4.571541666666667,
+      "speed": 1.2374658119658117,
+      "unretimed_seconds": 6.1,
+      "rms_db": -22.598703384399414,
+      "peak": 0.4151460528373718
+    },
+    {
+      "cue": 9,
+      "start": 40.13,
+      "finish": 44.70904166666667,
+      "text": "The tiny emperor shrimp lives on much larger marine animals.",
+      "seconds": 4.579041666666667,
+      "speed": 0.94,
+      "unretimed_seconds": 4.7,
+      "rms_db": -22.568817138671875,
+      "peak": 0.3731279969215393
+    },
+    {
+      "cue": 10,
+      "start": 45.13,
+      "finish": 49.70279166666667,
+      "text": "Here the shrimp is on a feather-mouth sea cucumber, Synapta maculata.",
+      "seconds": 4.572791666666666,
+      "speed": 0.94,
+      "unretimed_seconds": 4.94,
+      "rms_db": -22.312536239624023,
+      "peak": 0.43845638632774353
+    },
+    {
+      "cue": 11,
+      "start": 50.13,
+      "finish": 54.70158333333334,
+      "text": "Riding on a sea cucumber gives the shrimp a mobile place to live.",
+      "seconds": 4.571583333333334,
+      "speed": 0.94,
+      "unretimed_seconds": 4.74,
+      "rms_db": -22.31296157836914,
+      "peak": 0.352664589881897
+    },
+    {
+      "cue": 12,
+      "start": 55.13,
+      "finish": 59.67,
+      "text": "It has been reported feeding on small organisms and organic material trapped in host mucus.",
+      "seconds": 4.54,
+      "speed": 1.36,
+      "unretimed_seconds": 6.59,
+      "rms_db": -22.6890926361084,
+      "peak": 0.3862282633781433
+    },
+    {
+      "cue": 13,
+      "start": 60.13,
+      "finish": 64.70245833333334,
+      "text": "Emperor shrimp also use other sea cucumbers, nudibranchs and occasionally sea stars.",
+      "seconds": 4.5724583333333335,
+      "speed": 1.2476089743589744,
+      "unretimed_seconds": 6.15,
+      "rms_db": -22.556560516357422,
+      "peak": 0.38365310430526733
+    },
+    {
+      "cue": 14,
+      "start": 65.13,
+      "finish": 69.70774999999999,
+      "text": "The shrimp benefits, but a benefit to the sea cucumber has not been established.",
+      "seconds": 4.57775,
+      "speed": 0.979020979020979,
+      "unretimed_seconds": 5.12,
+      "rms_db": -22.417606353759766,
+      "peak": 0.36524587869644165
+    },
+    {
+      "cue": 15,
+      "start": 70.13,
+      "finish": 74.70370833333332,
+      "text": "In Belize, this fire sponge houses tiny shrimp inside an intricate network of canals.",
+      "seconds": 4.573708333333333,
+      "speed": 1.3184149184149183,
+      "unretimed_seconds": 6.24,
+      "rms_db": -22.513429641723633,
+      "peak": 0.3795381486415863
+    },
+    {
+      "cue": 16,
+      "start": 75.13,
+      "finish": 79.71045833333334,
+      "text": "Researchers extracted this male and egg-bearing female from the host sponge.",
+      "seconds": 4.5804583333333335,
+      "speed": 1.0751752136752137,
+      "unretimed_seconds": 5.3,
+      "rms_db": -22.580066680908203,
+      "peak": 0.4753866195678711
+    },
+    {
+      "cue": 17,
+      "start": 80.13,
+      "finish": 84.70170833333333,
+      "text": "The shrimp\u2019s smooth, compact body is adapted to living inside the sponge channels.",
+      "seconds": 4.5717083333333335,
+      "speed": 1.1177764957264957,
+      "unretimed_seconds": 5.51,
+      "rms_db": -22.465524673461914,
+      "peak": 0.44750940799713135
+    },
+    {
+      "cue": 18,
+      "start": 85.13,
+      "finish": 89.72404166666666,
+      "text": "Microscope images revealed signs of intense shearing along the edges of its claws.",
+      "seconds": 4.594041666666667,
+      "speed": 1.2638380341880344,
+      "unretimed_seconds": 6.23,
+      "rms_db": -22.608278274536133,
+      "peak": 0.41751378774642944
+    },
+    {
+      "cue": 19,
+      "start": 90.13,
+      "finish": 94.70174999999999,
+      "text": "Researchers found broken sponge skeletal particles in the shrimp\u2019s stomach.",
+      "seconds": 4.57175,
+      "speed": 0.94,
+      "unretimed_seconds": 5.22,
+      "rms_db": -22.429874420166016,
+      "peak": 0.4286428391933441
+    },
+    {
+      "cue": 20,
+      "start": 95.13,
+      "finish": 99.700875,
+      "text": "The shrimp feeds on sponge tissue. Whether it also benefits its host remains uncertain.",
+      "seconds": 4.570875,
+      "speed": 1.3289791405176021,
+      "unretimed_seconds": 6.29,
+      "rms_db": -22.694570541381836,
+      "peak": 0.514851450920105
+    },
+    {
+      "cue": 21,
+      "start": 100.13,
+      "finish": 104.6995,
+      "text": "Living together does not always mean helping each other. Which surprised you most?",
+      "seconds": 4.5695,
+      "speed": 1.097490170940171,
+      "unretimed_seconds": 5.41,
+      "rms_db": -22.50197982788086,
+      "peak": 0.35753580927848816
+    }
+  ],
+  "loudness": "Integrated loudness:\n    I:         -16.0 LUFS\n    Threshold: -26.3 LUFS\n\n  Loudness range:\n    LRA:         1.4 LU\n    Threshold: -36.4 LUFS\n    LRA low:   -17.1 LUFS\n    LRA high:  -15.7 LUFS\n\n  True peak:\n    Peak:       -4.5 dBFS\n[out#0/null @ 0x55ac237327c0] video:0KiB audio:19688KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:01:45.00 bitrate=N/A speed= 254x",
+  "speech_recognition_QA": {
+    "model": "Whisper tiny.en, local speech recognition check",
+    "match_ratio": 0.9447619047619048,
+    "words_expected": 262,
+    "words_recognized": 263,
+    "all_cues_voiced": true,
+    "note": "Approximate transcript comparison, scientific names can be misrecognized; original script supplied."
+  }
+}

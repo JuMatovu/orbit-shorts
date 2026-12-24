@@ -1,0 +1,251 @@
+{
+  "file": "Nature-Engineers-Episode-13-Narrated.mp4",
+  "sha256": "3738be813f13e022ce97eff275c27c36dc1fa0f5606c94cd3519b61a00fc3ed2",
+  "source_sha256": "4786c52b98f760c1577e9f54ccd14fcd225df2926aef06303cc343018970ed24",
+  "video_payload_hash": "SHA256=8ea4d83c6f03d5b62ef4afced4bc38a402c28a6331dfde4f37cb77277139d09c",
+  "voice": "bm_george",
+  "engine": "Kokoro v1.0 local TTS (Apache 2.0)",
+  "music": "none",
+  "cues": [
+    {
+      "cue": 1,
+      "start": 0.13,
+      "finish": 4.7212499999999995,
+      "text": "Three strange ocean predators have entirely different ways of catching their next meal.",
+      "seconds": 4.59125,
+      "speed": 1.1644350427350427,
+      "unretimed_seconds": 5.74,
+      "rms_db": -22.689895629882812,
+      "peak": 0.37680360674858093
+    },
+    {
+      "cue": 2,
+      "start": 5.13,
+      "finish": 9.700583333333334,
+      "text": "One swallows other jellies; another has hooks; a third is a colony of hunters.",
+      "seconds": 4.570583333333333,
+      "speed": 1.1557258980335903,
+      "unretimed_seconds": 5.47,
+      "rms_db": -22.556297302246094,
+      "peak": 0.3669731616973877
+    },
+    {
+      "cue": 3,
+      "start": 10.13,
+      "finish": 14.706375000000001,
+      "text": "Meet Beroe abyssicola, a soft, translucent hunter of the ocean\u2019s dark waters.",
+      "seconds": 4.576375,
+      "speed": 1.2252940170940172,
+      "unretimed_seconds": 6.04,
+      "rms_db": -22.55063247680664,
+      "peak": 0.4678041636943817
+    },
+    {
+      "cue": 4,
+      "start": 15.13,
+      "finish": 19.71975,
+      "text": "Rows of shimmering cilia propel comb jellies gently through the water.",
+      "seconds": 4.58975,
+      "speed": 0.94,
+      "unretimed_seconds": 5.02,
+      "rms_db": -22.568838119506836,
+      "peak": 0.38796016573905945
+    },
+    {
+      "cue": 5,
+      "start": 20.13,
+      "finish": 24.703875,
+      "text": "Unlike many comb jellies, Beroe does not catch its prey with long tentacles.",
+      "seconds": 4.573875,
+      "speed": 1.089375641025641,
+      "unretimed_seconds": 5.37,
+      "rms_db": -22.517227172851562,
+      "peak": 0.3418726921081543
+    },
+    {
+      "cue": 6,
+      "start": 25.13,
+      "finish": 29.733833333333333,
+      "text": "Its mouth has tough bundles of tiny hairs called macrocilia, which help it feed.",
+      "seconds": 4.603833333333333,
+      "speed": 1.134597453828223,
+      "unretimed_seconds": 5.37,
+      "rms_db": -22.667987823486328,
+      "peak": 0.3956791162490845
+    },
+    {
+      "cue": 7,
+      "start": 30.13,
+      "finish": 34.721666666666664,
+      "text": "Beroe can engulf smaller comb jellies whole, or bite pieces from larger prey.",
+      "seconds": 4.591666666666667,
+      "speed": 1.119805128205128,
+      "unretimed_seconds": 5.52,
+      "rms_db": -22.58761978149414,
+      "peak": 0.31355661153793335
+    },
+    {
+      "cue": 8,
+      "start": 35.13,
+      "finish": 39.70079166666667,
+      "text": "These gelatinous hunters are important predators, not just food for bigger animals.",
+      "seconds": 4.570791666666667,
+      "speed": 1.1968931623931625,
+      "unretimed_seconds": 5.9,
+      "rms_db": -22.5246639251709,
+      "peak": 0.34674203395843506
+    },
+    {
+      "cue": 9,
+      "start": 40.13,
+      "finish": 44.719791666666666,
+      "text": "This transparent animal belongs to the group of marine predators called arrow worms.",
+      "seconds": 4.589791666666667,
+      "speed": 1.190807264957265,
+      "unretimed_seconds": 5.87,
+      "rms_db": -22.66750144958496,
+      "peak": 0.4746072590351105
+    },
+    {
+      "cue": 10,
+      "start": 45.13,
+      "finish": 49.72041666666667,
+      "text": "A streamlined, nearly see-through body helps many arrow worms blend into the water.",
+      "seconds": 4.590416666666667,
+      "speed": 1.1847213675213675,
+      "unretimed_seconds": 5.84,
+      "rms_db": -22.633113861083984,
+      "peak": 0.3646617531776428
+    },
+    {
+      "cue": 11,
+      "start": 50.13,
+      "finish": 54.719833333333334,
+      "text": "Scientists compare arrow-worm bodies, including their fins, to identify different species.",
+      "seconds": 4.589833333333333,
+      "speed": 1.3084679487179487,
+      "unretimed_seconds": 6.45,
+      "rms_db": -22.597110748291016,
+      "peak": 0.37289050221443176
+    },
+    {
+      "cue": 12,
+      "start": 55.13,
+      "finish": 59.620000000000005,
+      "text": "Sensitive receptors detect the movement of prey, including tiny crustaceans called copepods.",
+      "seconds": 4.49,
+      "speed": 1.36,
+      "unretimed_seconds": 6.99,
+      "rms_db": -22.660579681396484,
+      "peak": 0.4028497636318207
+    },
+    {
+      "cue": 13,
+      "start": 60.13,
+      "finish": 64.65,
+      "text": "The head darts forward, and paired grasping spines seize a passing meal.",
+      "seconds": 4.52,
+      "speed": 0.94,
+      "unretimed_seconds": 4.52,
+      "rms_db": -22.54349136352539,
+      "peak": 0.42295506596565247
+    },
+    {
+      "cue": 14,
+      "start": 65.13,
+      "finish": 69.72266666666667,
+      "text": "Its teeth then help work food into the mouth. This is a close-up of the apparatus.",
+      "seconds": 4.592666666666666,
+      "speed": 1.1188811188811187,
+      "unretimed_seconds": 5.21,
+      "rms_db": -22.587461471557617,
+      "peak": 0.35337913036346436
+    },
+    {
+      "cue": 15,
+      "start": 70.13,
+      "finish": 74.72016666666666,
+      "text": "Arrow worms consume plankton and in turn feed larger animals, including fish.",
+      "seconds": 4.590166666666667,
+      "speed": 1.1887786324786327,
+      "unretimed_seconds": 5.86,
+      "rms_db": -22.582300186157227,
+      "peak": 0.340085506439209
+    },
+    {
+      "cue": 16,
+      "start": 75.13,
+      "finish": 79.64999999999999,
+      "text": "This deep-water siphonophore looks like one creature but is a colony of specialized individuals.",
+      "seconds": 4.52,
+      "speed": 1.36,
+      "unretimed_seconds": 6.72,
+      "rms_db": -22.937471389770508,
+      "peak": 0.35188812017440796
+    },
+    {
+      "cue": 17,
+      "start": 80.13,
+      "finish": 84.72099999999999,
+      "text": "The translucent swimming bells contract to move the entire colony through the water.",
+      "seconds": 4.591,
+      "speed": 1.1380628205128207,
+      "unretimed_seconds": 5.61,
+      "rms_db": -22.671142578125,
+      "peak": 0.5214208364486694
+    },
+    {
+      "cue": 18,
+      "start": 85.13,
+      "finish": 89.70112499999999,
+      "text": "Other parts of the colony specialize in feeding, sharing nourishment with the other zooids.",
+      "seconds": 4.571125,
+      "speed": 1.212772697388082,
+      "unretimed_seconds": 5.74,
+      "rms_db": -22.78238296508789,
+      "peak": 0.34922724962234497
+    },
+    {
+      "cue": 19,
+      "start": 90.13,
+      "finish": 94.70095833333333,
+      "text": "Siphonophore feeding polyps deploy tentacles armed with microscopic stinging capsules to capture prey.",
+      "seconds": 4.5709583333333335,
+      "speed": 1.36,
+      "unretimed_seconds": 7.28,
+      "rms_db": -22.702117919921875,
+      "peak": 0.3618495762348175
+    },
+    {
+      "cue": 20,
+      "start": 95.13,
+      "finish": 99.78,
+      "text": "This species is thought to feed on small crustaceans, but its precise diet remains understudied.",
+      "seconds": 4.65,
+      "speed": 1.36,
+      "unretimed_seconds": 6.55,
+      "rms_db": -22.852272033691406,
+      "peak": 0.4408668279647827
+    },
+    {
+      "cue": 21,
+      "start": 100.13,
+      "finish": 104.53999999999999,
+      "text": "An engulfing mouth, grasping hooks, or a coordinated colony? Which hunter surprises you most?",
+      "seconds": 4.41,
+      "speed": 1.36,
+      "unretimed_seconds": 6.62,
+      "rms_db": -22.721996307373047,
+      "peak": 0.3537694215774536
+    }
+  ],
+  "loudness": "Integrated loudness:\n    I:         -16.0 LUFS\n    Threshold: -26.3 LUFS\n\n  Loudness range:\n    LRA:         1.4 LU\n    Threshold: -36.4 LUFS\n    LRA low:   -17.0 LUFS\n    LRA high:  -15.7 LUFS\n\n  True peak:\n    Peak:       -4.5 dBFS\n[out#0/null @ 0x56525aea6200] video:0KiB audio:19688KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:01:45.00 bitrate=N/A speed= 232x",
+  "speech_recognition_QA": {
+    "model": "Whisper tiny.en, local speech recognition check",
+    "match_ratio": 0.9302325581395349,
+    "words_expected": 279,
+    "words_recognized": 280,
+    "all_cues_voiced": true,
+    "note": "Approximate transcript comparison, scientific names can be misrecognized; original script supplied."
+  }
+}

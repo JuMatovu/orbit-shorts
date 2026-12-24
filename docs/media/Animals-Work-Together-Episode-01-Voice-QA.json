@@ -1,0 +1,251 @@
+{
+  "file": "Animals-Work-Together-Episode-01-Narrated.mp4",
+  "sha256": "004e09ade166dbee84397006637f2dd5114e150c0021e1506c63ef09d0c415db",
+  "source_sha256": "0f90c6c9257b779e417fcbf5e7484d760c98e09cf5a0e898d0c8f1343043c37b",
+  "video_payload_hash": "SHA256=ca04355e8b5a7ea7116986af40e2909f5b63cd11581ef2e8f4ad006c4a190cae",
+  "voice": "bm_george",
+  "engine": "Kokoro v1.0 local TTS (Apache 2.0)",
+  "music": "none",
+  "cues": [
+    {
+      "cue": 1,
+      "start": 0.13,
+      "finish": 4.7265,
+      "text": "These ocean animals survive by teaming up with some very different neighbors.",
+      "seconds": 4.5965,
+      "speed": 0.94,
+      "unretimed_seconds": 4.98,
+      "rms_db": -22.454822540283203,
+      "peak": 0.33491265773773193
+    },
+    {
+      "cue": 2,
+      "start": 5.13,
+      "finish": 9.703041666666667,
+      "text": "Prideaux\u2019s hermit crab carries a cloak anemone on its borrowed shell.",
+      "seconds": 4.573041666666667,
+      "speed": 0.94,
+      "unretimed_seconds": 4.87,
+      "rms_db": -22.573593139648438,
+      "peak": 0.4019830524921417
+    },
+    {
+      "cue": 3,
+      "start": 10.13,
+      "finish": 14.720333333333334,
+      "text": "The pink-spotted cloak is not part of the crab. It is a separate animal.",
+      "seconds": 4.590333333333334,
+      "speed": 0.979020979020979,
+      "unretimed_seconds": 4.77,
+      "rms_db": -22.382888793945312,
+      "peak": 0.4357662498950958
+    },
+    {
+      "cue": 4,
+      "start": 15.13,
+      "finish": 19.702916666666667,
+      "text": "The anemone secretes a chitinous extension, giving the crab more living space.",
+      "seconds": 4.572916666666667,
+      "speed": 1.0792324786324787,
+      "unretimed_seconds": 5.32,
+      "rms_db": -22.499130249023438,
+      "peak": 0.4253110885620117
+    },
+    {
+      "cue": 5,
+      "start": 20.13,
+      "finish": 24.669999999999998,
+      "text": "The anemone can release stinging threads that may deter some predators.",
+      "seconds": 4.54,
+      "speed": 0.94,
+      "unretimed_seconds": 4.54,
+      "rms_db": -22.470928192138672,
+      "peak": 0.36001795530319214
+    },
+    {
+      "cue": 6,
+      "start": 25.13,
+      "finish": 29.719749999999998,
+      "text": "The mobile crab carries the anemone to feeding opportunities and food scraps.",
+      "seconds": 4.58975,
+      "speed": 1.0995188034188035,
+      "unretimed_seconds": 5.42,
+      "rms_db": -22.44084930419922,
+      "peak": 0.38628846406936646
+    },
+    {
+      "cue": 7,
+      "start": 30.13,
+      "finish": 34.70079166666667,
+      "text": "The crab gains an expanding home. The anemone gains transport and feeding opportunities.",
+      "seconds": 4.570791666666667,
+      "speed": 1.2293512820512822,
+      "unretimed_seconds": 6.06,
+      "rms_db": -22.654142379760742,
+      "peak": 0.47980213165283203
+    },
+    {
+      "cue": 8,
+      "start": 35.13,
+      "finish": 39.719833333333334,
+      "text": "On tropical reefs, Trapezia guard crabs live inside branching corals.",
+      "seconds": 4.589833333333333,
+      "speed": 0.94,
+      "unretimed_seconds": 5.17,
+      "rms_db": -22.726390838623047,
+      "peak": 0.4562435448169708
+    },
+    {
+      "cue": 9,
+      "start": 40.13,
+      "finish": 44.702000000000005,
+      "text": "This branching coral, Pocillopora grandis, offers crabs a sheltered place to live.",
+      "seconds": 4.572,
+      "speed": 1.1603777777777777,
+      "unretimed_seconds": 5.72,
+      "rms_db": -22.718063354492188,
+      "peak": 0.39820101857185364
+    },
+    {
+      "cue": 10,
+      "start": 45.13,
+      "finish": 49.707125000000005,
+      "text": "The coral supplies shelter and food, and its resident crabs can defend it.",
+      "seconds": 4.577125,
+      "speed": 0.94,
+      "unretimed_seconds": 5.1,
+      "rms_db": -22.484987258911133,
+      "peak": 0.39542481303215027
+    },
+    {
+      "cue": 11,
+      "start": 50.13,
+      "finish": 54.47,
+      "text": "A crown-of-thorns sea star can consume living coral tissue.",
+      "seconds": 4.34,
+      "speed": 0.94,
+      "unretimed_seconds": 4.34,
+      "rms_db": -22.515947341918945,
+      "peak": 0.5611907839775085
+    },
+    {
+      "cue": 12,
+      "start": 55.13,
+      "finish": 59.70241666666667,
+      "text": "Field research showed Trapezia flavopunctata protecting corals from crown-of-thorns sea stars.",
+      "seconds": 4.572416666666666,
+      "speed": 1.36,
+      "unretimed_seconds": 7.24,
+      "rms_db": -22.51488494873047,
+      "peak": 0.3655879497528076
+    },
+    {
+      "cue": 13,
+      "start": 60.13,
+      "finish": 64.70054166666667,
+      "text": "Researchers found other coral colonies surviving right beside guarded Pocillopora during an outbreak.",
+      "seconds": 4.570541666666666,
+      "speed": 1.36,
+      "unretimed_seconds": 7.25,
+      "rms_db": -22.606304168701172,
+      "peak": 0.4529247581958771
+    },
+    {
+      "cue": 14,
+      "start": 65.13,
+      "finish": 69.70625,
+      "text": "The green coral goby, Gobiodon histrio, lives among branching corals.",
+      "seconds": 4.57625,
+      "speed": 1.0954615384615387,
+      "unretimed_seconds": 5.4,
+      "rms_db": -22.718408584594727,
+      "peak": 0.3218228220939636
+    },
+    {
+      "cue": 15,
+      "start": 70.13,
+      "finish": 74.706375,
+      "text": "One of its preferred homes is Acropora nasuta, a branching stony coral.",
+      "seconds": 4.576375,
+      "speed": 1.119805128205128,
+      "unretimed_seconds": 5.52,
+      "rms_db": -22.519941329956055,
+      "peak": 0.3265674114227295
+    },
+    {
+      "cue": 16,
+      "start": 75.13,
+      "finish": 79.708125,
+      "text": "The green seaweed Chlorodesmis fastigiata can damage the coral it touches.",
+      "seconds": 4.578125,
+      "speed": 1.156320512820513,
+      "unretimed_seconds": 5.7,
+      "rms_db": -22.5485897064209,
+      "peak": 0.33788663148880005
+    },
+    {
+      "cue": 17,
+      "start": 80.13,
+      "finish": 84.70016666666666,
+      "text": "Within minutes of contact, the threatened coral releases a chemical cue into the water.",
+      "seconds": 4.570166666666666,
+      "speed": 1.2085470085470085,
+      "unretimed_seconds": 5.72,
+      "rms_db": -22.632083892822266,
+      "peak": 0.3488844931125641
+    },
+    {
+      "cue": 18,
+      "start": 85.13,
+      "finish": 89.70270833333333,
+      "text": "The goby responds by trimming and eating the toxic seaweed near its home.",
+      "seconds": 4.572708333333333,
+      "speed": 1.0954615384615387,
+      "unretimed_seconds": 5.4,
+      "rms_db": -22.512142181396484,
+      "peak": 0.43624424934387207
+    },
+    {
+      "cue": 19,
+      "start": 90.13,
+      "finish": 94.70345833333333,
+      "text": "In a three-day field experiment, resident gobies reduced seaweed-related coral damage by 70 to 80 percent.",
+      "seconds": 4.573458333333333,
+      "speed": 1.36,
+      "unretimed_seconds": 7.51,
+      "rms_db": -22.745208740234375,
+      "peak": 0.38715827465057373
+    },
+    {
+      "cue": 20,
+      "start": 95.13,
+      "finish": 99.70366666666666,
+      "text": "The fish gets a living shelter. The coral gets help removing a competitor.",
+      "seconds": 4.573666666666667,
+      "speed": 0.94,
+      "unretimed_seconds": 5.07,
+      "rms_db": -22.54035758972168,
+      "peak": 0.3636891841888428
+    },
+    {
+      "cue": 21,
+      "start": 100.13,
+      "finish": 104.36,
+      "text": "A living cloak, a crab bodyguard, or a tiny fish that answers a coral\u2019s chemical call?",
+      "seconds": 4.23,
+      "speed": 1.3425617117924808,
+      "unretimed_seconds": 5.56,
+      "rms_db": -22.726476669311523,
+      "peak": 0.40222230553627014
+    }
+  ],
+  "loudness": "Integrated loudness:\n    I:         -16.1 LUFS\n    Threshold: -26.3 LUFS\n\n  Loudness range:\n    LRA:         1.4 LU\n    Threshold: -36.4 LUFS\n    LRA low:   -17.1 LUFS\n    LRA high:  -15.7 LUFS\n\n  True peak:\n    Peak:       -4.5 dBFS\n[out#0/null @ 0x555e039a2280] video:0KiB audio:19688KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:01:45.00 bitrate=N/A speed= 197x",
+  "speech_recognition_QA": {
+    "model": "Whisper tiny.en, local speech recognition check",
+    "match_ratio": 0.931098696461825,
+    "words_expected": 267,
+    "words_recognized": 270,
+    "all_cues_voiced": true,
+    "note": "Approximate transcript comparison, scientific names can be misrecognized; original script supplied."
+  }
+}

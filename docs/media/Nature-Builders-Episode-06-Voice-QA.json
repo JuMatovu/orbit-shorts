@@ -1,0 +1,251 @@
+{
+  "file": "Nature-Builders-Episode-06-Narrated.mp4",
+  "sha256": "ca21645696f065dabcbc927d578c9769b29b4f09bb0cf7a03646d1e68a8e97c6",
+  "source_sha256": "10e8ab289f4f09877f2a9ee9396f80b08955c2c32ec3d34e047ffa21073b0174",
+  "video_payload_hash": "SHA256=7b1a28c8d3285744a79c9382fa1fac80fa11de7d0dc0e947b812c7ae62af29a1",
+  "voice": "bm_george",
+  "engine": "Kokoro v1.0 local TTS (Apache 2.0)",
+  "music": "none",
+  "cues": [
+    {
+      "cue": 1,
+      "start": 0.13,
+      "finish": 4.64,
+      "text": "A crayfish builds a chimney, a wombat digs a sprawling tunnel, and spiders build a communal fortress.",
+      "seconds": 4.51,
+      "speed": 1.36,
+      "unretimed_seconds": 5.81,
+      "rms_db": -22.706214904785156,
+      "peak": 0.42651084065437317
+    },
+    {
+      "cue": 2,
+      "start": 5.13,
+      "finish": 9.66,
+      "text": "These architects transform soil and silk into elaborate underground homes and shared shelters.",
+      "seconds": 4.53,
+      "speed": 1.36,
+      "unretimed_seconds": 6.92,
+      "rms_db": -22.684673309326172,
+      "peak": 0.4246729016304016
+    },
+    {
+      "cue": 3,
+      "start": 10.13,
+      "finish": 14.725875000000002,
+      "text": "This American burrowing crayfish is the little brown mudbug, formerly called Cambarus thomai.",
+      "seconds": 4.595875,
+      "speed": 1.3023820512820512,
+      "unretimed_seconds": 6.42,
+      "rms_db": -22.74816131591797,
+      "peak": 0.35050299763679504
+    },
+    {
+      "cue": 4,
+      "start": 15.13,
+      "finish": 19.69,
+      "text": "As the crayfish digs its shelter, it carries soil upward and deposits mud pellets around the opening.",
+      "seconds": 4.56,
+      "speed": 1.36,
+      "unretimed_seconds": 5.74,
+      "rms_db": -22.796056747436523,
+      "peak": 0.518424928188324
+    },
+    {
+      "cue": 5,
+      "start": 20.13,
+      "finish": 24.702333333333332,
+      "text": "Researchers in West Virginia measured this very chimney at eighteen centimetres tall and ten centimetres wide.",
+      "seconds": 4.572333333333333,
+      "speed": 1.36,
+      "unretimed_seconds": 7.22,
+      "rms_db": -22.80269432067871,
+      "peak": 0.46360617876052856
+    },
+    {
+      "cue": 6,
+      "start": 25.13,
+      "finish": 29.705791666666666,
+      "text": "The same study found complex burrows with shafts between thirty centimetres and one and a half metres deep.",
+      "seconds": 4.5757916666666665,
+      "speed": 1.36,
+      "unretimed_seconds": 6.54,
+      "rms_db": -22.667739868164062,
+      "peak": 0.4488392770290375
+    },
+    {
+      "cue": 7,
+      "start": 30.13,
+      "finish": 34.39,
+      "text": "The main shaft can split into branches leading to resting chambers, with additional tunnels beyond them.",
+      "seconds": 4.26,
+      "speed": 1.36,
+      "unretimed_seconds": 6.14,
+      "rms_db": -22.781923294067383,
+      "peak": 0.40050962567329407
+    },
+    {
+      "cue": 8,
+      "start": 35.13,
+      "finish": 39.704708333333336,
+      "text": "The tower is merely the surface clue to a much larger world buried beneath the ground.",
+      "seconds": 4.574708333333334,
+      "speed": 1.1188811188811187,
+      "unretimed_seconds": 5.14,
+      "rms_db": -22.738746643066406,
+      "peak": 0.40299975872039795
+    },
+    {
+      "cue": 9,
+      "start": 40.13,
+      "finish": 44.72,
+      "text": "Australia\u2019s bare-nosed wombat is built for excavation, with powerful limbs and strong claws.",
+      "seconds": 4.59,
+      "speed": 1.36,
+      "unretimed_seconds": 6.92,
+      "rms_db": -22.773639678955078,
+      "peak": 0.4731632471084595
+    },
+    {
+      "cue": 10,
+      "start": 45.13,
+      "finish": 49.64,
+      "text": "This animal makes deep burrows where it spends much of its life, emerging frequently to feed at night.",
+      "seconds": 4.51,
+      "speed": 1.36,
+      "unretimed_seconds": 5.72,
+      "rms_db": -22.719192504882812,
+      "peak": 0.38798561692237854
+    },
+    {
+      "cue": 11,
+      "start": 50.13,
+      "finish": 54.73691666666667,
+      "text": "In New South Wales, recorded burrows can reach thirty metres long and several metres deep.",
+      "seconds": 4.606916666666667,
+      "speed": 1.3220369374215528,
+      "unretimed_seconds": 5.84,
+      "rms_db": -22.70939826965332,
+      "peak": 0.41416600346565247
+    },
+    {
+      "cue": 12,
+      "start": 55.13,
+      "finish": 59.59,
+      "text": "Some burrows have several entrances and interconnecting tunnels, while smaller shelters may be simple.",
+      "seconds": 4.46,
+      "speed": 1.36,
+      "unretimed_seconds": 6.62,
+      "rms_db": -22.847129821777344,
+      "peak": 0.353533536195755
+    },
+    {
+      "cue": 13,
+      "start": 60.13,
+      "finish": 64.71966666666667,
+      "text": "Camera traps reveal that other creatures use wombat burrows, sometimes to find food or seek shelter.",
+      "seconds": 4.589666666666667,
+      "speed": 1.36,
+      "unretimed_seconds": 6.59,
+      "rms_db": -22.66015625,
+      "peak": 0.5027123689651489
+    },
+    {
+      "cue": 14,
+      "start": 65.13,
+      "finish": 69.72016666666666,
+      "text": "Research suggests large, frequently occupied burrows can be maintained by multiple wombats across generations.",
+      "seconds": 4.590166666666667,
+      "speed": 1.36,
+      "unretimed_seconds": 8.0,
+      "rms_db": -22.800399780273438,
+      "peak": 0.44671279191970825
+    },
+    {
+      "cue": 15,
+      "start": 70.13,
+      "finish": 74.64,
+      "text": "By moving soil and making deep shelters, a wombat changes the landscape for other species too.",
+      "seconds": 4.51,
+      "speed": 1.36,
+      "unretimed_seconds": 6.2,
+      "rms_db": -22.64531135559082,
+      "peak": 0.3721320331096649
+    },
+    {
+      "cue": 16,
+      "start": 75.13,
+      "finish": 79.70875,
+      "text": "In southern Africa, this unusual spider species lives in family groups rather than hunting entirely alone.",
+      "seconds": 4.57875,
+      "speed": 1.36,
+      "unretimed_seconds": 7.47,
+      "rms_db": -22.801910400390625,
+      "peak": 0.41657447814941406
+    },
+    {
+      "cue": 17,
+      "start": 80.13,
+      "finish": 84.74,
+      "text": "They weave a dense three-dimensional retreat around branches, incorporating leaves and other debris.",
+      "seconds": 4.61,
+      "speed": 1.36,
+      "unretimed_seconds": 6.77,
+      "rms_db": -22.73564910888672,
+      "peak": 0.3591688275337219
+    },
+    {
+      "cue": 18,
+      "start": 85.13,
+      "finish": 89.72116666666666,
+      "text": "Outside the solid-looking nest, thinner sheets of silk extend into surrounding vegetation to catch insects.",
+      "seconds": 4.591166666666667,
+      "speed": 1.36,
+      "unretimed_seconds": 6.97,
+      "rms_db": -22.867639541625977,
+      "peak": 0.466558575630188
+    },
+    {
+      "cue": 19,
+      "start": 90.13,
+      "finish": 94.70112499999999,
+      "text": "A single colony can house hundreds of spiders, collectively constructing and maintaining the silk structures.",
+      "seconds": 4.571125,
+      "speed": 1.36,
+      "unretimed_seconds": 6.97,
+      "rms_db": -22.528886795043945,
+      "peak": 0.41571706533432007
+    },
+    {
+      "cue": 20,
+      "start": 95.13,
+      "finish": 99.72195833333333,
+      "text": "As the family grows, it expands the retreat. Strong branches anchor this remarkable communal architecture.",
+      "seconds": 4.591958333333333,
+      "speed": 1.36,
+      "unretimed_seconds": 7.04,
+      "rms_db": -22.639904022216797,
+      "peak": 0.48655182123184204
+    },
+    {
+      "cue": 21,
+      "start": 100.13,
+      "finish": 104.72441666666666,
+      "text": "A mud tower, an underground tunnel system, or a silk fortress? Which animal architect amazed you most?",
+      "seconds": 4.594416666666667,
+      "speed": 1.36,
+      "unretimed_seconds": 6.32,
+      "rms_db": -22.7608642578125,
+      "peak": 0.36234405636787415
+    }
+  ],
+  "loudness": "Integrated loudness:\n    I:         -16.0 LUFS\n    Threshold: -26.3 LUFS\n\n  Loudness range:\n    LRA:         1.4 LU\n    Threshold: -36.4 LUFS\n    LRA low:   -17.1 LUFS\n    LRA high:  -15.7 LUFS\n\n  True peak:\n    Peak:       -4.5 dBFS\n[out#0/null @ 0x564b2c4b8d00] video:0KiB audio:19688KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:01:45.00 bitrate=N/A speed= 243x",
+  "speech_recognition_QA": {
+    "model": "Whisper tiny.en, local speech recognition check",
+    "match_ratio": 0.9294478527607362,
+    "words_expected": 327,
+    "words_recognized": 325,
+    "all_cues_voiced": true,
+    "note": "Approximate transcript comparison, scientific names can be misrecognized; original script supplied."
+  }
+}

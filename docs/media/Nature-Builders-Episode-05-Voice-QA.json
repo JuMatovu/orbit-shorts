@@ -1,0 +1,251 @@
+{
+  "file": "Nature-Builders-Episode-05-Narrated.mp4",
+  "sha256": "ad7a3f27e0cdfaccaf5bf5768b5f1e1ef818b3e2c933dc1ba83b9b0ee5cf31fc",
+  "source_sha256": "d43ecc073f2a60307e822ec0b97993207c817be58019804f70dea3f0ac57b910",
+  "video_payload_hash": "SHA256=27ec4d2d54505c75bce202fffe77e8491763850c09c208c95d02ec0000269549",
+  "voice": "bm_george",
+  "engine": "Kokoro v1.0 local TTS (Apache 2.0)",
+  "music": "none",
+  "cues": [
+    {
+      "cue": 1,
+      "start": 0.13,
+      "finish": 4.7004166666666665,
+      "text": "One glues a nest. One piles up sand. One uncovers shelter for other species.",
+      "seconds": 4.570416666666667,
+      "speed": 1.2402396748550597,
+      "unretimed_seconds": 5.87,
+      "rms_db": -22.535144805908203,
+      "peak": 0.37113165855407715
+    },
+    {
+      "cue": 2,
+      "start": 5.13,
+      "finish": 9.5,
+      "text": "Male three-spined sticklebacks build nests to attract females.",
+      "seconds": 4.37,
+      "speed": 0.94,
+      "unretimed_seconds": 4.37,
+      "rms_db": -22.314361572265625,
+      "peak": 0.36558109521865845
+    },
+    {
+      "cue": 3,
+      "start": 10.13,
+      "finish": 14.65,
+      "text": "A male gathers algae and other fragments for his underwater nest.",
+      "seconds": 4.52,
+      "speed": 0.94,
+      "unretimed_seconds": 4.52,
+      "rms_db": -22.651174545288086,
+      "peak": 0.36372309923171997
+    },
+    {
+      "cue": 4,
+      "start": 15.13,
+      "finish": 18.900000000000002,
+      "text": "A protein called spiggin is produced in his kidneys.",
+      "seconds": 3.77,
+      "speed": 0.94,
+      "unretimed_seconds": 3.77,
+      "rms_db": -22.3244686126709,
+      "peak": 0.41929811239242554
+    },
+    {
+      "cue": 5,
+      "start": 20.13,
+      "finish": 24.49,
+      "text": "Spiggin binds the loose material into a nest with an opening.",
+      "seconds": 4.36,
+      "speed": 0.94,
+      "unretimed_seconds": 4.36,
+      "rms_db": -22.432706832885742,
+      "peak": 0.49908092617988586
+    },
+    {
+      "cue": 6,
+      "start": 25.13,
+      "finish": 29.700333333333333,
+      "text": "Watch this lab fish guide a female toward a nest on an artificial plant.",
+      "seconds": 4.570333333333333,
+      "speed": 0.979020979020979,
+      "unretimed_seconds": 4.89,
+      "rms_db": -22.431102752685547,
+      "peak": 0.31910601258277893
+    },
+    {
+      "cue": 7,
+      "start": 30.13,
+      "finish": 34.70579166666666,
+      "text": "After spawning, the male guards the eggs and fans oxygen-rich water.",
+      "seconds": 4.5757916666666665,
+      "speed": 0.94,
+      "unretimed_seconds": 5.05,
+      "rms_db": -22.560489654541016,
+      "peak": 0.4227643311023712
+    },
+    {
+      "cue": 8,
+      "start": 35.13,
+      "finish": 39.721000000000004,
+      "text": "Lake Malawi's Mchenga conophoros cichlid builds castles out of sand.",
+      "seconds": 4.591,
+      "speed": 1.1096619658119657,
+      "unretimed_seconds": 5.47,
+      "rms_db": -22.69039535522461,
+      "peak": 0.3803049325942993
+    },
+    {
+      "cue": 9,
+      "start": 40.13,
+      "finish": 43.830000000000005,
+      "text": "A male and female swim above a mound the male built.",
+      "seconds": 3.7,
+      "speed": 0.94,
+      "unretimed_seconds": 3.7,
+      "rms_db": -22.402015686035156,
+      "peak": 0.36182901263237
+    },
+    {
+      "cue": 10,
+      "start": 45.13,
+      "finish": 49.800000000000004,
+      "text": "The male scoops sand from many places, then spits it onto his mound.",
+      "seconds": 4.67,
+      "speed": 0.94,
+      "unretimed_seconds": 4.67,
+      "rms_db": -22.415678024291992,
+      "peak": 0.4217990040779114
+    },
+    {
+      "cue": 11,
+      "start": 50.13,
+      "finish": 54.72454166666667,
+      "text": "Researchers recorded males constructing raised mounds in aquarium sand trays.",
+      "seconds": 4.594541666666666,
+      "speed": 1.198921794871795,
+      "unretimed_seconds": 5.91,
+      "rms_db": -22.59654998779297,
+      "peak": 0.511845052242279
+    },
+    {
+      "cue": 12,
+      "start": 55.13,
+      "finish": 59.70458333333333,
+      "text": "Depth sensing captured the shape of authentic castles built in the lab.",
+      "seconds": 4.574583333333333,
+      "speed": 0.94,
+      "unretimed_seconds": 4.93,
+      "rms_db": -22.59596061706543,
+      "peak": 0.4295431077480316
+    },
+    {
+      "cue": 13,
+      "start": 60.13,
+      "finish": 64.70270833333333,
+      "text": "The bower is a display and mating site; females carry eggs in their mouths.",
+      "seconds": 4.572708333333333,
+      "speed": 0.979020979020979,
+      "unretimed_seconds": 5.02,
+      "rms_db": -22.63665199279785,
+      "peak": 0.4327065944671631
+    },
+    {
+      "cue": 14,
+      "start": 65.13,
+      "finish": 69.71629166666666,
+      "text": "Meet the red grouper, an underwater excavator exposing hidden rock.",
+      "seconds": 4.586291666666667,
+      "speed": 0.94,
+      "unretimed_seconds": 5.12,
+      "rms_db": -22.398740768432617,
+      "peak": 0.3385036289691925
+    },
+    {
+      "cue": 15,
+      "start": 70.13,
+      "finish": 74.72058333333332,
+      "text": "It takes mouthfuls of sand out of depressions that fill over time.",
+      "seconds": 4.590583333333333,
+      "speed": 0.94,
+      "unretimed_seconds": 4.82,
+      "rms_db": -22.53655433654785,
+      "peak": 0.431736558675766
+    },
+    {
+      "cue": 16,
+      "start": 75.13,
+      "finish": 79.70245833333333,
+      "text": "Red grouper also fan sediment away with their fins, exposing rock.",
+      "seconds": 4.5724583333333335,
+      "speed": 0.94,
+      "unretimed_seconds": 4.82,
+      "rms_db": -22.499828338623047,
+      "peak": 0.39953455328941345
+    },
+    {
+      "cue": 17,
+      "start": 80.13,
+      "finish": 84.44999999999999,
+      "text": "At Pulley Ridge, NOAA reported pits as deep as two meters.",
+      "seconds": 4.32,
+      "speed": 0.94,
+      "unretimed_seconds": 4.32,
+      "rms_db": -22.432973861694336,
+      "peak": 0.4416545331478119
+    },
+    {
+      "cue": 18,
+      "start": 85.13,
+      "finish": 89.70108333333333,
+      "text": "Exposed ledges let algae, sponges and corals settle on hard surfaces.",
+      "seconds": 4.571083333333333,
+      "speed": 1.1644350427350427,
+      "unretimed_seconds": 5.74,
+      "rms_db": -22.844552993774414,
+      "peak": 0.4225667119026184
+    },
+    {
+      "cue": 19,
+      "start": 90.13,
+      "finish": 94.72,
+      "text": "Other fish and invertebrates find food and shelter around the pit.",
+      "seconds": 4.59,
+      "speed": 0.94,
+      "unretimed_seconds": 4.7,
+      "rms_db": -22.406478881835938,
+      "peak": 0.3662761449813843
+    },
+    {
+      "cue": 20,
+      "start": 95.13,
+      "finish": 99.69958333333332,
+      "text": "A glued nest, a courtship mound and an excavated seafloor community.",
+      "seconds": 4.569583333333333,
+      "speed": 0.94,
+      "unretimed_seconds": 4.85,
+      "rms_db": -22.319866180419922,
+      "peak": 0.4184727072715759
+    },
+    {
+      "cue": 21,
+      "start": 100.13,
+      "finish": 103.61999999999999,
+      "text": "Which of these fish architects surprised you the most?",
+      "seconds": 3.49,
+      "speed": 0.94,
+      "unretimed_seconds": 3.49,
+      "rms_db": -22.268436431884766,
+      "peak": 0.3908400237560272
+    }
+  ],
+  "loudness": "Integrated loudness:\n    I:         -16.0 LUFS\n    Threshold: -26.3 LUFS\n\n  Loudness range:\n    LRA:         1.7 LU\n    Threshold: -36.5 LUFS\n    LRA low:   -17.4 LUFS\n    LRA high:  -15.7 LUFS\n\n  True peak:\n    Peak:       -4.5 dBFS\n[out#0/null @ 0x564f6c78e200] video:0KiB audio:19688KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:01:45.00 bitrate=N/A speed= 240x",
+  "speech_recognition_QA": {
+    "model": "Whisper tiny.en, local speech recognition check",
+    "match_ratio": 0.9517819706498952,
+    "words_expected": 237,
+    "words_recognized": 240,
+    "all_cues_voiced": true,
+    "note": "Approximate transcript comparison, scientific names can be misrecognized; original script supplied."
+  }
+}

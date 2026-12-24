@@ -1,0 +1,251 @@
+{
+  "file": "Nature-Engineers-Episode-14-Narrated.mp4",
+  "sha256": "7cc47074e1738dd2edc339288af011e707b739e8db0ff505907b1abbc53afb70",
+  "source_sha256": "5c46e3d765a4fb27eda924a78953b852ec0d9794d541498e9d77257beb644d43",
+  "video_payload_hash": "SHA256=0c242b2a0f19241465eb127df41ad3dd0c7e7643c6cc217b311c35386f3ce7ed",
+  "voice": "bm_george",
+  "engine": "Kokoro v1.0 local TTS (Apache 2.0)",
+  "music": "none",
+  "cues": [
+    {
+      "cue": 1,
+      "start": 0.13,
+      "finish": 4.700916666666666,
+      "text": "These three tiny mammals hunt in ways that sound almost impossible.",
+      "seconds": 4.570916666666666,
+      "speed": 0.94,
+      "unretimed_seconds": 4.99,
+      "rms_db": -22.479923248291016,
+      "peak": 0.4012245535850525
+    },
+    {
+      "cue": 2,
+      "start": 5.13,
+      "finish": 9.399999999999999,
+      "text": "The American water shrew dives for prey, often in darkness.",
+      "seconds": 4.27,
+      "speed": 0.94,
+      "unretimed_seconds": 4.27,
+      "rms_db": -22.491209030151367,
+      "peak": 0.31879886984825134
+    },
+    {
+      "cue": 3,
+      "start": 10.13,
+      "finish": 14.715875,
+      "text": "Its whiskers detect the tiny water movements made by escaping prey.",
+      "seconds": 4.585875,
+      "speed": 0.94,
+      "unretimed_seconds": 5.07,
+      "rms_db": -22.44672966003418,
+      "peak": 0.43800586462020874
+    },
+    {
+      "cue": 4,
+      "start": 15.13,
+      "finish": 19.706833333333336,
+      "text": "In experiments, it attacked water movements in as little as 20 milliseconds.",
+      "seconds": 4.576833333333333,
+      "speed": 0.94,
+      "unretimed_seconds": 5.17,
+      "rms_db": -22.444969177246094,
+      "peak": 0.43036961555480957
+    },
+    {
+      "cue": 5,
+      "start": 20.13,
+      "finish": 24.700916666666664,
+      "text": "Underwater, the shrew releases a tiny air bubble against an object.",
+      "seconds": 4.570916666666666,
+      "speed": 0.94,
+      "unretimed_seconds": 4.88,
+      "rms_db": -22.57602882385254,
+      "peak": 0.36807751655578613
+    },
+    {
+      "cue": 6,
+      "start": 25.13,
+      "finish": 29.16,
+      "text": "It draws that bubble back into its nose to sample the scent.",
+      "seconds": 4.03,
+      "speed": 0.94,
+      "unretimed_seconds": 4.03,
+      "rms_db": -22.627870559692383,
+      "peak": 0.5065984725952148
+    },
+    {
+      "cue": 7,
+      "start": 30.13,
+      "finish": 34.69945833333333,
+      "text": "It can even distinguish a model fish from other shapes with its whiskers.",
+      "seconds": 4.569458333333333,
+      "speed": 0.94,
+      "unretimed_seconds": 4.79,
+      "rms_db": -22.234708786010742,
+      "peak": 0.47541487216949463
+    },
+    {
+      "cue": 8,
+      "start": 35.13,
+      "finish": 39.71479166666667,
+      "text": "Movement, shape and smell help this predator find food without relying on sight.",
+      "seconds": 4.584791666666667,
+      "speed": 1.1421200854700855,
+      "unretimed_seconds": 5.63,
+      "rms_db": -22.470874786376953,
+      "peak": 0.42361006140708923
+    },
+    {
+      "cue": 9,
+      "start": 40.13,
+      "finish": 44.150000000000006,
+      "text": "The pallid bat hunts many of its meals right on the ground.",
+      "seconds": 4.02,
+      "speed": 0.94,
+      "unretimed_seconds": 4.02,
+      "rms_db": -22.498645782470703,
+      "peak": 0.35710087418556213
+    },
+    {
+      "cue": 10,
+      "start": 45.13,
+      "finish": 49.703833333333336,
+      "text": "It uses faint sounds from moving insects to locate prey in the dark.",
+      "seconds": 4.573833333333333,
+      "speed": 0.94,
+      "unretimed_seconds": 4.97,
+      "rms_db": -22.201339721679688,
+      "peak": 0.4262198805809021
+    },
+    {
+      "cue": 11,
+      "start": 50.13,
+      "finish": 54.6,
+      "text": "One of its prey animals is the venomous Arizona bark scorpion.",
+      "seconds": 4.47,
+      "speed": 0.94,
+      "unretimed_seconds": 4.47,
+      "rms_db": -22.561874389648438,
+      "peak": 0.36256659030914307
+    },
+    {
+      "cue": 12,
+      "start": 55.13,
+      "finish": 59.78,
+      "text": "Researchers filmed bats attacking these scorpions in a laboratory.",
+      "seconds": 4.65,
+      "speed": 0.94,
+      "unretimed_seconds": 4.65,
+      "rms_db": -22.565366744995117,
+      "peak": 0.4190613925457001
+    },
+    {
+      "cue": 13,
+      "start": 60.13,
+      "finish": 64.79,
+      "text": "Scorpions stung the bats, but the researchers saw no reaction to the venom during those hunts.",
+      "seconds": 4.66,
+      "speed": 1.316000239077162,
+      "unretimed_seconds": 5.45,
+      "rms_db": -22.74306297302246,
+      "peak": 0.45139870047569275
+    },
+    {
+      "cue": 14,
+      "start": 65.13,
+      "finish": 69.700125,
+      "text": "Experiments found strong resistance in tested bats, not necessarily every individual.",
+      "seconds": 4.570125,
+      "speed": 1.3328115384615384,
+      "unretimed_seconds": 6.57,
+      "rms_db": -22.63197898864746,
+      "peak": 0.47118642926216125
+    },
+    {
+      "cue": 15,
+      "start": 70.13,
+      "finish": 74.67999999999999,
+      "text": "The southern grasshopper mouse is a hunter of insects and scorpions.",
+      "seconds": 4.55,
+      "speed": 0.94,
+      "unretimed_seconds": 4.55,
+      "rms_db": -22.549545288085938,
+      "peak": 0.5098901987075806
+    },
+    {
+      "cue": 16,
+      "start": 75.13,
+      "finish": 79.72266666666667,
+      "text": "A bark scorpion\u2019s painful sting is a poor deterrent for this little predator.",
+      "seconds": 4.592666666666666,
+      "speed": 0.94,
+      "unretimed_seconds": 5.21,
+      "rms_db": -22.450849533081055,
+      "peak": 0.41288119554519653
+    },
+    {
+      "cue": 17,
+      "start": 80.13,
+      "finish": 84.70095833333333,
+      "text": "The venom normally activates pain-sensing nerves in many mammals.",
+      "seconds": 4.5709583333333335,
+      "speed": 0.94,
+      "unretimed_seconds": 4.87,
+      "rms_db": -22.276626586914062,
+      "peak": 0.41429731249809265
+    },
+    {
+      "cue": 18,
+      "start": 85.13,
+      "finish": 89.72158333333333,
+      "text": "In this mouse, a modified sodium channel can block the venom-induced pain signal.",
+      "seconds": 4.591583333333333,
+      "speed": 1.1725495726495727,
+      "unretimed_seconds": 5.78,
+      "rms_db": -22.392480850219727,
+      "peak": 0.33472171425819397
+    },
+    {
+      "cue": 19,
+      "start": 90.13,
+      "finish": 94.19999999999999,
+      "text": "The mouse still needs other pain signals to detect injuries.",
+      "seconds": 4.07,
+      "speed": 0.94,
+      "unretimed_seconds": 4.07,
+      "rms_db": -22.410968780517578,
+      "peak": 0.40018588304519653
+    },
+    {
+      "cue": 20,
+      "start": 95.13,
+      "finish": 99.699625,
+      "text": "In feeding studies, it could briefly groom after a sting, then continue hunting.",
+      "seconds": 4.569625,
+      "speed": 1.1137192307692307,
+      "unretimed_seconds": 5.49,
+      "rms_db": -22.504236221313477,
+      "peak": 0.4269647002220154
+    },
+    {
+      "cue": 21,
+      "start": 100.13,
+      "finish": 104.69945833333333,
+      "text": "A bubble-sniffing shrew, a venom-resistant bat, or a mouse with an unusual pain defense?",
+      "seconds": 4.569458333333333,
+      "speed": 1.2993993186300878,
+      "unretimed_seconds": 6.15,
+      "rms_db": -22.712997436523438,
+      "peak": 0.3876197934150696
+    }
+  ],
+  "loudness": "Integrated loudness:\n    I:         -16.1 LUFS\n    Threshold: -26.3 LUFS\n\n  Loudness range:\n    LRA:         1.7 LU\n    Threshold: -36.5 LUFS\n    LRA low:   -17.4 LUFS\n    LRA high:  -15.7 LUFS\n\n  True peak:\n    Peak:       -4.5 dBFS\n[out#0/null @ 0x561ebb3e6200] video:0KiB audio:19688KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:01:45.00 bitrate=N/A speed= 203x",
+  "speech_recognition_QA": {
+    "model": "Whisper tiny.en, local speech recognition check",
+    "match_ratio": 0.9742574257425742,
+    "words_expected": 253,
+    "words_recognized": 252,
+    "all_cues_voiced": true,
+    "note": "Approximate transcript comparison, scientific names can be misrecognized; original script supplied."
+  }
+}

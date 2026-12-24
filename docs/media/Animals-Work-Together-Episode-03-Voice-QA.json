@@ -1,0 +1,251 @@
+{
+  "file": "Animals-Work-Together-Episode-03-Narrated.mp4",
+  "sha256": "222b1b6752e45df6ea46b99c23fd0b155923b49f4d6835962bffc71b2ec7302a",
+  "source_sha256": "0f28df5f61ab5e5411b6a49e0d2b5fe6c26f7b9ce5d7e1c66a57617286d71ada",
+  "video_payload_hash": "SHA256=befac91d82fedb4eda24b34b7805164d1517cc6fa0be72da3603fcbba90bc9f9",
+  "voice": "bm_george",
+  "engine": "Kokoro v1.0 local TTS (Apache 2.0)",
+  "music": "none",
+  "cues": [
+    {
+      "cue": 1,
+      "start": 0.13,
+      "finish": 4.705291666666667,
+      "text": "Ants tend colonies, recognize partners and respond to another insect\u2019s alarm.",
+      "seconds": 4.575291666666667,
+      "speed": 1.1766068376068377,
+      "unretimed_seconds": 5.8,
+      "rms_db": -22.51113510131836,
+      "peak": 0.42534753680229187
+    },
+    {
+      "cue": 2,
+      "start": 5.13,
+      "finish": 9.700833333333334,
+      "text": "Norway maple aphids, Periphyllus lyropictus, attract ants to their sugary waste.",
+      "seconds": 4.570833333333334,
+      "speed": 1.174578205128205,
+      "unretimed_seconds": 5.79,
+      "rms_db": -22.503265380859375,
+      "peak": 0.4153170883655548
+    },
+    {
+      "cue": 3,
+      "start": 10.13,
+      "finish": 14.702333333333334,
+      "text": "Here, a black garden ant, identified as Lasius niger, attends the aphid colony.",
+      "seconds": 4.572333333333333,
+      "speed": 1.2678952991452992,
+      "unretimed_seconds": 6.25,
+      "rms_db": -22.701671600341797,
+      "peak": 0.44287553429603577
+    },
+    {
+      "cue": 4,
+      "start": 15.13,
+      "finish": 19.703083333333332,
+      "text": "Aphids feed on plant sap. Ants collect the surplus sugars they excrete as honeydew.",
+      "seconds": 4.573083333333333,
+      "speed": 1.2444653636961327,
+      "unretimed_seconds": 5.89,
+      "rms_db": -22.550739288330078,
+      "peak": 0.4195590317249298
+    },
+    {
+      "cue": 5,
+      "start": 20.13,
+      "finish": 24.707416666666667,
+      "text": "Many aphid-tending ants defend their food source against predators. But protection varies by species.",
+      "seconds": 4.577416666666666,
+      "speed": 1.36,
+      "unretimed_seconds": 7.42,
+      "rms_db": -22.670940399169922,
+      "peak": 0.41607362031936646
+    },
+    {
+      "cue": 6,
+      "start": 25.13,
+      "finish": 29.54,
+      "text": "In a black bean aphid experiment, garden ants deterred ladybirds, but common red ants did not.",
+      "seconds": 4.41,
+      "speed": 1.36,
+      "unretimed_seconds": 6.16,
+      "rms_db": -22.71369171142578,
+      "peak": 0.3487389087677002
+    },
+    {
+      "cue": 7,
+      "start": 30.13,
+      "finish": 34.379999999999995,
+      "text": "Ants can gain food while aphids gain protection. The outcome depends on which species meet.",
+      "seconds": 4.25,
+      "speed": 1.36,
+      "unretimed_seconds": 6.04,
+      "rms_db": -22.778310775756836,
+      "peak": 0.3444686532020569
+    },
+    {
+      "cue": 8,
+      "start": 35.13,
+      "finish": 39.70608333333334,
+      "text": "The Japanese oakblue butterfly has a caterpillar that supplies rewards to visiting ants.",
+      "seconds": 4.576083333333333,
+      "speed": 1.3084679487179487,
+      "unretimed_seconds": 6.45,
+      "rms_db": -22.83383560180664,
+      "peak": 0.4025305509567261
+    },
+    {
+      "cue": 9,
+      "start": 40.13,
+      "finish": 44.703583333333334,
+      "text": "Larvae of Narathura japonica secrete food from a specialized organ on their backs.",
+      "seconds": 4.573583333333334,
+      "speed": 1.2780384615384615,
+      "unretimed_seconds": 6.3,
+      "rms_db": -22.724550247192383,
+      "peak": 0.34690535068511963
+    },
+    {
+      "cue": 10,
+      "start": 45.13,
+      "finish": 49.59,
+      "text": "Experiments found that Pristomyrmex punctatus ants learn to associate the larva\u2019s odour with food.",
+      "seconds": 4.46,
+      "speed": 1.36,
+      "unretimed_seconds": 6.69,
+      "rms_db": -22.868043899536133,
+      "peak": 0.3975513279438019
+    },
+    {
+      "cue": 11,
+      "start": 50.13,
+      "finish": 54.70291666666667,
+      "text": "Previously rewarded ants tended the caterpillar more, even when its reward organ was temporarily blocked.",
+      "seconds": 4.572916666666667,
+      "speed": 1.36,
+      "unretimed_seconds": 6.83,
+      "rms_db": -22.6777286529541,
+      "peak": 0.36154472827911377
+    },
+    {
+      "cue": 12,
+      "start": 55.13,
+      "finish": 59.701875,
+      "text": "A later experiment found that consuming caterpillar secretions reduced the ants\u2019 movement.",
+      "seconds": 4.571875,
+      "speed": 1.2435517094017094,
+      "unretimed_seconds": 6.13,
+      "rms_db": -22.562896728515625,
+      "peak": 0.3760266900062561
+    },
+    {
+      "cue": 13,
+      "start": 60.13,
+      "finish": 64.700625,
+      "text": "Researchers measured lower dopamine levels in ants that consumed the secretions.",
+      "seconds": 4.570625,
+      "speed": 1.2273226495726495,
+      "unretimed_seconds": 6.05,
+      "rms_db": -22.608062744140625,
+      "peak": 0.47493404150009155
+    },
+    {
+      "cue": 14,
+      "start": 65.13,
+      "finish": 69.73954166666667,
+      "text": "The caterpillar benefits. If the ants get no net nutritional benefit, the relationship could be parasitic.",
+      "seconds": 4.609541666666667,
+      "speed": 1.36,
+      "unretimed_seconds": 6.6,
+      "rms_db": -22.715585708618164,
+      "peak": 0.45436906814575195
+    },
+    {
+      "cue": 15,
+      "start": 70.13,
+      "finish": 74.71629166666666,
+      "text": "The aster treehopper, Publilia concava, also trades honeydew for protection from ants.",
+      "seconds": 4.586291666666667,
+      "speed": 1.2293512820512822,
+      "unretimed_seconds": 6.06,
+      "rms_db": -22.6856632232666,
+      "peak": 0.35217541456222534
+    },
+    {
+      "cue": 16,
+      "start": 75.13,
+      "finish": 79.70266666666666,
+      "text": "Treehopper attendants can patrol the host plant and help keep predators away.",
+      "seconds": 4.572666666666667,
+      "speed": 0.94,
+      "unretimed_seconds": 5.14,
+      "rms_db": -22.350078582763672,
+      "peak": 0.3873077630996704
+    },
+    {
+      "cue": 17,
+      "start": 80.13,
+      "finish": 84.70308333333332,
+      "text": "When a ladybeetle threatens a treehopper, it may release tiny vibrations through the plant.",
+      "seconds": 4.573083333333333,
+      "speed": 1.212772697388082,
+      "unretimed_seconds": 5.74,
+      "rms_db": -22.717205047607422,
+      "peak": 0.33167943358421326
+    },
+    {
+      "cue": 18,
+      "start": 85.13,
+      "finish": 89.70754166666666,
+      "text": "In an experiment, playing the recorded alarm made ant patrols more active.",
+      "seconds": 4.577541666666667,
+      "speed": 0.94,
+      "unretimed_seconds": 5.03,
+      "rms_db": -22.31340217590332,
+      "peak": 0.37403368949890137
+    },
+    {
+      "cue": 19,
+      "start": 90.13,
+      "finish": 94.70645833333333,
+      "text": "In the same field experiment, the odds of ants finding a ladybeetle rose 2.7-fold versus silence.",
+      "seconds": 4.576458333333333,
+      "speed": 1.36,
+      "unretimed_seconds": 7.26,
+      "rms_db": -22.72625732421875,
+      "peak": 0.43035632371902466
+    },
+    {
+      "cue": 20,
+      "start": 95.13,
+      "finish": 99.702125,
+      "text": "Aphids exchange honeydew, caterpillars signal chemically, and treehoppers send vibrational alarms.",
+      "seconds": 4.572125,
+      "speed": 1.36,
+      "unretimed_seconds": 7.18,
+      "rms_db": -22.71182632446289,
+      "peak": 0.36722254753112793
+    },
+    {
+      "cue": 21,
+      "start": 100.13,
+      "finish": 104.71420833333333,
+      "text": "In nature, cooperation can be conditional. Which ant partnership amazed you most?",
+      "seconds": 4.584208333333334,
+      "speed": 1.2009504273504275,
+      "unretimed_seconds": 5.92,
+      "rms_db": -22.509136199951172,
+      "peak": 0.3631232976913452
+    }
+  ],
+  "loudness": "Integrated loudness:\n    I:         -16.0 LUFS\n    Threshold: -26.2 LUFS\n\n  Loudness range:\n    LRA:         1.4 LU\n    Threshold: -36.3 LUFS\n    LRA low:   -17.0 LUFS\n    LRA high:  -15.6 LUFS\n\n  True peak:\n    Peak:       -4.5 dBFS\n[out#0/null @ 0x557f2c786d40] video:0KiB audio:19688KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:01:45.00 bitrate=N/A speed= 205x",
+  "speech_recognition_QA": {
+    "model": "Whisper tiny.en, local speech recognition check",
+    "match_ratio": 0.8982456140350877,
+    "words_expected": 282,
+    "words_recognized": 288,
+    "all_cues_voiced": true,
+    "note": "Approximate transcript comparison, scientific names can be misrecognized; original script supplied."
+  }
+}

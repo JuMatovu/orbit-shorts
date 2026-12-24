@@ -1,0 +1,2 @@
+Narration: user-requested local text-to-speech using Kokoro v1.0 (bm_george British English model voice). Open-source model (Apache 2.0): https://huggingface.co/hexgrad/Kokoro-82M ; runtime https://github.com/thewh1teagle/kokoro-onnx .
+Original visual edition: video stream copied without re-encoding; original wildlife credits unchanged and supplied alongside. No music generated or added.

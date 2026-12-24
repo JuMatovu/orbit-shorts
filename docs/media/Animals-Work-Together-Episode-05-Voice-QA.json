@@ -1,0 +1,251 @@
+{
+  "file": "Animals-Work-Together-Episode-05-Narrated.mp4",
+  "sha256": "3f7d4927c1b3b2683845041f2e6b49eb469bddedd1996e31f362c8656a7cc8dc",
+  "source_sha256": "ee7ac18d580b94a5871d5e06887b81b75d158524aad475401eaf2b84141bb489",
+  "video_payload_hash": "SHA256=eff33b970d527d90e083d6ea8711adbc7a10938ce012fe51d0a409e394990216",
+  "voice": "bm_george",
+  "engine": "Kokoro v1.0 local TTS (Apache 2.0)",
+  "music": "none",
+  "cues": [
+    {
+      "cue": 1,
+      "start": 0.13,
+      "finish": 4.6899999999999995,
+      "text": "What if your partner sometimes helps you \u2014 and sometimes steals from you?",
+      "seconds": 4.56,
+      "speed": 0.94,
+      "unretimed_seconds": 4.56,
+      "rms_db": -22.60124969482422,
+      "peak": 0.49121350049972534
+    },
+    {
+      "cue": 2,
+      "start": 5.13,
+      "finish": 9.725666666666665,
+      "text": "Burying beetles and tiny phoretic mites share an unusual breeding resource.",
+      "seconds": 4.595666666666666,
+      "speed": 1.1299482905982907,
+      "unretimed_seconds": 5.57,
+      "rms_db": -22.601003646850586,
+      "peak": 0.3757539987564087
+    },
+    {
+      "cue": 3,
+      "start": 10.13,
+      "finish": 14.030000000000001,
+      "text": "The young mites hitch a ride on a beetle to fresh carrion.",
+      "seconds": 3.9,
+      "speed": 0.94,
+      "unretimed_seconds": 3.9,
+      "rms_db": -22.461360931396484,
+      "peak": 0.39001142978668213
+    },
+    {
+      "cue": 4,
+      "start": 15.13,
+      "finish": 19.25,
+      "text": "There they feed and reproduce, sharing the same resource.",
+      "seconds": 4.12,
+      "speed": 0.94,
+      "unretimed_seconds": 4.12,
+      "rms_db": -22.400768280029297,
+      "peak": 0.3935883641242981
+    },
+    {
+      "cue": 5,
+      "start": 20.13,
+      "finish": 24.4,
+      "text": "But larvae from blowflies compete for that valuable breeding site.",
+      "seconds": 4.27,
+      "speed": 0.94,
+      "unretimed_seconds": 4.27,
+      "rms_db": -22.63897705078125,
+      "peak": 0.3932987451553345
+    },
+    {
+      "cue": 6,
+      "start": 25.13,
+      "finish": 29.719625,
+      "text": "Mites can eat blowfly eggs and help the beetle reproduce successfully.",
+      "seconds": 4.589625,
+      "speed": 0.94,
+      "unretimed_seconds": 4.83,
+      "rms_db": -22.40582275390625,
+      "peak": 0.41506853699684143
+    },
+    {
+      "cue": 7,
+      "start": 30.13,
+      "finish": 34.55,
+      "text": "Without the flies, those same mites can compete with beetle larvae.",
+      "seconds": 4.42,
+      "speed": 0.94,
+      "unretimed_seconds": 4.42,
+      "rms_db": -22.449922561645508,
+      "peak": 0.4034349024295807
+    },
+    {
+      "cue": 8,
+      "start": 35.13,
+      "finish": 39.36,
+      "text": "Next, fork-tailed drongos follow meerkats as they forage.",
+      "seconds": 4.23,
+      "speed": 0.94,
+      "unretimed_seconds": 4.23,
+      "rms_db": -22.39642333984375,
+      "peak": 0.3888868987560272
+    },
+    {
+      "cue": 9,
+      "start": 40.13,
+      "finish": 44.70366666666667,
+      "text": "When the meerkats uncover insects, the birds may catch escaping prey.",
+      "seconds": 4.573666666666667,
+      "speed": 0.94,
+      "unretimed_seconds": 4.95,
+      "rms_db": -22.294918060302734,
+      "peak": 0.35654598474502563
+    },
+    {
+      "cue": 10,
+      "start": 45.13,
+      "finish": 49.2,
+      "text": "The birds can also warn the meerkats of real predators.",
+      "seconds": 4.07,
+      "speed": 0.94,
+      "unretimed_seconds": 4.07,
+      "rms_db": -22.475685119628906,
+      "peak": 0.395124226808548
+    },
+    {
+      "cue": 11,
+      "start": 50.13,
+      "finish": 53.760000000000005,
+      "text": "Meerkats hear an alarm and can retreat to shelter.",
+      "seconds": 3.63,
+      "speed": 0.94,
+      "unretimed_seconds": 3.63,
+      "rms_db": -22.29607391357422,
+      "peak": 0.35350874066352844
+    },
+    {
+      "cue": 12,
+      "start": 55.13,
+      "finish": 59.690000000000005,
+      "text": "But researchers found the drongos sometimes mimic false alarms.",
+      "seconds": 4.56,
+      "speed": 0.94,
+      "unretimed_seconds": 4.56,
+      "rms_db": -22.501079559326172,
+      "peak": 0.41797688603401184
+    },
+    {
+      "cue": 13,
+      "start": 60.13,
+      "finish": 64.67,
+      "text": "If the meerkat abandons its food, the drongo snatches the meal.",
+      "seconds": 4.54,
+      "speed": 0.94,
+      "unretimed_seconds": 4.54,
+      "rms_db": -22.58112144470215,
+      "peak": 0.3644317090511322
+    },
+    {
+      "cue": 14,
+      "start": 65.13,
+      "finish": 69.72433333333333,
+      "text": "Finally, black rhinos and red-billed oxpeckers have a remarkable relationship.",
+      "seconds": 4.594333333333333,
+      "speed": 1.089375641025641,
+      "unretimed_seconds": 5.37,
+      "rms_db": -22.669654846191406,
+      "peak": 0.39491552114486694
+    },
+    {
+      "cue": 15,
+      "start": 70.13,
+      "finish": 74.0,
+      "text": "Oxpeckers eat ticks, but they can also feed on wounds.",
+      "seconds": 3.87,
+      "speed": 0.94,
+      "unretimed_seconds": 3.87,
+      "rms_db": -22.368270874023438,
+      "peak": 0.43880027532577515
+    },
+    {
+      "cue": 16,
+      "start": 75.13,
+      "finish": 79.61,
+      "text": "The bird\u2019s alarm calls may alert the rhino to approaching people.",
+      "seconds": 4.48,
+      "speed": 0.94,
+      "unretimed_seconds": 4.48,
+      "rms_db": -22.59039306640625,
+      "peak": 0.3604857921600342
+    },
+    {
+      "cue": 17,
+      "start": 80.13,
+      "finish": 84.70625,
+      "text": "A field study compared human-approach detection with and without the birds.",
+      "seconds": 4.57625,
+      "speed": 1.069089316239316,
+      "unretimed_seconds": 5.27,
+      "rms_db": -22.50615119934082,
+      "peak": 0.3644953668117523
+    },
+    {
+      "cue": 18,
+      "start": 85.13,
+      "finish": 89.70275,
+      "text": "Detection increased from twenty-three percent to one hundred percent.",
+      "seconds": 4.57275,
+      "speed": 0.94,
+      "unretimed_seconds": 4.81,
+      "rms_db": -22.308250427246094,
+      "peak": 0.5165824294090271
+    },
+    {
+      "cue": 19,
+      "start": 90.13,
+      "finish": 94.701375,
+      "text": "The average detection distance increased from twenty-seven to sixty-one meters.",
+      "seconds": 4.571375,
+      "speed": 1.1157478632478632,
+      "unretimed_seconds": 5.5,
+      "rms_db": -22.600780487060547,
+      "peak": 0.39505934715270996
+    },
+    {
+      "cue": 20,
+      "start": 95.13,
+      "finish": 99.70045833333333,
+      "text": "Transport, warning, food and protection. All have value \u2014 and potential costs.",
+      "seconds": 4.570458333333334,
+      "speed": 1.148205982905983,
+      "unretimed_seconds": 5.66,
+      "rms_db": -22.536426544189453,
+      "peak": 0.43760567903518677
+    },
+    {
+      "cue": 21,
+      "start": 100.13,
+      "finish": 104.70237499999999,
+      "text": "A partner\u2019s value can change with its circumstances. Which surprised you most?",
+      "seconds": 4.572375,
+      "speed": 1.119805128205128,
+      "unretimed_seconds": 5.52,
+      "rms_db": -22.68568229675293,
+      "peak": 0.3609756529331207
+    }
+  ],
+  "loudness": "Integrated loudness:\n    I:         -16.0 LUFS\n    Threshold: -26.3 LUFS\n\n  Loudness range:\n    LRA:         1.8 LU\n    Threshold: -36.6 LUFS\n    LRA low:   -17.5 LUFS\n    LRA high:  -15.7 LUFS\n\n  True peak:\n    Peak:       -4.5 dBFS\n[out#0/null @ 0x5555fbee48c0] video:0KiB audio:19688KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:01:45.00 bitrate=N/A speed= 212x",
+  "speech_recognition_QA": {
+    "model": "Whisper tiny.en, local speech recognition check",
+    "match_ratio": 0.9324324324324325,
+    "words_expected": 226,
+    "words_recognized": 218,
+    "all_cues_voiced": true,
+    "note": "Approximate transcript comparison, scientific names can be misrecognized; original script supplied."
+  }
+}

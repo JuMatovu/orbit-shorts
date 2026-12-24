@@ -1,0 +1,251 @@
+{
+  "file": "Nature-Engineers-Episode-17-Narrated.mp4",
+  "sha256": "f117932af634019f45943e2b4c43f0ae4092eab006cda08e87e39fc17afbe52e",
+  "source_sha256": "4ba2d4ae973525e2497c71f4cea69ea528400e41df150560ea54a82a899ed183",
+  "video_payload_hash": "SHA256=343e850e4153cb218a8e02ca5d9d2c1acc51d001a22903a94ec2706ed1250c86",
+  "voice": "bm_george",
+  "engine": "Kokoro v1.0 local TTS (Apache 2.0)",
+  "music": "none",
+  "cues": [
+    {
+      "cue": 1,
+      "start": 0.13,
+      "finish": 4.78,
+      "text": "Three deep-sea hunters evolved extraordinary jaws to catch a meal.",
+      "seconds": 4.65,
+      "speed": 0.94,
+      "unretimed_seconds": 4.65,
+      "rms_db": -22.674652099609375,
+      "peak": 0.3966256380081177
+    },
+    {
+      "cue": 2,
+      "start": 5.13,
+      "finish": 9.32,
+      "text": "In the twilight and midnight zones, finding prey is costly.",
+      "seconds": 4.19,
+      "speed": 0.94,
+      "unretimed_seconds": 4.19,
+      "rms_db": -22.483415603637695,
+      "peak": 0.3710162043571472
+    },
+    {
+      "cue": 3,
+      "start": 10.13,
+      "finish": 14.699958333333335,
+      "text": "The pelican eel has a huge, pouch-like mouth and a narrow body.",
+      "seconds": 4.569958333333333,
+      "speed": 0.94,
+      "unretimed_seconds": 4.79,
+      "rms_db": -22.476093292236328,
+      "peak": 0.4487881064414978
+    },
+    {
+      "cue": 4,
+      "start": 15.13,
+      "finish": 19.07,
+      "text": "Its extremely long jaws carry rows of tiny teeth.",
+      "seconds": 3.94,
+      "speed": 0.94,
+      "unretimed_seconds": 3.94,
+      "rms_db": -22.63615608215332,
+      "peak": 0.4152042865753174
+    },
+    {
+      "cue": 5,
+      "start": 20.13,
+      "finish": 24.703041666666664,
+      "text": "This real X-ray reveals the elongated bones supporting its mouth.",
+      "seconds": 4.573041666666667,
+      "speed": 1.089375641025641,
+      "unretimed_seconds": 5.37,
+      "rms_db": -22.470104217529297,
+      "peak": 0.33380424976348877
+    },
+    {
+      "cue": 6,
+      "start": 25.13,
+      "finish": 29.720125,
+      "text": "Researchers propose that moving the head forward expands the pouch with water.",
+      "seconds": 4.590125,
+      "speed": 1.1441487179487178,
+      "unretimed_seconds": 5.64,
+      "rms_db": -22.586393356323242,
+      "peak": 0.44477155804634094
+    },
+    {
+      "cue": 7,
+      "start": 30.13,
+      "finish": 34.66,
+      "text": "The eel is thought to gulp prey and water, then expel water through its gills.",
+      "seconds": 4.53,
+      "speed": 1.048951048951049,
+      "unretimed_seconds": 4.53,
+      "rms_db": -22.55237579345703,
+      "peak": 0.39148855209350586
+    },
+    {
+      "cue": 8,
+      "start": 35.13,
+      "finish": 39.70154166666667,
+      "text": "Stomach studies found crustaceans, fish and squid, not just enormous meals.",
+      "seconds": 4.571541666666667,
+      "speed": 1.140091452991453,
+      "unretimed_seconds": 5.62,
+      "rms_db": -22.334068298339844,
+      "peak": 0.4836954176425934
+    },
+    {
+      "cue": 9,
+      "start": 40.13,
+      "finish": 44.25,
+      "text": "The stoplight loosejaw looks like it is missing part of its face.",
+      "seconds": 4.12,
+      "speed": 0.94,
+      "unretimed_seconds": 4.12,
+      "rms_db": -22.492080688476562,
+      "peak": 0.5471247434616089
+    },
+    {
+      "cue": 10,
+      "start": 45.13,
+      "finish": 49.709208333333336,
+      "text": "Its lower jaw lacks the membrane that would normally form the mouth floor.",
+      "seconds": 4.579208333333334,
+      "speed": 0.94,
+      "unretimed_seconds": 4.95,
+      "rms_db": -22.635986328125,
+      "peak": 0.32251083850860596
+    },
+    {
+      "cue": 11,
+      "start": 50.13,
+      "finish": 54.702041666666666,
+      "text": "Models suggest this open framework reduces water resistance as its jaws close.",
+      "seconds": 4.572041666666666,
+      "speed": 1.2476089743589744,
+      "unretimed_seconds": 6.15,
+      "rms_db": -22.59804916381836,
+      "peak": 0.37539127469062805
+    },
+    {
+      "cue": 12,
+      "start": 55.13,
+      "finish": 59.702625000000005,
+      "text": "A red light-producing organ near the eye supports its unusual red-sensitive vision.",
+      "seconds": 4.572625,
+      "speed": 1.2739811965811967,
+      "unretimed_seconds": 6.28,
+      "rms_db": -22.790773391723633,
+      "peak": 0.3502073884010315
+    },
+    {
+      "cue": 13,
+      "start": 60.13,
+      "finish": 64.70029166666667,
+      "text": "Despite its intimidating fangs, tiny copepods are common prey.",
+      "seconds": 4.570291666666667,
+      "speed": 0.94,
+      "unretimed_seconds": 4.7,
+      "rms_db": -22.498931884765625,
+      "peak": 0.41326746344566345
+    },
+    {
+      "cue": 14,
+      "start": 65.13,
+      "finish": 69.72675,
+      "text": "Exactly how this open jaw captures such tiny prey remains puzzling.",
+      "seconds": 4.59675,
+      "speed": 1.069089316239316,
+      "unretimed_seconds": 5.27,
+      "rms_db": -22.63821029663086,
+      "peak": 0.43886005878448486
+    },
+    {
+      "cue": 15,
+      "start": 70.13,
+      "finish": 73.92,
+      "text": "Sloane\u2019s viperfish carries huge, needle-like teeth.",
+      "seconds": 3.79,
+      "speed": 0.94,
+      "unretimed_seconds": 3.79,
+      "rms_db": -22.34737777709961,
+      "peak": 0.40688979625701904
+    },
+    {
+      "cue": 16,
+      "start": 75.13,
+      "finish": 79.78999999999999,
+      "text": "Its long, curved teeth help prevent struggling prey from slipping away.",
+      "seconds": 4.66,
+      "speed": 0.94,
+      "unretimed_seconds": 4.66,
+      "rms_db": -22.50406265258789,
+      "peak": 0.38508057594299316
+    },
+    {
+      "cue": 17,
+      "start": 80.13,
+      "finish": 84.70320833333332,
+      "text": "Its specialized skull and jaw allow the mouth to open to about 90 degrees.",
+      "seconds": 4.5732083333333335,
+      "speed": 1.1705158089773473,
+      "unretimed_seconds": 5.54,
+      "rms_db": -22.893770217895508,
+      "peak": 0.38953664898872375
+    },
+    {
+      "cue": 18,
+      "start": 85.13,
+      "finish": 89.70016666666666,
+      "text": "Its elongated dorsal fin ray acts as a lure, while other organs produce light.",
+      "seconds": 4.570166666666666,
+      "speed": 1.2191112306496923,
+      "unretimed_seconds": 5.77,
+      "rms_db": -22.8311824798584,
+      "peak": 0.3254995048046112
+    },
+    {
+      "cue": 19,
+      "start": 90.13,
+      "finish": 94.70529166666667,
+      "text": "It can stay nearly motionless, then strike when prey comes within reach.",
+      "seconds": 4.575291666666667,
+      "speed": 0.94,
+      "unretimed_seconds": 4.77,
+      "rms_db": -22.400699615478516,
+      "peak": 0.4649341106414795
+    },
+    {
+      "cue": 20,
+      "start": 95.13,
+      "finish": 99.72125,
+      "text": "Lanternfish are important prey; some viperfish also eat small crustaceans.",
+      "seconds": 4.59125,
+      "speed": 1.1644350427350427,
+      "unretimed_seconds": 5.74,
+      "rms_db": -22.551502227783203,
+      "peak": 0.38958117365837097
+    },
+    {
+      "cue": 21,
+      "start": 100.13,
+      "finish": 104.56,
+      "text": "Scoop, snap, ambush. Which deep-sea hunter surprised you most?",
+      "seconds": 4.43,
+      "speed": 0.94,
+      "unretimed_seconds": 4.43,
+      "rms_db": -22.685596466064453,
+      "peak": 0.36350706219673157
+    }
+  ],
+  "loudness": "Integrated loudness:\n    I:         -16.0 LUFS\n    Threshold: -26.3 LUFS\n\n  Loudness range:\n    LRA:         1.8 LU\n    Threshold: -36.5 LUFS\n    LRA low:   -17.5 LUFS\n    LRA high:  -15.7 LUFS\n\n  True peak:\n    Peak:       -4.5 dBFS\n[out#0/null @ 0x55f7cd1987c0] video:0KiB audio:19688KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:01:45.00 bitrate=N/A speed= 206x",
+  "speech_recognition_QA": {
+    "model": "Whisper tiny.en, local speech recognition check",
+    "match_ratio": 0.9670781893004116,
+    "words_expected": 242,
+    "words_recognized": 244,
+    "all_cues_voiced": true,
+    "note": "Approximate transcript comparison, scientific names can be misrecognized; original script supplied."
+  }
+}

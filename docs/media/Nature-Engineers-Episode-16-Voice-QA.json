@@ -1,0 +1,251 @@
+{
+  "file": "Nature-Engineers-Episode-16-Narrated.mp4",
+  "sha256": "b047e240bf91d6ad5b982121dd02ebaf7ecc5ee5c0a9873921326d2e6d9e2292",
+  "source_sha256": "fd0c9c9b2483fd965220df3ae451dd211bb2468fa0aa7dcd87ebf83251fa7e41",
+  "video_payload_hash": "SHA256=7fd6389463e819a462ecebaa553bbbd0159feb838713b66574591d87c220a6f8",
+  "voice": "bm_george",
+  "engine": "Kokoro v1.0 local TTS (Apache 2.0)",
+  "music": "none",
+  "cues": [
+    {
+      "cue": 1,
+      "start": 0.13,
+      "finish": 4.720458333333333,
+      "text": "Three underwater hunters. Three completely different ways to catch prey.",
+      "seconds": 4.590458333333333,
+      "speed": 0.94,
+      "unretimed_seconds": 4.79,
+      "rms_db": -22.363435745239258,
+      "peak": 0.375131756067276
+    },
+    {
+      "cue": 2,
+      "start": 5.13,
+      "finish": 8.45,
+      "text": "It looks like a scorpion. But it is a true bug.",
+      "seconds": 3.32,
+      "speed": 0.94,
+      "unretimed_seconds": 3.32,
+      "rms_db": -22.426633834838867,
+      "peak": 0.44991058111190796
+    },
+    {
+      "cue": 3,
+      "start": 10.13,
+      "finish": 14.580000000000002,
+      "text": "A flattened, leaf-like body blends in with dead vegetation.",
+      "seconds": 4.45,
+      "speed": 0.94,
+      "unretimed_seconds": 4.45,
+      "rms_db": -22.73702621459961,
+      "peak": 0.42466339468955994
+    },
+    {
+      "cue": 4,
+      "start": 15.13,
+      "finish": 19.25,
+      "text": "Its front legs fold into powerful grips for passing prey.",
+      "seconds": 4.12,
+      "speed": 0.94,
+      "unretimed_seconds": 4.12,
+      "rms_db": -22.56781578063965,
+      "peak": 0.4487937092781067
+    },
+    {
+      "cue": 5,
+      "start": 20.13,
+      "finish": 24.349999999999998,
+      "text": "Once trapped, small aquatic prey are pierced with its mouthpart.",
+      "seconds": 4.22,
+      "speed": 0.94,
+      "unretimed_seconds": 4.22,
+      "rms_db": -22.30463218688965,
+      "peak": 0.38376036286354065
+    },
+    {
+      "cue": 6,
+      "start": 25.13,
+      "finish": 28.86,
+      "text": "That long tail is a breathing snorkel, not a stinger.",
+      "seconds": 3.73,
+      "speed": 0.94,
+      "unretimed_seconds": 3.73,
+      "rms_db": -22.456815719604492,
+      "peak": 0.43026202917099
+    },
+    {
+      "cue": 7,
+      "start": 30.13,
+      "finish": 33.67,
+      "text": "It can wait almost motionless for prey to approach.",
+      "seconds": 3.54,
+      "speed": 0.94,
+      "unretimed_seconds": 3.54,
+      "rms_db": -22.286090850830078,
+      "peak": 0.46128949522972107
+    },
+    {
+      "cue": 8,
+      "start": 35.13,
+      "finish": 39.70904166666667,
+      "text": "Meet the hellgrammite: a predatory larva of the eastern dobsonfly.",
+      "seconds": 4.579041666666667,
+      "speed": 0.94,
+      "unretimed_seconds": 5.01,
+      "rms_db": -22.471635818481445,
+      "peak": 0.4473671615123749
+    },
+    {
+      "cue": 9,
+      "start": 40.13,
+      "finish": 44.42,
+      "text": "In flowing streams, it hunts among rocks and submerged logs.",
+      "seconds": 4.29,
+      "speed": 0.94,
+      "unretimed_seconds": 4.29,
+      "rms_db": -22.39449691772461,
+      "peak": 0.4351104497909546
+    },
+    {
+      "cue": 10,
+      "start": 45.13,
+      "finish": 49.67,
+      "text": "Strong jaws seize small insects and other stream invertebrates.",
+      "seconds": 4.54,
+      "speed": 0.94,
+      "unretimed_seconds": 4.54,
+      "rms_db": -22.45380210876465,
+      "peak": 0.4723041355609894
+    },
+    {
+      "cue": 11,
+      "start": 50.13,
+      "finish": 54.1,
+      "text": "Hooks at the rear help it hold on in fast-flowing water.",
+      "seconds": 3.97,
+      "speed": 0.94,
+      "unretimed_seconds": 3.97,
+      "rms_db": -22.536128997802734,
+      "peak": 0.5032526850700378
+    },
+    {
+      "cue": 12,
+      "start": 55.13,
+      "finish": 59.75,
+      "text": "Gill tufts along its abdomen absorb oxygen from the water.",
+      "seconds": 4.62,
+      "speed": 0.94,
+      "unretimed_seconds": 4.62,
+      "rms_db": -22.547985076904297,
+      "peak": 0.3966231942176819
+    },
+    {
+      "cue": 13,
+      "start": 60.13,
+      "finish": 64.79,
+      "text": "Later, it becomes this winged insect: the eastern dobsonfly.",
+      "seconds": 4.66,
+      "speed": 0.94,
+      "unretimed_seconds": 4.66,
+      "rms_db": -22.648469924926758,
+      "peak": 0.36566781997680664
+    },
+    {
+      "cue": 14,
+      "start": 65.13,
+      "finish": 69.70045833333333,
+      "text": "The nearly transparent phantom midge larva has a lightning-fast strike.",
+      "seconds": 4.570458333333334,
+      "speed": 0.94,
+      "unretimed_seconds": 4.88,
+      "rms_db": -22.300548553466797,
+      "peak": 0.4447883069515228
+    },
+    {
+      "cue": 15,
+      "start": 70.13,
+      "finish": 73.42999999999999,
+      "text": "Watch its head snap toward a tiny water flea.",
+      "seconds": 3.3,
+      "speed": 0.94,
+      "unretimed_seconds": 3.3,
+      "rms_db": -22.391407012939453,
+      "peak": 0.361328125
+    },
+    {
+      "cue": 16,
+      "start": 75.13,
+      "finish": 79.33,
+      "text": "Antennae and mouthparts open into a tiny catching basket.",
+      "seconds": 4.2,
+      "speed": 0.94,
+      "unretimed_seconds": 4.2,
+      "rms_db": -22.499588012695312,
+      "peak": 0.3824337124824524
+    },
+    {
+      "cue": 17,
+      "start": 80.13,
+      "finish": 83.49,
+      "text": "Spreading bristles close off routes of escape.",
+      "seconds": 3.36,
+      "speed": 0.94,
+      "unretimed_seconds": 3.36,
+      "rms_db": -22.332658767700195,
+      "peak": 0.4910238981246948
+    },
+    {
+      "cue": 18,
+      "start": 85.13,
+      "finish": 89.70195833333332,
+      "text": "In a study, first prey contact took only about 14 milliseconds.",
+      "seconds": 4.571958333333333,
+      "speed": 0.94,
+      "unretimed_seconds": 4.97,
+      "rms_db": -22.35757064819336,
+      "peak": 0.3952331244945526
+    },
+    {
+      "cue": 19,
+      "start": 90.13,
+      "finish": 93.86999999999999,
+      "text": "The head bends back to trap the prey against its body.",
+      "seconds": 3.74,
+      "speed": 0.94,
+      "unretimed_seconds": 3.74,
+      "rms_db": -22.549657821655273,
+      "peak": 0.4700337052345276
+    },
+    {
+      "cue": 20,
+      "start": 95.13,
+      "finish": 99.70049999999999,
+      "text": "Gripping legs. Powerful jaws. A lightning-fast catching basket.",
+      "seconds": 4.5705,
+      "speed": 0.94,
+      "unretimed_seconds": 4.74,
+      "rms_db": -22.29863166809082,
+      "peak": 0.4195530414581299
+    },
+    {
+      "cue": 21,
+      "start": 100.13,
+      "finish": 103.77,
+      "text": "Which of these freshwater hunters amazed you the most?",
+      "seconds": 3.64,
+      "speed": 0.94,
+      "unretimed_seconds": 3.64,
+      "rms_db": -22.325143814086914,
+      "peak": 0.4055660665035248
+    }
+  ],
+  "loudness": "Integrated loudness:\n    I:         -16.0 LUFS\n    Threshold: -26.3 LUFS\n\n  Loudness range:\n    LRA:         2.7 LU\n    Threshold: -36.8 LUFS\n    LRA low:   -18.4 LUFS\n    LRA high:  -15.7 LUFS\n\n  True peak:\n    Peak:       -4.4 dBFS\n[out#0/null @ 0x562215f1d200] video:0KiB audio:19688KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown\nsize=N/A time=00:01:45.00 bitrate=N/A speed= 216x",
+  "speech_recognition_QA": {
+    "model": "Whisper tiny.en, local speech recognition check",
+    "match_ratio": 0.9253012048192771,
+    "words_expected": 206,
+    "words_recognized": 209,
+    "all_cues_voiced": true,
+    "note": "Approximate transcript comparison, scientific names can be misrecognized; original script supplied."
+  }
+}
