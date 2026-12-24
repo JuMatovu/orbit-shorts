@@ -11,4 +11,6 @@
 - [orbit-shorts-archive-07](https://github.com/JuMatovu/orbit-shorts-archive-07) — 12 videos, [ZIP](https://github.com/JuMatovu/orbit-shorts-archive-07/releases/download/archive-v1/Orbit-Shorts-Archive-07.zip)
 - [orbit-shorts-archive-08](https://github.com/JuMatovu/orbit-shorts-archive-08) — 18 videos, [ZIP](https://github.com/JuMatovu/orbit-shorts-archive-08/releases/download/archive-v1/Orbit-Shorts-Archive-08.zip)
 
+- [Original-quality master extras](https://github.com/JuMatovu/orbit-shorts-archive-08/releases/download/quality-masters-v1/Orbit-Shorts-Quality-Master-Extras.zip) — 2 higher-bitrate original videos and original Klipspringer cover; existing editions unchanged.
+
 See docs/manifest.json and docs/SHA256SUMS.txt for exact file inventory.

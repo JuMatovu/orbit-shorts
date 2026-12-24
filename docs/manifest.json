@@ -8063,5 +8063,42 @@
       "asset": "Nature-Builders-Episode-06-Metadata.json",
       "download": "media/Nature-Builders-Episode-06-Metadata.json"
     }
-  ]
+  ],
+  "quality_master_extras": {
+    "repo": "orbit-shorts-archive-08",
+    "release": "https://github.com/JuMatovu/orbit-shorts-archive-08/releases/tag/quality-masters-v1",
+    "zip_url": "https://github.com/JuMatovu/orbit-shorts-archive-08/releases/download/quality-masters-v1/Orbit-Shorts-Quality-Master-Extras.zip",
+    "zip_bytes": 63095198,
+    "zip_sha256": "2673db705d72bb4a55520b33b1c29763ee6a8f9ea5652ae23e83c41519b5e253",
+    "source_files": [
+      {
+        "name": "Wildlife-Part-02-Klipspringer-Full-Quality-Master.mp4",
+        "bytes": 23482942,
+        "sha256": "12fc0e34421d2510337e1225982a714b107c30f59d7611af70aaa8f6048945a9",
+        "published_asset": "Animals-You-Never-Knew-Existed-Part-2-Klipspringer-Edition.mp4",
+        "published_sha256": "c4c06cf5ded8e68d64480d62fe19f6514067188c3b796c9522675b1e8ec86b2c",
+        "published_bytes": 22481111,
+        "verification": "Matched all 8 sampled frames (mean absolute difference 0.95–1.62 of 255), identical AAC payload, same duration/resolution/fps, higher bitrate, original full-quality Library delivery."
+      },
+      {
+        "name": "Wildlife-Part-02-Klipspringer-Full-Quality-Thumbnail.jpg",
+        "bytes": 972843,
+        "sha256": "f8b79775bc5db6c452e28019608d0ddde79012f6a646bf6c39dad79fc9d79303",
+        "published_asset": "Animals-You-Never-Knew-Existed-Part-2-Thumbnail-Klipspringer-Edition.jpg",
+        "published_sha256": "84792a2536fb9033fbfb6042e54f76124e4ca955b45f179ed08ebbd5e6b71e49",
+        "published_bytes": 353066,
+        "verification": "Matched design and dimensions 1080×1920; downscaled image average pixel difference 0.51 of 255. Original full-quality Library delivery."
+      },
+      {
+        "name": "Unusual-Laws-Part-02-Full-Quality-Master.mp4",
+        "bytes": 38637005,
+        "sha256": "8e164a02a776c498d8e04e31cc9a5666cea37dc96481cfe477621c313a0c0d60",
+        "published_asset": "Unusual-Laws-Part-2.mp4",
+        "published_sha256": "a08bc7d5466238e8ff15ce430f0ba6a3c4c60f7f4cc6718358834f824eb68c5a",
+        "published_bytes": 15454375,
+        "verification": "Same 20-second edition, 1080×1920 30 fps, all 8 sampled frames match (mean absolute difference 0.46–1.77 of 255), identical AAC payload, video bitrate 15.19 Mb/s vs 5.91 Mb/s."
+      }
+    ],
+    "release_bytes": 126189724
+  }
 }
