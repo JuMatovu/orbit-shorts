@@ -1,0 +1,34 @@
+NATURE’S ENGINEERS – PART 13
+Three Shapeless Hunters of the Ocean
+
+Visual assets (real photographs and labelled scientific figures; commercially reusable; source files retained unaltered, edits are cropping, sizing, photo panel arrangements, mild motion reframing and adding educational captions; no synthetic wildlife).
+• Beroe abyssicola (collected specimen): Allen Collins, NOAA Fisheries National Systematic Laboratory and Smithsonian National Museum of Natural History. NOAA Ocean Exploration, Exploring Pelagic Biodiversity of the Gulf of Alaska and the Impact of its Seamounts. Public domain per NOAA Ocean Exploration policy (no special copyright notice); also confirmed on Wikimedia Commons.
+  https://oceanexplorer.noaa.gov/multimedia/explorations-24skq-ak-seamounts-gallery-media-beroe/
+  https://commons.wikimedia.org/wiki/File:Beroe_abyssicola_GoK.jpg
+• Beroe ovata (separate species, labelled): Robert Aguilar, Smithsonian Environmental Research Center / SERC Photos. CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+  https://commons.wikimedia.org/wiki/File:Beroe_ovata_(I0855)_(15311747649).jpg
+• Arrow worm (Chaetognatha; species not determined by NOAA): NOAA Ocean Exploration, 2026 American Samoa ROV + Mapping Exploration. Public domain.
+  https://oceanexplorer.noaa.gov/multimedia/arrow-worm/
+• Sagitta sp. head microscope photograph: Otto Larink, PlanktonNet, Heligoland, North Sea. CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
+  https://commons.wikimedia.org/wiki/File:Sagitta_sp_head.jpg
+• Arrow worm photographs and scientific plate: Figures 3 and 4 from Choo S, Jeong M-K, Soh HY (2022), "Taxonomic reassessment of chaetognaths (Chaetognatha, Sagittoidea, Aphragmophora) from Korean waters," ZooKeys 1106: 165–211. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+  https://doi.org/10.3897/zookeys.1106.80184
+• Fire belt jelly, Marrus orthocanna: Kevin Raskoff, Monterey Peninsula College, NOAA Photo, retouched/cropped by Commons user Citron before our framing. Public domain NOAA asset as documented by Wikimedia Commons.
+  https://commons.wikimedia.org/wiki/File:Marrus_orthocanna.jpg
+• Fire belt jelly, ROV image: NOAA Ocean Exploration, Seascape Alaska. Public domain, no special copyright notice; image at 700 m.
+  https://oceanexplorer.noaa.gov/multimedia/okeanos-explorations-seascape-alaska-ex2304-gallery-media-dive01-siphonophore/
+NOAA Ocean Exploration reuse guidance: https://oceanexplorer.noaa.gov/faqs/
+
+Fact-check and references
+• NOAA Ocean Exploration Beroe abyssicola specimen page (above) and MBARI species profile https://www.mbari.org/animal/abyssal-comb-jelly/ (not a media source).
+• Tamm SL (1988), Calcium activation of macrocilia in the ctenophore Beroë. J Comp Physiol A. https://pubmed.ncbi.nlm.nih.gov/2455043/
+• Neural system and receptor diversity in the ctenophore Beroe abyssicola (2019). https://pubmed.ncbi.nlm.nih.gov/30632608/
+• Vannier et al., Early Cambrian origin of modern food webs: evidence from predator arrow worms (2007). https://pmc.ncbi.nlm.nih.gov/articles/PMC2197202/
+• Choo et al. (2022), ZooKeys https://pmc.ncbi.nlm.nih.gov/articles/PMC9848744/
+• Damian-Serrano et al., The Evolutionary History of Siphonophore Tentilla: Novelties, Convergence, and Integration (2021) https://pmc.ncbi.nlm.nih.gov/articles/PMC8331849/
+• Damian-Serrano et al., The evolution of siphonophore tentilla for specialized prey capture in the open ocean (2021) https://pmc.ncbi.nlm.nih.gov/articles/PMC7923536/
+• Aquarium of the Pacific, Pelagic Siphonophore (Marrus orthocanna), documents feeding polyps and qualified diet https://www.aquariumofpacific.org/onlinelearningcenter/species/pelagic_siphonophore
+• WoRMS taxonomic authority: https://www.marinespecies.org/aphia.php?id=135494&p=taxdetails (accepted spelling Marrus orthocanna)
+• The blue shimmer on the abyssal comb jelly image is not described as bioluminescence; light can scatter from comb rows. No actual feeding event is claimed to be shown in any image. The visuals illustrate the described animal or anatomy, and other species are clearly distinguished.
+
+Editorial production: Orbit Shorts / Jumation. Silent visual master, no newly generated audio or music. Separate editable narration script and caption SRT supplied.

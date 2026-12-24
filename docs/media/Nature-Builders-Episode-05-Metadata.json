@@ -1,0 +1,38 @@
+{
+  "title": "Fish That Build: Three Underwater Architects",
+  "description": "Three-spined sticklebacks glue plant nests with spiggin; Mchenga conophoros cichlids build sand castles for courtship; red grouper excavate habitat for other marine species. Real field images, laboratory footage and labeled scientific reconstructions. Silent visual edition.",
+  "series": "builders",
+  "number": 5,
+  "duration": 105,
+  "audio": "none",
+  "species": [
+    "Gasterosteus aculeatus",
+    "Mchenga conophoros",
+    "Epinephelus morio"
+  ],
+  "sources": [
+    "https://doi.org/10.1002/ece3.1016",
+    "https://pweb.cc.sophia.ac.jp/kawaguchi/fish/stickleback_en.html",
+    "https://doi.org/10.1186/s40851-026-00263-w",
+    "https://doi.org/10.3389/fevo.2015.00018",
+    "https://doi.org/10.1038/s41598-020-77549-2",
+    "https://doi.org/10.1038/s41467-023-40331-9",
+    "https://benthamopenarchives.com/abstract.php?ArticleCode=TOFISHSJ-3-1",
+    "https://archive.oceanexplorer.noaa.gov/explorations/14pulleyridge/logs/august18/august18.html",
+    "https://www.fisheries.noaa.gov/species/red-grouper"
+  ],
+  "hashtags": [
+    "#NaturesEngineers",
+    "#Fish",
+    "#Wildlife",
+    "#Underwater",
+    "#YouTubeShorts"
+  ],
+  "files": [
+    "Nature-Builders-Episode-05.mp4",
+    "Nature-Builders-Episode-05-Thumbnail.jpg",
+    "Nature-Builders-Episode-05.srt",
+    "Nature-Builders-Episode-05-Credits.txt",
+    "Nature-Builders-Episode-05-Narration.txt"
+  ]
+}

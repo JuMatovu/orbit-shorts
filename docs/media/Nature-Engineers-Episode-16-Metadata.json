@@ -1,0 +1,10 @@
+{
+  "number": 16,
+  "series": "engineers",
+  "title": "Three Tiny Freshwater Hunters",
+  "description": "A water scorpion with a breathing snorkel, an aquatic hellgrammite with powerful jaws and anchoring hooks, and a nearly transparent phantom midge documented contacting prey in about 14 milliseconds. Three remarkable real freshwater insect hunters, including authentic high-speed microscopy footage and clearly labeled scientific models. Silent, captioned edition.",
+  "species": ["Nepa cinerea", "Corydalus cornutus (larva, with adult stage shown)", "Chaoborus obscuripes (larva)"],
+  "sources": ["https://collections.hampshireculture.org.uk/object/insect-hemiptera-water-scorpion", "https://ask.ifas.ufl.edu/publication/IN987", "https://biokids.umich.edu/critters/Corydalus_cornutus/index.html", "https://doi.org/10.1371/journal.pone.0214013"],
+  "hashtags": ["#NaturesEngineers", "#FreshwaterWildlife", "#InsectFacts", "#WaterScorpion", "#Hellgrammite", "#PhantomMidge", "#YouTubeShorts"],
+  "media": {"duration":105,"width":1080,"height":1920,"fps":60,"audio":"silent; no audio generated", "license":"CC BY-SA 4.0 (adapted video and thumbnail)"}
+}

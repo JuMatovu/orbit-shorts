@@ -1,0 +1,84 @@
+1
+00:00:00,000 --> 00:00:05,000
+These three tiny mammals hunt in ways that sound almost impossible.
+
+2
+00:00:05,000 --> 00:00:10,000
+The American water shrew dives for prey, often in darkness.
+
+3
+00:00:10,000 --> 00:00:15,000
+Its whiskers detect the tiny water movements made by escaping prey.
+
+4
+00:00:15,000 --> 00:00:20,000
+In experiments, it attacked water movements in as little as 20 milliseconds.
+
+5
+00:00:20,000 --> 00:00:25,000
+Underwater, the shrew releases a tiny air bubble against an object.
+
+6
+00:00:25,000 --> 00:00:30,000
+It draws that bubble back into its nose to sample the scent.
+
+7
+00:00:30,000 --> 00:00:35,000
+It can even distinguish a model fish from other shapes with its whiskers.
+
+8
+00:00:35,000 --> 00:00:40,000
+Movement, shape and smell help this predator find food without relying on sight.
+
+9
+00:00:40,000 --> 00:00:45,000
+The pallid bat hunts many of its meals right on the ground.
+
+10
+00:00:45,000 --> 00:00:50,000
+It uses faint sounds from moving insects to locate prey in the dark.
+
+11
+00:00:50,000 --> 00:00:55,000
+One of its prey animals is the venomous Arizona bark scorpion.
+
+12
+00:00:55,000 --> 00:01:00,000
+Researchers filmed bats attacking these scorpions in a laboratory.
+
+13
+00:01:00,000 --> 00:01:05,000
+Scorpions stung the bats, but the researchers saw no reaction to the venom during those hunts.
+
+14
+00:01:05,000 --> 00:01:10,000
+Experiments found strong resistance in tested bats, not necessarily every individual.
+
+15
+00:01:10,000 --> 00:01:15,000
+The southern grasshopper mouse is a hunter of insects and scorpions.
+
+16
+00:01:15,000 --> 00:01:20,000
+A bark scorpion’s painful sting is a poor deterrent for this little predator.
+
+17
+00:01:20,000 --> 00:01:25,000
+The venom normally activates pain-sensing nerves in many mammals.
+
+18
+00:01:25,000 --> 00:01:30,000
+In this mouse, a modified sodium channel can block the venom-induced pain signal.
+
+19
+00:01:30,000 --> 00:01:35,000
+The mouse still needs other pain signals to detect injuries.
+
+20
+00:01:35,000 --> 00:01:40,000
+In feeding studies, it could briefly groom after a sting, then continue hunting.
+
+21
+00:01:40,000 --> 00:01:45,000
+A bubble-sniffing shrew, a venom-resistant bat, or a mouse with an unusual pain defense?
+

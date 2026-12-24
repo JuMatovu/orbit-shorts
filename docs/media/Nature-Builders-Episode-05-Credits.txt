@@ -1,0 +1,119 @@
+NATURE’S ENGINEERS — STRUCTURES EPISODE 05
+
+Fish That Build: Three Underwater Architects
+
+105-second silent captioned documentary. No synthesized audio, music or TTS. Real field photographs, laboratory footage, and clearly labeled scientific diagrams/depth reconstructions. Actual structures shown: stickleback nesting sites; Mchenga conophoros wild and lab sand castles; red grouper excavations at Pulley Ridge. Aquarium plant in Video S1 is artificial, not claimed to be the nest material. NOAA mission images show actual excavation sites; photos outside those sites are only species examples.
+
+FACTUAL REFERENCES
+
+Seear et al., 2014: Flow-mediated plasticity in the expression of stickleback nesting glue genes: https://doi.org/10.1002/ece3.1016
+
+Sophia University: Nest-building of stickleback, three-spined sticklebacks use spiggin produced in kidneys and males guard eggs: https://pweb.cc.sophia.ac.jp/kawaguchi/fish/stickleback_en.html
+
+Smith, Spence, Szczerkowska-Majchrzak et al., 2026: Nest architecture and male aggression drive sexual isolation between three-spined stickleback ecotypes; Video S1: https://doi.org/10.1186/s40851-026-00263-w
+
+York, Patil, Hulsey, Anoruo, Streelman & Fernald 2015, Evolution of bower building in Lake Malawi cichlid fish: https://doi.org/10.3389/fevo.2015.00018
+
+Johnson et al. 2020, Automated measurement of long-term bower behaviors in Lake Malawi cichlids using depth sensing and action recognition: https://doi.org/10.1038/s41598-020-77549-2
+
+Johnson et al. 2023, Cellular profiling of a recently-evolved social behavior in cichlid fishes: https://doi.org/10.1038/s41467-023-40331-9
+
+Coleman et al. 2010, Benthic Habitat Modification through Excavation by Red Grouper: https://benthamopenarchives.com/abstract.php?ArticleCode=TOFISHSJ-3-1
+
+Felicia Coleman, NOAA Coral Ecosystem Connectivity 2014, Red Grouper on the Edge: Engineering Habitat on Pulley Ridge: https://archive.oceanexplorer.noaa.gov/explorations/14pulleyridge/logs/august18/august18.html
+
+NOAA Fisheries: Red Grouper: https://www.fisheries.noaa.gov/species/red-grouper
+
+ASSET CREDITS — photographs/videos cropped, scaled, adapted with motion/captions; original figure colors preserved.
+
+cichlid-depth (Mchenga conophoros) — Johnson et al. (2020), Fig. 3E/F — https://creativecommons.org/licenses/by/4.0/
+Source page: https://www.nature.com/articles/s41598-020-77549-2
+Original: https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-020-77549-2/MediaObjects/41598_2020_77549_Fig3_HTML.png
+Used: 55s–60s
+Cropped Figure 3 E & F, only M. conophoros. Vertical scale amplified in original; color bar retained.
+
+cichlid-field (Mchenga conophoros) — Ad Konings; Johnson et al. (2023), Fig. 1A — https://creativecommons.org/licenses/by/4.0/
+Source page: https://www.nature.com/articles/s41467-023-40331-9
+Original: https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-023-40331-9/MediaObjects/41467_2023_40331_Fig1_HTML.png
+Used: 40s–45s, 60s–65s and thumbnail
+Cropped explicitly identified photographic panel from figure 1; field image vs lab image labeled.
+
+cichlid-fish (Mchenga conophoros) — York et al. (2015), Fig. 2 — https://creativecommons.org/licenses/by/4.0/
+Source page: https://doi.org/10.3389/fevo.2015.00018
+Original: https://www.frontiersin.org/files/Articles/125841/xml-images/fevo-03-00018-g0002.webp
+Used: 35s–40s
+Cropped left panel only, representing exact species M. conophoros. Diagram not a wildlife photograph.
+
+cichlid-lab (Mchenga conophoros) — Johnson et al. (2023), Fig. 1B — https://creativecommons.org/licenses/by/4.0/
+Source page: https://www.nature.com/articles/s41467-023-40331-9
+Original: https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41467-023-40331-9/MediaObjects/41467_2023_40331_Fig1_HTML.png
+Used: 50s–55s, 95s–100s
+Cropped explicitly identified photographic panel from figure 1; field image vs lab image labeled.
+
+cichlid-plan (Mchenga conophoros) — York et al. (2015), Fig. 2 — https://creativecommons.org/licenses/by/4.0/
+Source page: https://doi.org/10.3389/fevo.2015.00018
+Original: https://www.frontiersin.org/files/Articles/125841/xml-images/fevo-03-00018-g0002.webp
+Used: 45s–50s
+Cropped left panel only, representing exact species M. conophoros. Diagram not a wildlife photograph.
+
+grouper00 (Epinephelus morio) — (c) Pauline Walsh Jacobson, some rights reserved (CC BY) — https://creativecommons.org/licenses/by/4.0/
+Source page: https://www.inaturalist.org/observations/198077219; photo https://www.inaturalist.org/photos/349032317
+Original: https://inaturalist-open-data.s3.amazonaws.com/photos/349032317/original.jpg
+Used: 65s–70s
+
+grouper12 (Epinephelus morio) — (c) Robert Webster, some rights reserved (CC BY-SA) — https://creativecommons.org/licenses/by-sa/4.0/
+Source page: https://www.inaturalist.org/observations/39236128; photo https://www.inaturalist.org/photos/62223123
+Original: https://inaturalist-open-data.s3.amazonaws.com/photos/62223123/original.jpg
+Used: 75s–80s
+
+grouper15 (Epinephelus morio) — (c) Robin White, some rights reserved (CC BY) — https://creativecommons.org/licenses/by/4.0/
+Source page: https://www.inaturalist.org/observations/135944534; photo https://www.inaturalist.org/photos/231941665
+Original: https://inaturalist-open-data.s3.amazonaws.com/photos/231941665/original.jpg
+Used: 85s–90s
+
+noaa-lotsfish (Epinephelus morio) — NOAA Ocean Exploration / Coral Ecosystem Connectivity 2014 — US NOAA public information; public domain or freely distributed with requested attribution
+Source page: https://archive.oceanexplorer.noaa.gov/explorations/14pulleyridge/logs/august18/august18.html
+Original: https://archive.oceanexplorer.noaa.gov/explorations/14pulleyridge/logs/august18/media/pr_818_lotsfishes_hires.jpg
+Used: 0s–5s, 70s–75s, 90s–95s and thumbnail
+NOAA public-use mission photograph. Public information unless otherwise marked; credit to NOAA and expedition. No privately credited Don DeMaria photo used.
+
+noaa-pit (Epinephelus morio) — NOAA Ocean Exploration / Coral Ecosystem Connectivity 2014 — US NOAA public information; public domain or freely distributed with requested attribution
+Source page: https://archive.oceanexplorer.noaa.gov/explorations/14pulleyridge/logs/august18/august18.html
+Original: https://archive.oceanexplorer.noaa.gov/explorations/14pulleyridge/logs/august18/media/pr_818_groupersmall_hires.jpg
+Used: 80s–85s, 100s–105s
+NOAA public-use mission photograph. Public information unless otherwise marked; credit to NOAA and expedition. No privately credited Don DeMaria photo used.
+
+stickle-lab (Gasterosteus aculeatus) — Smith et al. (2026), Supplementary Video S1 — https://creativecommons.org/licenses/by/4.0/
+Source page: https://doi.org/10.1186/s40851-026-00263-w
+Original: https://media.springernature.com/original/springer-static/esm/art%3A10.1186%2Fs40851-026-00263-w/MediaObjects/40851_2026_263_MOESM2_ESM.zip
+Used: 25s–30s
+Video S1, source footage excerpt 6s–11s; audio omitted. Male courting and leading female to nest built atop artificial aquarium plant. Copyright authors, CC BY 4.0.
+
+stickle-nest04 (Gasterosteus aculeatus) — (c) Michelle S. Koo, some rights reserved (CC BY) — https://creativecommons.org/licenses/by/4.0/
+Source page: https://www.inaturalist.org/observations/2697950; photo https://www.inaturalist.org/photos/3036939
+Original: https://inaturalist-open-data.s3.amazonaws.com/photos/3036939/original.JPG
+Used: 10s–15s
+
+stickle-nest05 (Gasterosteus aculeatus) — (c) ikelman, some rights reserved (CC BY) — https://creativecommons.org/licenses/by/4.0/
+Source page: https://www.inaturalist.org/observations/216633390; photo https://www.inaturalist.org/photos/383142563
+Original: https://inaturalist-open-data.s3.amazonaws.com/photos/383142563/original.jpeg
+Used: 15s–20s
+
+stickle-nest08 (Gasterosteus aculeatus) — (c) ikelman, some rights reserved (CC BY) — https://creativecommons.org/licenses/by/4.0/
+Source page: https://www.inaturalist.org/observations/216633390; photo https://www.inaturalist.org/photos/383142743
+Original: https://inaturalist-open-data.s3.amazonaws.com/photos/383142743/original.jpeg
+Used: 30s–35s
+
+stickle-nest14 (Gasterosteus aculeatus) — (c) Nicola Crockford, some rights reserved (CC BY) — https://creativecommons.org/licenses/by/4.0/
+Source page: https://www.inaturalist.org/observations/214870730; photo https://www.inaturalist.org/photos/379836088
+Original: https://inaturalist-open-data.s3.amazonaws.com/photos/379836088/original.jpeg
+Used: 20s–25s
+
+stickle-nest15 (Gasterosteus aculeatus) — (c) Nicola Crockford, some rights reserved (CC BY) — https://creativecommons.org/licenses/by/4.0/
+Source page: https://www.inaturalist.org/observations/214870730; photo https://www.inaturalist.org/photos/379836084
+Original: https://inaturalist-open-data.s3.amazonaws.com/photos/379836084/original.jpeg
+Used: 5s–10s and thumbnail
+
+Typeface: Barlow Condensed and Inter (SIL Open Font License).
+
+Adapted CC BY-SA imagery is offered under the same CC BY-SA 4.0 license for that adapted image. Other assets retain their respective licenses.

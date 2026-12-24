@@ -1,0 +1,83 @@
+1
+00:00:00,000 --> 00:00:05,000
+Ants tend colonies, recognize partners and respond to another insect’s alarm.
+
+2
+00:00:05,000 --> 00:00:10,000
+Norway maple aphids, Periphyllus lyropictus, attract ants to their sugary waste.
+
+3
+00:00:10,000 --> 00:00:15,000
+Here, a black garden ant, identified as Lasius niger, attends the aphid colony.
+
+4
+00:00:15,000 --> 00:00:20,000
+Aphids feed on plant sap. Ants collect the surplus sugars they excrete as honeydew.
+
+5
+00:00:20,000 --> 00:00:25,000
+Many aphid-tending ants defend their food source against predators. But protection varies by species.
+
+6
+00:00:25,000 --> 00:00:30,000
+In a black bean aphid experiment, garden ants deterred ladybirds, but common red ants did not.
+
+7
+00:00:30,000 --> 00:00:35,000
+Ants can gain food while aphids gain protection. The outcome depends on which species meet.
+
+8
+00:00:35,000 --> 00:00:40,000
+The Japanese oakblue butterfly has a caterpillar that supplies rewards to visiting ants.
+
+9
+00:00:40,000 --> 00:00:45,000
+Larvae of Narathura japonica secrete food from a specialized organ on their backs.
+
+10
+00:00:45,000 --> 00:00:50,000
+Experiments found that Pristomyrmex punctatus ants learn to associate the larva’s odour with food.
+
+11
+00:00:50,000 --> 00:00:55,000
+Previously rewarded ants tended the caterpillar more, even when its reward organ was temporarily blocked.
+
+12
+00:00:55,000 --> 00:01:00,000
+A later experiment found that consuming caterpillar secretions reduced the ants’ movement.
+
+13
+00:01:00,000 --> 00:01:05,000
+Researchers measured lower dopamine levels in ants that consumed the secretions.
+
+14
+00:01:05,000 --> 00:01:10,000
+The caterpillar benefits. If the ants get no net nutritional benefit, the relationship could be parasitic.
+
+15
+00:01:10,000 --> 00:01:15,000
+The aster treehopper, Publilia concava, also trades honeydew for protection from ants.
+
+16
+00:01:15,000 --> 00:01:20,000
+Treehopper attendants can patrol the host plant and help keep predators away.
+
+17
+00:01:20,000 --> 00:01:25,000
+When a ladybeetle threatens a treehopper, it may release tiny vibrations through the plant.
+
+18
+00:01:25,000 --> 00:01:30,000
+In an experiment, playing the recorded alarm made ant patrols more active.
+
+19
+00:01:30,000 --> 00:01:35,000
+In the same field experiment, the odds of ants finding a ladybeetle rose 2.7-fold versus silence.
+
+20
+00:01:35,000 --> 00:01:40,000
+Aphids exchange honeydew, caterpillars signal chemically, and treehoppers send vibrational alarms.
+
+21
+00:01:40,000 --> 00:01:45,000
+In nature, cooperation can be conditional. Which ant partnership amazed you most?

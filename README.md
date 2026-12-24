@@ -1,6 +1,6 @@
 # Orbit Shorts
 
-133 original videos and 505 source assets archived in 7 volumes. [Open the catalog](https://jumatovu.github.io/orbit-shorts/).
+151 original videos and 613 source assets archived in 8 volumes. [Open the catalog](https://jumatovu.github.io/orbit-shorts/).
 
 - [orbit-shorts-archive-01](https://github.com/JuMatovu/orbit-shorts-archive-01) — 19 videos, [ZIP](https://github.com/JuMatovu/orbit-shorts-archive-01/releases/download/archive-v1/Orbit-Shorts-Archive-01.zip)
 - [orbit-shorts-archive-02](https://github.com/JuMatovu/orbit-shorts-archive-02) — 23 videos, [ZIP](https://github.com/JuMatovu/orbit-shorts-archive-02/releases/download/archive-v1/Orbit-Shorts-Archive-02.zip)
@@ -9,5 +9,6 @@
 - [orbit-shorts-archive-05](https://github.com/JuMatovu/orbit-shorts-archive-05) — 23 videos, [ZIP](https://github.com/JuMatovu/orbit-shorts-archive-05/releases/download/archive-v1/Orbit-Shorts-Archive-05.zip)
 - [orbit-shorts-archive-06](https://github.com/JuMatovu/orbit-shorts-archive-06) — 11 videos, [ZIP](https://github.com/JuMatovu/orbit-shorts-archive-06/releases/download/archive-v1/Orbit-Shorts-Archive-06.zip)
 - [orbit-shorts-archive-07](https://github.com/JuMatovu/orbit-shorts-archive-07) — 12 videos, [ZIP](https://github.com/JuMatovu/orbit-shorts-archive-07/releases/download/archive-v1/Orbit-Shorts-Archive-07.zip)
+- [orbit-shorts-archive-08](https://github.com/JuMatovu/orbit-shorts-archive-08) — 18 videos, [ZIP](https://github.com/JuMatovu/orbit-shorts-archive-08/releases/download/archive-v1/Orbit-Shorts-Archive-08.zip)
 
 See docs/manifest.json and docs/SHA256SUMS.txt for exact file inventory.

@@ -1,0 +1,30 @@
+{
+  "title": "Impossible Bird Nests",
+  "description": "A Eurasian penduline tit weaves a hanging pouch, Montezuma oropendolas build whole colonies of long hanging nests, and long-tailed tits use moss, spider silk, lichen and tiny feathers to build flexible domes. Real licensed wildlife and nest photographs, silent captions with future narration script. This video and thumbnail are licensed CC BY-SA 4.0.",
+  "series": "builders",
+  "number": 2,
+  "species": [
+    "Eurasian penduline tit (Remiz pendulinus)",
+    "Montezuma oropendola (Psarocolius montezuma)",
+    "Long-tailed tit (Aegithalos caudatus)"
+  ],
+  "duration": 105,
+  "audio": "none",
+  "license": "CC BY-SA 4.0",
+  "hashtags": [
+    "#NaturesEngineers",
+    "#BirdNests",
+    "#Wildlife",
+    "#AnimalFacts",
+    "#YouTubeShorts"
+  ],
+  "sources": [
+    "https://www.muzeummost.cz/en/detail/nest-of-the-penduline-tit",
+    "https://doi.org/10.1093/beheco/ari080",
+    "https://academy.allaboutbirds.org/the-montezuma-oropendolas-hanging-nest/",
+    "https://sora.unm.edu/sites/default/files/journals/condor/v096n03/p0722-p0733.pdf",
+    "https://eprints.gla.ac.uk/4361/",
+    "https://doi.org/10.1111/j.0269-8463.2004.00883.x",
+    "https://www.woodlandtrust.org.uk/trees-woods-and-wildlife/animals/birds/long-tailed-tit"
+  ]
+}

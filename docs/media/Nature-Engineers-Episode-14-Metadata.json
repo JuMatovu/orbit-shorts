@@ -1,0 +1,32 @@
+{
+  "title": "Tiny Hunters, Big Surprises",
+  "description": "The American water shrew sniffs while submerged, the pallid bat can resist venom from bark scorpions, and the southern grasshopper mouse uses unusual pain-signal biology to hunt venomous prey. Real research images and footage; captioned visual edition (no audio).",
+  "series": "engineers",
+  "number": 14,
+  "species": [
+    "American water shrew (Sorex palustris, as identified in cited study)",
+    "Pallid bat (Antrozous pallidus)",
+    "Southern grasshopper mouse (Onychomys torridus)"
+  ],
+  "duration": 105,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "audio": "none; narration script included",
+  "sources": [
+    "https://doi.org/10.1038/4441024a",
+    "https://doi.org/10.1073/pnas.0709534104",
+    "https://doi.org/10.1371/journal.pone.0065975",
+    "https://doi.org/10.1371/journal.pone.0183215",
+    "https://doi.org/10.1126/science.1236451",
+    "https://www.batcon.org/bat/antrozous-pallidus-2/"
+  ],
+  "hashtags": [
+    "#NaturesEngineers",
+    "#AnimalFacts",
+    "#WaterShrew",
+    "#PallidBat",
+    "#GrasshopperMouse",
+    "#YouTubeShorts"
+  ]
+}

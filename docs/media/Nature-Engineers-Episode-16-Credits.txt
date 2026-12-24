@@ -1,0 +1,82 @@
+NATURE'S ENGINEERS — EPISODE 16
+Three freshwater hunters: water scorpion, hellgrammite, phantom midge
+105-second silent-captioned documentary edition (no generated narration, music, sound effects or audio stream).
+All media is authentic wildlife photography, footage, or a clearly labeled scientific model. The wildlife shown need not be the individual observed in any cited study. The thumbnail and introduction/outro are composites of three separate real sources. The Nepa field footage is a surface observation, not a recording of a capture event. The phantom midge footage documents an actual predation trial and is visibly labeled slow motion.
+
+Adapted video and thumbnail are licensed CC BY-SA 4.0 International, compatible with the CC BY-SA 3.0 source footage. https://creativecommons.org/licenses/by-sa/4.0/
+Source licenses and author rights remain as identified below. Changes: excerpts, audio omitted, crops, scale, animated photographic pan/zoom, formatting, titles and captions. No endorsement implied.
+
+VISUAL SOURCES & TIME CODES
+
+00:00–00:05, 01:35–01:45, and thumbnail: montage of Pristurus' Nepa cinerea footage, Tayton Alvis' live hellgrammite photo, and still frame of Kruppert et al. phantom midge high-speed footage. Individual sources below.
+
+00:05–00:10, 00:25–00:35 — Pristurus, "Nepa cinerea - 2013-08-29.webm", Wollenberg, Germany. Original wild animal video.
+https://commons.wikimedia.org/wiki/File:Nepa_cinerea_-_2013-08-29.webm
+CC BY-SA 3.0 Unported: https://creativecommons.org/licenses/by-sa/3.0/
+
+00:10–00:15 — Kazimieras Martinaitis, "Nepa cinerea", research-grade iNaturalist observation 64512068, photo 103729553.
+https://www.inaturalist.org/observations/64512068
+https://www.inaturalist.org/photos/103729553
+CC BY 4.0 International: https://creativecommons.org/licenses/by/4.0/
+
+00:15–00:20 — Nicholas Moray Williams, "Nepa cinerea", research-grade iNaturalist observation 353824744, photo 645528294.
+https://www.inaturalist.org/observations/353824744
+https://www.inaturalist.org/photos/645528294
+CC BY 4.0 International: https://creativecommons.org/licenses/by/4.0/
+
+00:20–00:25 — Ruben Ciantia, "Nepa cinerea", research-grade iNaturalist observation 61609919, photo 98602016.
+https://www.inaturalist.org/observations/61609919
+https://www.inaturalist.org/photos/98602016
+CC BY 4.0 International: https://creativecommons.org/licenses/by/4.0/
+
+00:35–00:40 — Tayton Alvis, "Corydalus cornutus", research-grade iNaturalist observation 395548586, photo 725291839.
+https://www.inaturalist.org/observations/395548586
+https://www.inaturalist.org/photos/725291839
+CC BY 4.0 International: https://creativecommons.org/licenses/by/4.0/
+
+00:40–00:45 — Heatherelle, "Corydalus cornutus", research-grade iNaturalist observation 393921853, photo 722090003.
+https://www.inaturalist.org/observations/393921853
+https://www.inaturalist.org/photos/722090003
+CC BY 4.0 International: https://creativecommons.org/licenses/by/4.0/
+
+00:45–00:50 — Melissa Meadows, "Corydalus cornutus", research-grade iNaturalist observation 408175012, photo 750247479.
+https://www.inaturalist.org/observations/408175012
+https://www.inaturalist.org/photos/750247479
+CC BY 4.0 International: https://creativecommons.org/licenses/by/4.0/
+
+00:50–00:55 — DiegoH, "Corydalus cornutus", research-grade iNaturalist observation 393918097, photo 722084764.
+https://www.inaturalist.org/observations/393918097
+https://www.inaturalist.org/photos/722084764
+CC BY 4.0 International: https://creativecommons.org/licenses/by/4.0/
+
+00:55–01:00 — Skye McDavid, "Corydalus cornutus larva.jpg", Bruce Museum photographed specimen.
+https://commons.wikimedia.org/wiki/File:Corydalus_cornutus_larva.jpg
+CC BY 4.0 International: https://creativecommons.org/licenses/by/4.0/
+
+01:00–01:05 — Whitney Cranshaw, Colorado State University / Bugwood.org, "Corydalus cornutus 5000010.jpg", adult female photographed in Oklahoma (2006).
+https://commons.wikimedia.org/wiki/File:Corydalus_cornutus_5000010.jpg
+Original: https://www.insectimages.org/browse/detail.cfm?imgnum=5000010
+CC BY 3.0 United States: https://creativecommons.org/licenses/by/3.0/us/
+
+01:05–01:15 & 01:25–01:35 — Sebastian Kruppert, Lisa Deussen, Linda C. Weiss, Martin Horstmann, Jonas O. Wolff, Thomas Kleinteich, Stanislav N. Gorb, Ralph Tollrian (2019). "S1 Movie. High-speed footage of a Chaoborus larva attacking a defended daphniid." Actual prey capture at 8000 fps, replayed slow-motion as published with selected excerpts. Chaoborus obscuripes and Daphnia pulex.
+https://doi.org/10.1371/journal.pone.0214013.s003
+CC BY 4.0 International: https://creativecommons.org/licenses/by/4.0/
+
+01:15–01:20 — Kruppert et al. (2019), "S2 Movie. Animation of the opening catching basket of Chaoborus larvae based on micro-CT data and high-speed footage." Labeled scientific reconstruction, not an animal photograph.
+https://doi.org/10.1371/journal.pone.0214013.s004
+CC BY 4.0 International: https://creativecommons.org/licenses/by/4.0/
+
+01:20–01:25 — Kruppert et al. (2019), Figure 6, micro-CT surface model of head capsule of Chaoborus obscuripes with catching basket closed/open.
+https://doi.org/10.1371/journal.pone.0214013.g006
+CC BY 4.0 International: https://creativecommons.org/licenses/by/4.0/
+
+SCIENTIFIC REFERENCES
+1. Hampshire Cultural Trust collections, "Insect / Hemiptera / Water scorpion." Nepa cinerea identification, respiratory tube, prey, grasping legs and piercing mouthparts.
+https://collections.hampshireculture.org.uk/object/insect-hemiptera-water-scorpion
+2. University of Florida/IFAS Featured Creatures, "Eastern Dobsonfly (Adult), Hellgrammite (Larva) Corydalus cornutus (Linnaeus)." Larval morphology, predation on stream invertebrates, anatomy and life history.
+https://ask.ifas.ufl.edu/publication/IN987
+3. University of Michigan BioKIDS, "Corydalus cornutus." Feeding ecology.
+https://biokids.umich.edu/critters/Corydalus_cornutus/index.html
+4. Kruppert S, Deussen L, Weiss LC, Horstmann M, Wolff JO, Kleinteich T, Gorb SN, Tollrian R (2019). Zooplankters' nightmare: The fast and efficient catching basket of larval phantom midges (Diptera: Chaoborus). PLOS ONE 14(3): e0214013.
+https://doi.org/10.1371/journal.pone.0214013
+The study reports mean contact about 13.87 milliseconds (10 analyzed strikes), not total feeding duration. Bristles spread to form a basket; head bends back toward body to retain prey. 

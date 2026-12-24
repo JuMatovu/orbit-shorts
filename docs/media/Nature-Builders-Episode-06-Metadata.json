@@ -1,0 +1,33 @@
+{
+  "title": "Three Secret Homes",
+  "description": "A little brown mudbug builds a chimney of mud, a bare-nosed wombat excavates a complex tunnel system, and African social spiders weave a communal silk fortress. Real licensed wildlife and structure photographs with labelled conceptual diagrams; silent captions and a future narration script. This video and thumbnail are licensed CC BY-SA 4.0.",
+  "series": "builders",
+  "number": 6,
+  "species": [
+    "Little brown mudbug (Lacunicambarus thomai, formerly Cambarus thomai)",
+    "Bare-nosed wombat (Vombatus ursinus)",
+    "African social spider (Stegodyphus dumicola)"
+  ],
+  "duration": 105,
+  "audio": "none",
+  "license": "CC BY-SA 4.0",
+  "hashtags": [
+    "#NaturesEngineers",
+    "#Wombats",
+    "#Crayfish",
+    "#SocialSpiders",
+    "#Wildlife",
+    "#YouTubeShorts"
+  ],
+  "sources": [
+    "https://doi.org/10.3897/zookeys.74.808",
+    "https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1134162",
+    "https://www.environment.nsw.gov.au/index.php/topics/animals-and-plants/native-animals/native-animal-facts/land-mammals/wombats/living-with-wombats",
+    "https://australian.museum/learn/animals/mammals/bare-nosed-wombat/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11130529/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11285166/",
+    "https://doi.org/10.1111/1365-2656.12534",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6769151/",
+    "https://doi.org/10.3390/insects13010030"
+  ]
+}

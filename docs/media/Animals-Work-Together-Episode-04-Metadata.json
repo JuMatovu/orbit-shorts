@@ -1,0 +1,16 @@
+{
+  "title": "Living Together: Three Unexpected Reef Homes",
+  "description": "Orange skunk anemonefish shelter among stinging tentacles, an emperor shrimp hitchhikes on sea cucumbers, and tiny Typton shrimp inhabit and feed on fire sponge tissue. Three close associations with different benefits and costs, using verified real wild photos, an aquarium photo and published scientific micrographs. Captioned silent visual documentary. #AnimalsThatWorkTogether #MarineLife #Symbiosis #AnimalFacts #YouTubeShorts",
+  "series": "partners",
+  "number": 4,
+  "species": ["Orange skunk anemonefish (Amphiprion sandaracinos) and Merten’s carpet anemone (Stichodactyla mertensii)", "Emperor shrimp (Zenopontonia rex) and feather-mouth sea cucumber (Synapta maculata)", "Sponge shrimp (Typton carneus) and fire sponge (Tedania klausi)"],
+  "duration_seconds": 105,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "audio": "silent",
+  "license": "CC BY-SA 4.0 International",
+  "narration_script": "Animals-Work-Together-Episode-04-Narration.txt",
+  "hashtags": ["#AnimalsThatWorkTogether", "#MarineLife", "#Symbiosis", "#AnimalFacts", "#YouTubeShorts"],
+  "sources": ["https://doi.org/10.1002/ece3.6769", "https://doi.org/10.1007/s00338-010-0713-3", "https://doi.org/10.1111/jfb.15772", "https://doi.org/10.1038/srep26486", "https://doi.org/10.5281/zenodo.14639470", "https://doi.org/10.1371/journal.pone.0021987"]
+}

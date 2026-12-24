@@ -1,0 +1,10 @@
+{
+ "number": 6,
+ "series": "partners",
+ "title": "Plants With Animal Allies",
+ "description": "Three astonishing animal–plant mutualisms: fierce ant guards protect East African whistling thorn acacias in return for food and shelter; western Joshua tree yucca moths actively pollinate flowers that feed their larvae; and Bornean pitcher plants offer woolly bats a roost in return for nutrients. Authentic wildlife photos, explanatory visuals, and scientifically sourced facts. Silent captioned edition.",
+ "species": ["Crematogaster mimosae and Vachellia drepanolobium", "Tegeticula synthetica and Yucca brevifolia", "Kerivoula hardwickii and Nepenthes hemsleyana"],
+ "sources": ["https://doi.org/10.1126/science.1151579", "https://research.fs.usda.gov/feis/species-reviews/yucspp", "https://doi.org/10.1098/rsbl.2010.1141", "https://pubmed.ncbi.nlm.nih.gov/26166777/", "https://doi.org/10.1038/s41598-017-13535-5"],
+ "hashtags": ["#AnimalsThatWorkTogether", "#Mutualism", "#Wildlife", "#YuccaMoth", "#PitcherPlant", "#YouTubeShorts"],
+ "media": {"duration":105,"width":1080,"height":1920,"fps":60,"audio":"silent; no audio generated","license":"CC BY-SA 4.0 (adapted video and thumbnail)"}
+}

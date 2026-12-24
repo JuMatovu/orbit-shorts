@@ -1,0 +1,16 @@
+{
+  "title": "Tiny Architects: Pots, Pipes and Leaf Rooms",
+  "description": "A heath potter wasp makes little clay vessels, an organ-pipe mud dauber constructs long mud tubes, and an alfalfa leafcutter bee crafts brood cells from leaves. See actual nests and scientific field photographs in a captioned silent visual documentary. #NaturesEngineers #AnimalFacts #Wildlife #Insects #YouTubeShorts",
+  "series": "builders",
+  "number": 3,
+  "species": ["Heath potter wasp (Eumenes coarctatus)", "Organ-pipe mud dauber (Trypoxylon politum)", "Alfalfa leafcutter bee (Megachile rotundata)"],
+  "duration_seconds": 105,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "audio": "silent",
+  "license": "CC BY-SA 4.0 International",
+  "narration_script": "Nature-Builders-Episode-03-Narration.txt",
+  "hashtags": ["#NaturesEngineers", "#AnimalFacts", "#Wildlife", "#Insects", "#YouTubeShorts"],
+  "sources": ["https://doi.org/10.3897/zookeys.1143.94951", "https://bwars.com/node/941", "https://accessibility.extension.msstate.edu/newsletters/bugs-eye-view/2022/organ-pipe-mud-dauber-vol-8-no-22", "https://doi.org/10.1371/journal.pone.0254651", "https://doi.org/10.3390/insects16060612", "https://www.ars.usda.gov/midwest-area/ames/plant-introduction-research/home/pollinators-at-pi/page-6/"]
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Impossible Deep-Sea Jaws",
+  "description": "Three rare deep-sea predators reveal astonishing mouth adaptations: the pelican eel’s water-engulfing pouch, the stoplight loosejaw’s floorless jaws and unusual red light, and Sloane’s viperfish’s fang-filled ambush. Captioned silent documentary with genuine specimen photographs, X-rays, historical scientific illustrations and NOAA in-situ photos. #NatureEngineers #DeepSea #AnimalFacts #Wildlife #YouTubeShorts",
+  "series": "engineers",
+  "number": 17,
+  "species": ["Pelican eel (Eurypharynx pelecanoides)", "Stoplight loosejaw (Malacosteus niger)", "Sloane’s viperfish (Chauliodus sloani)"],
+  "duration_seconds": 105,
+  "width": 1080,
+  "height": 1920,
+  "fps": 60,
+  "audio": "silent",
+  "narration_script": "Nature-Engineers-Episode-17-Narration.txt",
+  "hashtags": ["#NatureEngineers", "#DeepSea", "#AnimalFacts", "#Wildlife", "#YouTubeShorts"],
+  "sources": ["https://doi.org/10.1111/j.1463-6395.1989.tb01069.x", "https://nsuworks.nova.edu/occ_facarticles/523/", "https://academic.oup.com/biolinnean/article-abstract/106/1/224/2452573", "https://pmc.ncbi.nlm.nih.gov/articles/PMC12304439/", "https://www.whoi.edu/ocean-learning-hub/ocean-facts/sloanes-viperfish/", "https://www.whoi.edu/ocean-learning-hub/ocean-facts/stoplight-loosejaw/"]
+}

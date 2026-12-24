@@ -1,0 +1,125 @@
+ANIMALS THAT WORK TOGETHER — EPISODE 05
+
+Allies, With a Catch: Three Strange Animal Partnerships
+
+105-second silent captioned documentary. No voiceover, music or artificial wildlife audio generated. Photo montages show separate wildlife subjects unless explicitly labeled as a paired observation; photos do not depict the specific studies. Mites on some beetle photographs are not independently identified beyond visible mites; exact Poecilochirus carabi observations are explicitly credited. Red-billed oxpecker appears under Buphagus erythroryncha in iNaturalist; the 2020 research uses B. erythrorynchus. Red-billed oxpecker on white rhino is explicitly labeled as a separate host example, not a study black rhino. The 23%→100% and 27→61 m figures reflect reported detection rates and mean distances for human approaches in that field study, not a guarantee for every rhino.
+
+FACTUAL REFERENCES
+
+Sun & Kilner, 2020, eLife: Temperature stress induces mites to help their carrion beetle hosts by eliminating rival blowflies: https://elifesciences.org/articles/55649
+
+Sun & Kilner, 2019, Evolution Letters: Conflict within species determines the value of a mutualism between species: https://academic.oup.com/evlett/article/3/2/185/6697487
+
+Flower 2011, Proc. Royal Society B: Fork-tailed drongos use deceptive mimicked alarm calls to steal food: https://pmc.ncbi.nlm.nih.gov/articles/PMC3081750/
+
+Flower, Gribble & Ridley, 2014, Science: Deception by flexible alarm mimicry: https://pubmed.ncbi.nlm.nih.gov/24786078/
+
+Baigrie, Thompson & Flower, 2014, Proc. Royal Society B: Interspecific signalling between mutualists: https://pubmed.ncbi.nlm.nih.gov/25080343/
+
+Plotz & Linklater 2020, Current Biology: Oxpeckers Help Rhinos Evade Humans: https://doi.org/10.1016/j.cub.2020.03.015
+
+Victoria University research summary for Plotz and Linklater 2020: https://www.vu.edu.au/about-vu/news-events/news/black-rhinos-eavesdrop-on-alarm-calls-of-hitchhiking-oxpeckers-to-avoid-humans
+
+ASSET CREDITS — iNaturalist research-grade observations. Images cropped, resized and presented with motion/text.
+
+beetle-mite00 (Nicrophorus vespilloides) — (c) nevwright, some rights reserved (CC BY) — https://creativecommons.org/licenses/by/4.0/
+Observation: https://www.inaturalist.org/observations/32342039; photo https://www.inaturalist.org/photos/50715898
+Original: https://inaturalist-open-data.s3.amazonaws.com/photos/50715898/original.jpg
+Used: 10s–15s
+
+beetle-mite01 (Nicrophorus vespilloides) — (c) nevwright, some rights reserved (CC BY) — https://creativecommons.org/licenses/by/4.0/
+Observation: https://www.inaturalist.org/observations/32342039; photo https://www.inaturalist.org/photos/50716007
+Original: https://inaturalist-open-data.s3.amazonaws.com/photos/50716007/original.jpg
+Used: 0s–5s
+
+beetle-mite21 (Nicrophorus vespilloides) — (c) Alexander Pohle, some rights reserved (CC BY) — https://creativecommons.org/licenses/by/4.0/
+Observation: https://www.inaturalist.org/observations/312299648; photo https://www.inaturalist.org/photos/563832260
+Original: https://inaturalist-open-data.s3.amazonaws.com/photos/563832260/original.jpg
+Used: 25s–30s
+
+beetle-mite22 (Nicrophorus vespilloides) — (c) Alexander Pohle, some rights reserved (CC BY) — https://creativecommons.org/licenses/by/4.0/
+Observation: https://www.inaturalist.org/observations/312299648; photo https://www.inaturalist.org/photos/563832343
+Original: https://inaturalist-open-data.s3.amazonaws.com/photos/563832343/original.jpg
+Used: 5s–10s, 95s–100s and thumbnail
+
+blowfly01 (Calliphora vomitoria) — (c) Michael Knapp, some rights reserved (CC BY) — https://creativecommons.org/licenses/by/4.0/
+Observation: https://www.inaturalist.org/observations/233904226; photo https://www.inaturalist.org/photos/415750016
+Original: https://inaturalist-open-data.s3.amazonaws.com/photos/415750016/original.jpeg
+Used: 20s–25s
+
+drongo00 (Dicrurus adsimilis) — (c) avocat, some rights reserved (CC BY) — https://creativecommons.org/licenses/by/4.0/
+Observation: https://www.inaturalist.org/observations/14117282; photo https://www.inaturalist.org/photos/20910768
+Original: https://inaturalist-open-data.s3.amazonaws.com/photos/20910768/original.jpg
+Used: 55s–60s
+
+drongo05 (Dicrurus adsimilis) — (c) Lukas Zangl, some rights reserved (CC BY) — https://creativecommons.org/licenses/by/4.0/
+Observation: https://www.inaturalist.org/observations/392853470; photo https://www.inaturalist.org/photos/720004835
+Original: https://inaturalist-open-data.s3.amazonaws.com/photos/720004835/original.jpg
+Used: 35s–40s and thumbnail
+
+drongo08 (Dicrurus adsimilis) — (c) Tia Offner, some rights reserved (CC BY) — https://creativecommons.org/licenses/by/4.0/
+Observation: https://www.inaturalist.org/observations/250969693; photo https://www.inaturalist.org/photos/448963433
+Original: https://inaturalist-open-data.s3.amazonaws.com/photos/448963433/original.jpeg
+Used: 45s–50s
+
+meerkat02 (Suricata suricatta) — (c) Jakob Horz, some rights reserved (CC BY) — https://creativecommons.org/licenses/by/4.0/
+Observation: https://www.inaturalist.org/observations/221902794; photo https://www.inaturalist.org/photos/392989244
+Original: https://inaturalist-open-data.s3.amazonaws.com/photos/392989244/original.jpeg
+Used: 50s–55s
+
+meerkat08 (Suricata suricatta suricatta) — (c) Justin Ponder, some rights reserved (CC BY) — https://creativecommons.org/licenses/by/4.0/
+Observation: https://www.inaturalist.org/observations/46520396; photo https://www.inaturalist.org/photos/73783417
+Original: https://inaturalist-open-data.s3.amazonaws.com/photos/73783417/original.jpeg
+Used: 35s–40s and thumbnail
+
+meerkat11 (Suricata suricatta) — no rights reserved — https://creativecommons.org/publicdomain/zero/1.0/
+Observation: https://www.inaturalist.org/observations/311141612; photo https://www.inaturalist.org/photos/561638588
+Original: https://inaturalist-open-data.s3.amazonaws.com/photos/561638588/original.jpg
+Used: 40s–45s
+
+meerkat12 (Suricata suricatta) — no rights reserved — https://creativecommons.org/publicdomain/zero/1.0/
+Observation: https://www.inaturalist.org/observations/311141612; photo https://www.inaturalist.org/photos/561638611
+Original: https://inaturalist-open-data.s3.amazonaws.com/photos/561638611/original.jpg
+Used: 60s–65s
+
+mite06 (Poecilochirus carabi) — (c) Barry Walter, some rights reserved (CC BY) — https://creativecommons.org/licenses/by/4.0/
+Observation: https://www.inaturalist.org/observations/324856820; photo https://www.inaturalist.org/photos/588073096
+Original: https://inaturalist-open-data.s3.amazonaws.com/photos/588073096/original.jpg
+Used: 15s–20s
+
+mite07 (Poecilochirus carabi) — (c) Barry Walter, some rights reserved (CC BY) — https://creativecommons.org/licenses/by/4.0/
+Observation: https://www.inaturalist.org/observations/324856820; photo https://www.inaturalist.org/photos/588073097
+Original: https://inaturalist-open-data.s3.amazonaws.com/photos/588073097/original.jpg
+Used: 30s–35s
+
+ox-rhino00 (Buphagus erythroryncha) — no rights reserved — https://creativecommons.org/publicdomain/zero/1.0/
+Observation: https://www.inaturalist.org/observations/419055893; photo https://www.inaturalist.org/photos/772194829
+Original: https://inaturalist-open-data.s3.amazonaws.com/photos/772194829/original.jpg
+Used: 70s–75s
+
+ox07 (Buphagus erythroryncha) — (c) gwar, some rights reserved (CC BY) — https://creativecommons.org/licenses/by/4.0/
+Observation: https://www.inaturalist.org/observations/254912140; photo https://www.inaturalist.org/photos/456706453
+Original: https://inaturalist-open-data.s3.amazonaws.com/photos/456706453/original.jpg
+Used: 65s–70s, 80s–85s, 100s–105s and thumbnail
+
+rhino05 (Diceros bicornis michaeli) — (c) Ashwin Viswanathan, some rights reserved (CC BY) — https://creativecommons.org/licenses/by/4.0/
+Observation: https://www.inaturalist.org/observations/190595946; photo https://www.inaturalist.org/photos/334162421
+Original: https://inaturalist-open-data.s3.amazonaws.com/photos/334162421/original.jpeg
+Used: 75s–80s
+
+rhino10 (Diceros bicornis michaeli) — no rights reserved — https://creativecommons.org/publicdomain/zero/1.0/
+Observation: https://www.inaturalist.org/observations/68263010; photo https://www.inaturalist.org/photos/110487730
+Original: https://inaturalist-open-data.s3.amazonaws.com/photos/110487730/original.jpg
+Used: 65s–70s, 100s–105s and thumbnail
+
+rhino11 (Diceros bicornis michaeli) — no rights reserved — https://creativecommons.org/publicdomain/zero/1.0/
+Observation: https://www.inaturalist.org/observations/68263010; photo https://www.inaturalist.org/photos/110487728
+Original: https://inaturalist-open-data.s3.amazonaws.com/photos/110487728/original.jpg
+Used: 85s–90s
+
+rhino17 (Diceros bicornis) — (c) Tamir Gershberg, some rights reserved (CC BY) — https://creativecommons.org/licenses/by/4.0/
+Observation: https://www.inaturalist.org/observations/365102651; photo https://www.inaturalist.org/photos/666560291
+Original: https://inaturalist-open-data.s3.amazonaws.com/photos/666560291/original.jpg
+Used: 90s–95s
+
+Typeface: Barlow Condensed and Inter (SIL Open Font License).

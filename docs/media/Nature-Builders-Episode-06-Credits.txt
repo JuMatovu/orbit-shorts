@@ -1,0 +1,57 @@
+NATURE’S ENGINEERS: STRUCTURES – EPISODE 06
+Three Secret Homes
+License for this adaptation (video and thumbnail): CC BY-SA 4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+Original source assets retain their respective licenses below. No endorsement implied. Photographs cropped, re-framed, resized; placed into editorial layouts with captions and subtle animated zooms. All photos show real animals and actual structures. Original diagrams are conceptual illustrations only, not site measurements. No music, speech, sound effects or audio stream in this silent edition.
+
+VISUAL ASSETS
+• crayfish.jpg, crayfish-amber.jpg, crayfish-green.jpg — Figures 13 A/B, Zachary J. Loughman and Thomas P. Simon (2011), Zoogeography, taxonomy, and conservation of West Virginia’s Ohio River floodplain crayfishes (Decapoda, Cambaridae), ZooKeys 74: 1–78. CC BY 3.0. Actual Lacunicambarus thomai (as Cambarus thomai in original 2011 article), separate amber and blue-green forms. Extracted/cropped from publisher PDF p.31.
+https://doi.org/10.3897/zookeys.74.808
+https://creativecommons.org/licenses/by/3.0/
+• chimney.jpg — Figure 14, same authors/article/license. Actual chimney measured at 18 cm high, 10 cm diameter in Wetzel County WV. Cropped publisher PDF p.32.
+https://doi.org/10.3897/zookeys.74.808
+https://creativecommons.org/licenses/by/3.0/
+• wombat.jpg — GregTheBusker, “Vombatus ursinus -Tasmania, Australia -side-8.jpg”, CC BY 2.0.
+https://commons.wikimedia.org/wiki/File:Vombatus_ursinus_-Tasmania,_Australia_-side-8.jpg
+https://creativecommons.org/licenses/by/2.0/
+• wombat-near.jpg — Warren Garst (1958–1988), “Common wombat standing near burrow”, Colorado State University Libraries via Digital Public Library of America, CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:Common_wombat_standing_near_burrow_-_DPLA_-_01e55b567eb4c9241d31b1c88506ccf7.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+• wombat-burrow.jpg — Schomynv, “Wombat burrow.JPG”, Kangaroo Valley NSW, worldwide public domain dedication. Photo identifies wombat burrow in NSW (bare-nosed wombats are the state's species); no specific tunnel length inferred from the image.
+https://commons.wikimedia.org/wiki/File:Wombat_burrow.JPG
+• spider-nest.jpg — Charles J. Sharp, “Social spider (Stegodyphus dumicola) nest.jpg”, CC BY-SA 4.0.
+https://commons.wikimedia.org/wiki/File:Social_spider_(Stegodyphus_dumicola)_nest.jpg
+https://creativecommons.org/licenses/by-sa/4.0/
+• spider-nest2.jpg — Bernard DUPONT, “Colonial Spiders (Stegodyphus dumicola) nest (6607340075).jpg”, CC BY-SA 2.0.
+https://commons.wikimedia.org/wiki/File:Colonial_Spiders_(Stegodyphus_dumicola)_nest_(6607340075).jpg
+https://creativecommons.org/licenses/by-sa/2.0/
+• spider.jpg — Bernard DUPONT, “Colonial Spiders (Stegodyphus dumicola) (6607373097).jpg”, CC BY-SA 2.0.
+https://commons.wikimedia.org/wiki/File:Colonial_Spiders_(Stegodyphus_dumicola)_(6607373097).jpg
+https://creativecommons.org/licenses/by-sa/2.0/
+• dig.jpg, warren.jpg — original editorial diagrams by Orbit Shorts, explicitly marked as conceptual and not to scale. Based on description of burrows in cited publications/institutional references below.
+
+FACTUAL SOURCES
+Loughman and Simon (2011), ZooKeys 74:1–78, figs 13–14 and p32, detailed morphology and branch depths.
+https://doi.org/10.3897/zookeys.74.808
+ITIS 1134162 — current accepted genus and common name.
+https://www.itis.gov/servlet/SingleRpt/SingleRpt?search_topic=TSN&search_value=1134162
+NSW Government: Living with wombats — burrow lengths up to 30 metres, multiple entrances.
+https://www.environment.nsw.gov.au/index.php/topics/animals-and-plants/native-animals/native-animal-facts/land-mammals/wombats/living-with-wombats
+Australian Museum: Bare-nosed wombat — behaviour and burrow occupation.
+https://australian.museum/learn/animals/mammals/bare-nosed-wombat/
+Tasmanian government, Bare-nosed wombat — interconnected tunnels and various entrances.
+https://nre.tas.gov.au/wildlife-management/fauna-of-tasmania/mammals/possums-kangaroos-and-wombats/wombat
+Sex and landscape influence spatial genetic variation in a large fossorial mammal, the Bare-nosed Wombat (2024) — large burrows occupied and maintained by multiple wombats potentially across generations.
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11130529/
+Wombat burrows are hotspots for small vertebrates in a landscape subject to gigafire (2024) — camera-trap observations of other species at/inside burrows.
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11285166/
+Good reasons to leave home: proximate dispersal cues in a social spider — thick silk nest with leaves and other material, capture webs.
+https://doi.org/10.1111/1365-2656.12534
+Social spider webs harbour largely consistent bacterial communities across broad spatial scales — up to hundreds of spiders sharing retreat webs and capture webs.
+https://pmc.ncbi.nlm.nih.gov/articles/PMC6769151/
+Host Plant Availability and Nest-Site Selection of the Social Spider Stegodyphus dumicola Pocock, 1898 (Eresidae) — communal nests on stiff plants as anchoring structures.
+https://doi.org/10.3390/insects13010030
+Ohio State University Museum of Biological Diversity — general burrowing crayfish chimney construction from excavated dirt.
+https://mbd.osu.edu/crayfish/research
+Encyclopedia of Alabama, “Crayfish Chimney” — general process of carrying mud pellets to surface.
+https://encyclopediaofalabama.org/media/crayfish-chimney/
